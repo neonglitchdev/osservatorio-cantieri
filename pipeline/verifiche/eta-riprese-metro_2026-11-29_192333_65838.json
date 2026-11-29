@@ -1,0 +1,421 @@
+[
+  {
+    "sito": "amaala-red-sea",
+    "riprese": 7,
+    "ultima": "2025-05-15",
+    "fonte": "Vantor",
+    "ris": 0.34,
+    "giorni": 563,
+    "per_fonte": {
+      "wayback": 7
+    }
+  },
+  {
+    "sito": "amazon-rainier-in",
+    "riprese": 12,
+    "ultima": "2025-09-01",
+    "fonte": "NAIP (USDA)",
+    "ris": 0.6,
+    "giorni": 454,
+    "per_fonte": {
+      "wayback": 5,
+      "naip": 7
+    }
+  },
+  {
+    "sito": "andoya-spaceport-norvegia",
+    "riprese": 4,
+    "ultima": "2025-08-04",
+    "fonte": "Vantor",
+    "ris": 0.34,
+    "giorni": 482,
+    "per_fonte": {
+      "wayback": 4
+    }
+  },
+  {
+    "sito": "aruba-roma-tiburtino",
+    "riprese": 11,
+    "ultima": "2025-12-08",
+    "fonte": "Vantor",
+    "ris": 0.34,
+    "giorni": 356,
+    "per_fonte": {
+      "wayback": 11
+    }
+  },
+  {
+    "sito": "baykar-milli-teknoloji-merkezi",
+    "riprese": 8,
+    "ultima": "2025-05-14",
+    "fonte": "Vantor",
+    "ris": 0.46,
+    "giorni": 564,
+    "per_fonte": {
+      "wayback": 8
+    }
+  },
+  {
+    "sito": "bowen-orbital-spaceport-australia",
+    "riprese": 6,
+    "ultima": "2025-07-01",
+    "fonte": "Vantor",
+    "ris": 0.31,
+    "giorni": 516,
+    "per_fonte": {
+      "wayback": 6
+    }
+  },
+  {
+    "sito": "data4-equinix-cornaredo",
+    "riprese": 10,
+    "ultima": "2025-06-22",
+    "fonte": "Vantor",
+    "ris": 0.5,
+    "giorni": 525,
+    "per_fonte": {
+      "wayback": 10
+    }
+  },
+  {
+    "sito": "electric-boat-groton",
+    "riprese": 11,
+    "ultima": "2025-08-02",
+    "fonte": "NAIP (USDA)",
+    "ris": 0.6,
+    "giorni": 484,
+    "per_fonte": {
+      "wayback": 4,
+      "naip": 7
+    }
+  },
+  {
+    "sito": "google-west-memphis-ar",
+    "riprese": 23,
+    "ultima": "2025-12-30",
+    "fonte": "Vantor",
+    "ris": 0.34,
+    "giorni": 334,
+    "per_fonte": {
+      "naip": 15,
+      "wayback": 8
+    }
+  },
+  {
+    "sito": "indonesia-nusantara-kipp",
+    "riprese": 6,
+    "ultima": "2025-03-09",
+    "fonte": "Vantor",
+    "ris": 0.5,
+    "giorni": 630,
+    "per_fonte": {
+      "wayback": 6
+    }
+  },
+  {
+    "sito": "istanbul-finans-merkezi",
+    "riprese": 7,
+    "ultima": "2025-06-09",
+    "fonte": "Vantor",
+    "ris": 0.34,
+    "giorni": 538,
+    "per_fonte": {
+      "wayback": 7
+    }
+  },
+  {
+    "sito": "meta-hyperion-la",
+    "riprese": 17,
+    "ultima": "2025-11-17",
+    "fonte": "Vantor",
+    "ris": 0.34,
+    "giorni": 377,
+    "per_fonte": {
+      "naip": 8,
+      "wayback": 9
+    }
+  },
+  {
+    "sito": "microsoft-fairwater-wi",
+    "riprese": 18,
+    "ultima": "2024-10-01",
+    "fonte": "NAIP (USDA)",
+    "ris": 0.6,
+    "giorni": 789,
+    "per_fonte": {
+      "naip": 8,
+      "wayback": 10
+    }
+  },
+  {
+    "sito": "milano-arena-santa-giulia",
+    "riprese": 10,
+    "ultima": "2025-08-31",
+    "fonte": "Vantor",
+    "ris": 0.34,
+    "giorni": 455,
+    "per_fonte": {
+      "wayback": 10
+    }
+  },
+  {
+    "sito": "milano-mind-ex-expo",
+    "riprese": 10,
+    "ultima": "2025-08-30",
+    "fonte": "Vantor",
+    "ris": 0.34,
+    "giorni": 456,
+    "per_fonte": {
+      "wayback": 10
+    }
+  },
+  {
+    "sito": "milano-scalo-farini",
+    "riprese": 10,
+    "ultima": "2025-08-16",
+    "fonte": "Vantor",
+    "ris": 0.5,
+    "giorni": 470,
+    "per_fonte": {
+      "wayback": 10
+    }
+  },
+  {
+    "sito": "milano-villaggio-olimpico",
+    "riprese": 10,
+    "ultima": "2025-08-16",
+    "fonte": "Vantor",
+    "ris": 0.5,
+    "giorni": 470,
+    "per_fonte": {
+      "wayback": 10
+    }
+  },
+  {
+    "sito": "nasa-lc39a-starship",
+    "riprese": 11,
+    "ultima": "2025-07-30",
+    "fonte": "NAIP (USDA)",
+    "ris": 0.3,
+    "giorni": 487,
+    "per_fonte": {
+      "naip": 8,
+      "wayback": 3
+    }
+  },
+  {
+    "sito": "rheinmetall-unterluss",
+    "riprese": 6,
+    "ultima": "2026-05-01",
+    "fonte": "LGLN Niedersachsen, CC BY 4.0",
+    "ris": 0.2,
+    "giorni": 212,
+    "per_fonte": {
+      "wayback": 5,
+      "wms": 1
+    }
+  },
+  {
+    "sito": "rheinmetall-varpalota",
+    "riprese": 6,
+    "ultima": "2025-06-02",
+    "fonte": "Vantor",
+    "ris": 0.34,
+    "giorni": 545,
+    "per_fonte": {
+      "wayback": 6
+    }
+  },
+  {
+    "sito": "rheinmetall-weeze-f35",
+    "riprese": 10,
+    "ultima": "2025-01-13",
+    "fonte": "Beeldmateriaal.nl",
+    "ris": 0.08,
+    "giorni": 685,
+    "per_fonte": {
+      "wayback": 9,
+      "wms": 1
+    }
+  },
+  {
+    "sito": "riyadh-diriyah-gate",
+    "riprese": 12,
+    "ultima": "2025-09-12",
+    "fonte": "Vantor",
+    "ris": 0.5,
+    "giorni": 443,
+    "per_fonte": {
+      "wayback": 12
+    }
+  },
+  {
+    "sito": "riyadh-new-murabba-mukaab",
+    "riprese": 12,
+    "ultima": "2025-09-12",
+    "fonte": "Vantor",
+    "ris": 0.5,
+    "giorni": 443,
+    "per_fonte": {
+      "wayback": 12
+    }
+  },
+  {
+    "sito": "rwm-italia-domusnovas",
+    "riprese": 8,
+    "ultima": "2025-06-26",
+    "fonte": "Vantor",
+    "ris": 0.31,
+    "giorni": 521,
+    "per_fonte": {
+      "wayback": 8
+    }
+  },
+  {
+    "sito": "shura-island-red-sea",
+    "riprese": 7,
+    "ultima": "2025-04-05",
+    "fonte": "Vantor",
+    "ris": 0.34,
+    "giorni": 603,
+    "per_fonte": {
+      "wayback": 7
+    }
+  },
+  {
+    "sito": "sindalah-neom",
+    "riprese": 6,
+    "ultima": "2023-01-23",
+    "fonte": "Maxar",
+    "ris": 0.5,
+    "giorni": 1406,
+    "per_fonte": {
+      "wayback": 6
+    }
+  },
+  {
+    "sito": "spaceport-kii-giappone",
+    "riprese": 8,
+    "ultima": "2025-08-01",
+    "fonte": "Vantor",
+    "ris": 0.31,
+    "giorni": 485,
+    "per_fonte": {
+      "wayback": 8
+    }
+  },
+  {
+    "sito": "spacex-starbase-olm",
+    "riprese": 13,
+    "ultima": "2025-11-10",
+    "fonte": "Vantor",
+    "ris": 0.34,
+    "giorni": 384,
+    "per_fonte": {
+      "wayback": 7,
+      "naip": 6
+    }
+  },
+  {
+    "sito": "sslv-kulasekarapattinam-india",
+    "riprese": 10,
+    "ultima": "2025-07-06",
+    "fonte": "Vantor",
+    "ris": 0.34,
+    "giorni": 511,
+    "per_fonte": {
+      "wayback": 10
+    }
+  },
+  {
+    "sito": "stack-siziano",
+    "riprese": 10,
+    "ultima": "2025-07-10",
+    "fonte": "Vantor",
+    "ris": 0.31,
+    "giorni": 507,
+    "per_fonte": {
+      "wayback": 10
+    }
+  },
+  {
+    "sito": "stargate-abilene-tx",
+    "riprese": 16,
+    "ultima": "2025-11-21",
+    "fonte": "Vantor",
+    "ris": 0.34,
+    "giorni": 373,
+    "per_fonte": {
+      "wayback": 8,
+      "naip": 8
+    }
+  },
+  {
+    "sito": "trojena-neom",
+    "riprese": 3,
+    "ultima": "2023-07-28",
+    "fonte": "Maxar",
+    "ris": 0.5,
+    "giorni": 1220,
+    "per_fonte": {
+      "wayback": 3
+    }
+  },
+  {
+    "sito": "tusas-b420-kahramankazan",
+    "riprese": 9,
+    "ultima": "2025-09-15",
+    "fonte": "Vantor",
+    "ris": 0.5,
+    "giorni": 440,
+    "per_fonte": {
+      "wayback": 9
+    }
+  },
+  {
+    "sito": "wenchang-hainan-cina",
+    "riprese": 8,
+    "ultima": "2025-04-29",
+    "fonte": "Vantor",
+    "ris": 0.34,
+    "giorni": 579,
+    "per_fonte": {
+      "wayback": 8
+    }
+  },
+  {
+    "sito": "wynn-al-marjan-island-rak",
+    "riprese": 10,
+    "ultima": "2025-08-09",
+    "fonte": "Vantor",
+    "ris": 0.34,
+    "giorni": 477,
+    "per_fonte": {
+      "wayback": 10
+    }
+  },
+  {
+    "sito": "xai-colossus-1-memphis",
+    "riprese": 24,
+    "ultima": "2025-12-30",
+    "fonte": "Vantor",
+    "ris": 0.34,
+    "giorni": 334,
+    "per_fonte": {
+      "naip": 14,
+      "wayback": 10
+    }
+  },
+  {
+    "sito": "xai-colossus-2-ms",
+    "riprese": 21,
+    "ultima": "2025-12-29",
+    "fonte": "Vantor",
+    "ris": 0.34,
+    "giorni": 335,
+    "per_fonte": {
+      "wayback": 8,
+      "naip": 13
+    }
+  }
+]
