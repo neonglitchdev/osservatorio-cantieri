@@ -65,9 +65,9 @@
   "settore": "ai",
   "paese": "US",
   "luogo": "Mount Pleasant (Racine County), Wisconsin",
-  "lat": 42.677255,
-  "lon": -87.933429,
-  "mezzo_lato_km": 0.8,
+  "lat": 42.67626,
+  "lon": -87.90399,
+  "mezzo_lato_km": 0.95,
   "cosa": "Campus AI Fairwater di Microsoft, investimento annunciato 3,3 mld USD nel 2023; il primo edificio e' completato a giugno 2026, il secondo e' in costruzione con fine prevista nel 2028",
   "committente": "Microsoft",
   "inizio_lavori": "2023",
@@ -86,7 +86,7 @@
     "url": "https://measuredai.substack.com/p/microsoft-fairwater-wisconsin-data-centers"
    }
   ],
-  "verifica_coordinate": "Centro del poligono OSM landuse=construction 'Foxconn, Mount Pleasant' (Nominatim, 42,67725 / -87,93343). Il punto del 90th Street citato da idcnova (42,736 / -87,894) cade su quartieri residenziali e l'ho scartato. Tessera 2018: terra nuda e campi; tessera 2025: grandi tetti scuri e piazzali nuovi. Da confermare che il poligono sia proprio il campus Microsoft.",
+  "verifica_coordinate": "Corretto il 29/11 sull'unione dei due poligoni «Microsoft Fairwater» di OpenStreetMap (way/1307423829 e way/1528490094): il punto di prima cadeva sul poligono Foxconn e misurava il cantiere Foxconn del 2019.",
   "perche_conta": "Campus per il training AI di Microsoft, con un edificio gia' in linea: utile per misurare il dopo, non solo il durante."
  },
  {

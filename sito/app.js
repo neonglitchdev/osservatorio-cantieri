@@ -240,7 +240,7 @@ function chiudi() {
   $("#vista-scheda").hidden = true;
   $("#vista-elenco").hidden = false;
   history.replaceState(null, "", location.pathname + location.search);
-  for (const k of ["scenaA", "scenaB", "cambio", "riquadro"]) togli(k);
+  for (const k of ["scenaA", "scenaB", "cambio", "riquadro", "poligono"]) togli(k);
   for (const s of stato.siti) if (s._entita) s._entita.label.show = true;
   impostaTempoSito(false);
   rendiElenco();
@@ -286,8 +286,9 @@ function rendiScheda(d) {
     <p class="dove">${esc(d.luogo)} · ${esc(d.paese)}${d.committente ? ` · ${esc(d.committente)}` : ""}</p>
     <p class="cosa">${esc(d.cosa)}</p>
     ${atteso}
+    ${d.poligono ? `<p class="piccolo">Cifre contate dentro il poligono OpenStreetMap <a href="https://www.openstreetmap.org/${esc(d.poligono.osm.split(" ")[0])}" target="_blank" rel="noopener noreferrer">${esc(d.poligono.osm)}</a> (${ha(d.poligono.ettari)}, contorno ambra); il riquadro bianco serve alle immagini.</p>` : ""}
     <dl class="letture">
-      <div><dt>Cambiati dal 2019</dt><dd><span class="grande num">${ha(x.ha_cambiati)}</span><span class="nota">su ${ha(x.ha_area)} del riquadro, ${num.format(quota)}%; ${ha(x.ha_ultimi_12_mesi)} iniziati negli ultimi 12 mesi</span></dd></div>
+      <div><dt>Cambiati dal 2019</dt><dd><span class="grande num">${ha(x.ha_cambiati)}</span><span class="nota">su ${ha(x.ha_area)} ${d.poligono ? "del poligono del cantiere" : "del riquadro"}, ${num.format(quota)}%; ${ha(x.ha_ultimi_12_mesi)} iniziati negli ultimi 12 mesi</span></dd></div>
       <div><dt>Confermati da ottico e radar</dt><dd><span class="grande num">${ha(x.ha_confermati)}</span><span class="nota">solo ottico ${ha(x.ha_solo_ottico)} · solo radar ${ha(x.ha_solo_radar)}</span></dd></div>
       <div><dt>In allerta adesso</dt><dd><span class="grande num">${ha(x.ha_allerta)}</span><span class="nota">${["S2", "S1"].filter((k) => x.allerta?.[k]).map((k) => `${SENSORI[k].corto} del ${dataIt(x.allerta[k].data)}: ${ha(x.allerta[k].ha)}`).join(" · ") || "nessun passaggio recente"}; fuori soglia da almeno 3 passaggi, non ancora confermati</span></dd></div>
       <div><dt>Inizio dei lavori</dt><dd><span class="grande num">${x.inizio_misurato ? dataIt(x.inizio_misurato) : "—"}</span><span class="nota">${x.inizio_misurato ? `misurato: ${esc(x.inizio_misurato_da)}${x.meta_misurata ? `, metà il ${dataIt(x.meta_misurata)}` : ""}; dichiarato ${meseIt(d.inizio_lavori)}, ${scarto(d.inizio_lavori, x.inizio_misurato)}` : `meno di 1 ha confermato da ottico e radar; dichiarato ${meseIt(d.inizio_lavori)}`}</span></dd></div>
@@ -350,18 +351,27 @@ function disegnaGrafico(mesi) {
 function togli(k) {
   if (strato[k]) {
     if (strato[k] instanceof Cesium.ImageryLayer) viewer.imageryLayers.remove(strato[k], true);
+    else if (strato[k] instanceof Cesium.CustomDataSource) viewer.dataSources.remove(strato[k], true);
     else viewer.entities.remove(strato[k]);
     strato[k] = null;
   }
 }
 
 async function mostraCambio(d) {
-  togli("cambio"); togli("riquadro");
+  togli("cambio"); togli("riquadro"); togli("poligono");
   const [W, S, E, N] = d.riquadro;
   strato.riquadro = viewer.entities.add({
     polyline: { positions: Cesium.Cartesian3.fromDegreesArray([W, S, E, S, E, N, W, N, W, S]), width: 1.5,
-                material: Cesium.Color.fromCssColorString("#e9ecef").withAlpha(0.9), clampToGround: true },
+                material: Cesium.Color.fromCssColorString("#e9ecef").withAlpha(d.poligono ? 0.35 : 0.9), clampToGround: true },
   });
+  if (d.poligono) {   // E.8: le cifre si contano dentro il poligono OSM del cantiere
+    const gj = d.poligono.geojson;
+    const anelli = (gj.type === "MultiPolygon" ? gj.coordinates : [gj.coordinates]).map((p) => p[0]);
+    strato.poligono = new Cesium.CustomDataSource("poligono");
+    for (const a of anelli) strato.poligono.entities.add({ polyline: { positions: Cesium.Cartesian3.fromDegreesArray(a.flat()), width: 2,
+      material: Cesium.Color.fromCssColorString("#ffb547"), clampToGround: true } });
+    viewer.dataSources.add(strato.poligono);
+  }
   try {
     const p = await Cesium.SingleTileImageryProvider.fromUrl(`dati/siti/${encodeURIComponent(d.id)}.png?${d.aggiornato}`,
       { rectangle: Cesium.Rectangle.fromDegrees(W, S, E, N), credit: "Osservatorio dei cantieri, metodo " + d.metodo });
