@@ -307,14 +307,15 @@ class Modello:
 
 # ---------------------------------------------------------------- un sensore su un sito
 
-def misura_sensore(sito, sigla, g, precedenti, da_capo, operai=24):
+def _misura_una_volta(sito, sigla, g, precedenti, da_capo, operai=24):
     s = SENSORI[sigla]
     f_stato = STATO / f"{sito['id']}_{sigla}.npz"
     P, B = g["n"] ** 2, len(s["bande"])
     if f_stato.exists() and not da_capo and precedenti:
         m = Modello.carica(f_stato, s)
         oss = precedenti
-        da = dt.date.fromisoformat(oss[-1][0]) + dt.timedelta(days=1)
+        # le scene arrivano in ritardo e non in ordine: si rileggono gli ultimi 10 giorni, i doppioni li toglie `visti`
+        da = dt.date.fromisoformat(oss[-1][0]) - dt.timedelta(days=10)
     else:
         m, oss, da = Modello(P, B, s), [], INIZIO
     cache = os.environ.get("OSSERVA_CACHE")          # per la taratura: le serie grezze restano sul disco
@@ -330,12 +331,13 @@ def misura_sensore(sito, sigla, g, precedenti, da_capo, operai=24):
         except Exception as e:                       # una scena illeggibile si salta e si conta
             return v, ("errore", str(e)[:120])
 
-    errori = 0
+    errori, primo_errore = 0, ""
     with ThreadPoolExecutor(operai) as pool:
         for v, esito in pool.map(lavora, voci):
             giorno = dt.date.fromisoformat(v["properties"]["datetime"][:10])
             if esito[0] == "errore":
                 errori += 1
+                primo_errore = primo_errore or f"{v['id']}: {esito[1]}"
                 continue
             frazione, y = esito
             riga = [giorno.isoformat(), sigla, v["id"], round(frazione, 2), None, None]
@@ -361,13 +363,27 @@ def misura_sensore(sito, sigla, g, precedenti, da_capo, operai=24):
         np.savez(pathlib.Path(cache) / f"{sito['id']}_{sigla}.npz",
                  giorni=np.array([(g - GIORNO0).days for g, _ in serie_grezza]),
                  y=np.stack([y for _, y in serie_grezza]))
-    STATO.mkdir(parents=True, exist_ok=True)
-    m.salva(f_stato)
     usate = sum(1 for o in oss if o[4] is not None)
-    print(f"  {sigla}: {len(voci)} scene nuove lette in {time.time() - t0:.0f}s, {errori} illeggibili; "
-          f"in tutto {usate} usate su {len(oss)}, modello stimato su {int(m.valido.sum())} pixel su {P}",
-          flush=True)
-    return m, oss, errori
+    print(f"  {sigla}: {len(voci)} scene nuove lette in {time.time() - t0:.0f}s, {errori} illeggibili"
+          f"{f' (la prima: {primo_errore})' if primo_errore else ''}; in tutto {usate} usate su {len(oss)}, "
+          f"modello stimato su {int(m.valido.sum())} pixel su {P}", flush=True)
+    return m, oss, errori, len(voci)
+
+
+def misura_sensore(sito, sigla, g, precedenti, da_capo):
+    """Un satellite con piu' del 5% di scene illeggibili si rifa' una volta con un token nuovo; se fallisce ancora, il
+    sito fallisce e lo stato non si salva, cosi' il giro dopo lo rifa' (29/11: TUSAŞ, 516 scene Landsat su 516 perse)."""
+    for tentativo in (1, 2):
+        m, oss, errori, n = _misura_una_volta(sito, sigla, g, precedenti, da_capo)
+        if errori <= 0.05 * max(n, 1):
+            STATO.mkdir(parents=True, exist_ok=True)
+            m.salva(STATO / f"{sito['id']}_{sigla}.npz")
+            return m, oss, errori
+        _gettoni.pop(SENSORI[sigla]["coll"], None)
+        if tentativo == 1:
+            print(f"  {sigla}: {errori} scene illeggibili su {n}, riprovo fra 30 s", flush=True)
+            time.sleep(30)
+    raise RuntimeError(f"{sigla}: {errori} scene illeggibili su {n} anche al secondo tentativo")
 
 
 # ---------------------------------------------------------------- fusione e uscite
@@ -405,10 +421,13 @@ def immagine(primo, due, n, f, oggi):
 
 def sintesi(sito, g, d_ott, d_sar, primo, due, oggi, oss):
     n = g["n"]
-    soglia = max(100, int(0.01 * n * n))              # 1 ha o l'1% dell'area, il piu' grande dei due
-    def data_soglia(date):
-        d = np.sort(date[date > 0])
-        return (GIORNO0 + dt.timedelta(days=int(d[soglia - 1]))).isoformat() if len(d) >= soglia else None
+    # inizio = giorno del 10% degli ettari confermati da ottico e radar, meta' = del 50%; servono almeno 1 ha confermato.
+    # Tarato il 29/11: la soglia fissa dell'1% del riquadro anticipava Giga Texas di un anno (le cave vicine).
+    conf = np.sort(primo[due])
+    def quantile(q):
+        if len(conf) < int(round(1 / HA_PX)):
+            return None
+        return (GIORNO0 + dt.timedelta(days=int(conf[int(q * (len(conf) - 1))]))).isoformat()
     # un cambiamento si conferma solo dopo `finestra` giorni: la lettura del presente e' l'allerta dell'ultimo passaggio
     allerta = {}
     for sigla in SENSORI:
@@ -433,10 +452,26 @@ def sintesi(sito, g, d_ott, d_sar, primo, due, oggi, oss):
         "ha_ultimi_12_mesi": round(int((primo >= g365).sum()) * HA_PX, 2),
         "allerta": allerta,
         "ha_allerta": max((a["ha"] for k, a in allerta.items() if k in ("S2", "S1")), default=0.0),
-        "inizio_misurato": data_soglia(np.where(due, primo, 0)) or data_soglia(primo),
-        "inizio_misurato_da": "due fisiche" if data_soglia(np.where(due, primo, 0)) else "un solo sensore",
+        "inizio_misurato": quantile(0.1),
+        "meta_misurata": quantile(0.5),
+        "inizio_misurato_da": "10% degli ettari confermati da ottico e radar",
         "curva_mensile": mesi,
     }
+
+
+def ricomponi(sito):
+    """Rifa' mappa e sintesi dagli stati salvati, senza scaricare niente (per cambi di sintesi o di rampa)."""
+    f_json = USCITA / "siti" / f"{sito['id']}.json"
+    d = json.loads(f_json.read_text())
+    g = griglia(sito["lat"], sito["lon"], sito["mezzo_lato_km"])
+    modelli = {k: Modello.carica(STATO / f"{sito['id']}_{k}.npz", SENSORI[k]) for k in SENSORI}
+    oggi = dt.date.today()
+    d_ott, d_sar, primo, due = fondi(modelli, g["n"])
+    immagine(primo, due, g["n"], USCITA / "siti" / f"{sito['id']}.png", oggi)
+    d.update({k: v for k, v in sito.items()})
+    d["sintesi"] = sintesi(sito, g, d_ott, d_sar, primo, due, oggi, d["oss"])
+    f_json.write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":")))
+    return d
 
 
 def misura_sito(sito, da_capo=False):
@@ -501,7 +536,19 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--siti", help="id separati da virgola; senza, tutti")
     ap.add_argument("--da-capo", action="store_true", help="ignora lo stato e rifai dal 2017")
+    ap.add_argument("--solo-sintesi", action="store_true", help="rifai mappe e sintesi dagli stati, senza scaricare")
     a = ap.parse_args()
+    if a.solo_sintesi:
+        fatti, saltati = [], []
+        for s in carica_siti():
+            if (a.siti and s["id"] not in a.siti.split(",")) or not (USCITA / "siti" / f"{s['id']}.json").exists():
+                continue
+            try:
+                fatti.append(ricomponi(s)["id"])
+            except Exception as e:                   # stati di una griglia diversa (coordinate cambiate) o a meta' giro
+                saltati.append(f"{s['id']}: {e!r}"[:140])
+        print(f"ricomposti {len(fatti)}, saltati {len(saltati)}: {saltati}; indice: {indice(carica_siti())} siti")
+        sys.exit(0)
     tutti = carica_siti()
     scelti = [s for s in tutti if not a.siti or s["id"] in a.siti.split(",")]
     falliti = []
