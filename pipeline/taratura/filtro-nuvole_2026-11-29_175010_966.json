@@ -1,0 +1,47 @@
+{
+  "domanda": "il filtro eo:cloud_cover < 80 di S2 toglie passaggi utili?",
+  "periodo": "2025-11-29/2026-11-29",
+  "metodo": "SCL 4-7 sul riquadro di 0,01 gradi attorno al centro, scene con eo:cloud_cover >= 80",
+  "controllo_positivo": "scene con eo:cloud_cover <= 5: sereno >= 50% in 24 su 24 (Starbase 10, Scalo Farini 14)",
+  "righe": [
+    {
+      "sito": "spacex-starbase-olm",
+      "escluse": 28,
+      "sereno_25": 2,
+      "sereno_50": 1
+    },
+    {
+      "sito": "andoya-spaceport-norvegia",
+      "escluse": 137,
+      "sereno_25": 6,
+      "sereno_50": 2
+    },
+    {
+      "sito": "microsoft-fairwater-wi",
+      "escluse": 42,
+      "sereno_25": 1,
+      "sereno_50": 0
+    },
+    {
+      "sito": "rheinmetall-unterluss",
+      "escluse": 95,
+      "sereno_25": 2,
+      "sereno_50": 2
+    },
+    {
+      "sito": "milano-scalo-farini",
+      "escluse": 37,
+      "sereno_25": 1,
+      "sereno_50": 1
+    },
+    {
+      "sito": "controllo-firenze-centro",
+      "escluse": 23,
+      "sereno_25": 0,
+      "sereno_50": 0
+    }
+  ],
+  "totale_escluse": 362,
+  "totale_sereno_25": 12,
+  "decisione": "filtro tenuto: circa 2 passaggi l'anno per sito, ai bordi delle nuvole"
+}
