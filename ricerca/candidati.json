@@ -10,12 +10,16 @@
   "mezzo_lato_km": 0.8,
   "cosa": "Supercalcolatore di xAI nell'ex stabilimento Electrolux, con turbine a gas e sottostazione nuove",
   "committente": "xAI",
-  "inizio_lavori": "2024-05",
+  "inizio_lavori": "2024-04",
   "stato": "in esercizio dal 2024",
   "fonti": [
    {
     "titolo": "Wikipedia, Colossus (supercomputer)",
     "url": "https://en.wikipedia.org/wiki/Colossus_(supercomputer)"
+   },
+   {
+    "titolo": "Resistance Zero, xAI Colossus: 150 MW in 122 days",
+    "url": "https://resistancezero.com/article-23.html"
    },
    {
     "titolo": "OpenStreetMap: xAI Colossus Memphis",
@@ -24,7 +28,7 @@
   ],
   "verifica_coordinate": "Poligono industriale «xAI Colossus», 3231 Paul R Lowry Road (OpenStreetMap)",
   "perche_conta": "Il primo campus AI da 100.000 GPU, costruito in pochi mesi dentro una fabbrica esistente",
-  "nota": "Candidato aggiunto dalla misura: coordinate dal poligono OpenStreetMap, data d'inizio dalle pagine pubbliche, da ricontrollare su una fonte primaria."
+  "nota": "Coordinate dal poligono OpenStreetMap; data d'inizio ricontrollata il 29/11/2026 sulle fonti citate. Date: mezzi di cantiere sul sito il 12/04/2024, decisione a marzo; annuncio pubblico il 05/06/2024."
  },
  {
   "id": "nasa-lc39a-starship",
@@ -41,6 +45,10 @@
   "stato": "in costruzione",
   "fonti": [
    {
+    "titolo": "Spaceflight Now, primo segmento della torre Starship al 39A (16/06/2022)",
+    "url": "https://spaceflightnow.com/2022/06/16/first-tower-segment-for-spacexs-starship-launch-site-moves-to-pad-39a/"
+   },
+   {
     "titolo": "Wikipedia, Kennedy Space Center Launch Complex 39A",
     "url": "https://en.wikipedia.org/wiki/Kennedy_Space_Center_Launch_Complex_39A"
    },
@@ -51,7 +59,7 @@
   ],
   "verifica_coordinate": "Poligono «Launch Complex 39A» (OpenStreetMap, area industriale)",
   "perche_conta": "La seconda base di Starship, sulla costa della Florida",
-  "nota": "Candidato aggiunto dalla misura: coordinate dal poligono OpenStreetMap, data d'inizio dalle pagine pubbliche, da ricontrollare su una fonte primaria."
+  "nota": "Coordinate dal poligono OpenStreetMap; data d'inizio ricontrollata il 29/11/2026 sulle fonti citate. Date: lavori alla rampa Starship confermati il 03/12/2021; fondazioni della torre dal 18/03/2022, torre completata a settembre 2022."
  },
  {
   "id": "spacex-starbase-olm",
@@ -64,9 +72,13 @@
   "mezzo_lato_km": 0.8,
   "cosa": "Rampe orbitali, torri e serbatoi di Starship",
   "committente": "SpaceX",
-  "inizio_lavori": "2019",
+  "inizio_lavori": "2020-06",
   "stato": "in esercizio e in ampliamento",
   "fonti": [
+   {
+    "titolo": "NASASpaceFlight, la rampa orbitale di Starship (ottobre 2021)",
+    "url": "https://www.nasaspaceflight.com/2021/10/starship-orbital-launch-pad/"
+   },
    {
     "titolo": "Wikipedia, SpaceX Starbase",
     "url": "https://en.wikipedia.org/wiki/SpaceX_Starbase"
@@ -78,7 +90,7 @@
   ],
   "verifica_coordinate": "Punto della rampa orbitale (Orbital Launch Mount); il comune di Starbase in OpenStreetMap lo contiene",
   "perche_conta": "Il cantiere aerospaziale piu' veloce del mondo, con cambiamenti visibili a ogni passaggio",
-  "nota": "Candidato aggiunto dalla misura: coordinate dal poligono OpenStreetMap, data d'inizio dalle pagine pubbliche, da ricontrollare su una fonte primaria."
+  "nota": "Coordinate dal poligono OpenStreetMap; data d'inizio ricontrollata il 29/11/2026 sulle fonti citate. Date: armature dei sei pilastri della rampa orbitale dal 22/06/2020; serbatoi dal febbraio 2021; gli edifici del sito suborbitale sono di fine 2018, dentro il riferimento."
  },
  {
   "id": "milano-villaggio-olimpico",
@@ -91,9 +103,21 @@
   "mezzo_lato_km": 0.6,
   "cosa": "Villaggio degli atleti dei Giochi 2026 nello Scalo di Porta Romana, poi residenze per studenti",
   "committente": "COIMA, Covivio, Prada Holding",
-  "inizio_lavori": "2023",
+  "inizio_lavori": "2022-08",
   "stato": "completato 2025",
   "fonti": [
+   {
+    "titolo": "COIMA, comunicato del 24/11/2022 (rogito e lavori anticipati)",
+    "url": "https://coima.com/app/uploads/2026/03/CS_COIMA_porta_romana_rogito_24_11_2022.pdf"
+   },
+   {
+    "titolo": "Fondo Porta Romana, permesso di costruire del 03/01/2023",
+    "url": "https://scaloportaromana.com/wp-content/uploads/2023/10/CS_Fondo_Porta_Romana_PDC_03_01_2023_IT.pdf"
+   },
+   {
+    "titolo": "Wikipedia, Milan Olympic Village",
+    "url": "https://en.wikipedia.org/wiki/Milan_Olympic_Village"
+   },
    {
     "titolo": "OpenStreetMap: Villaggio Olimpico Milano",
     "url": "https://www.openstreetmap.org/search?query=Villaggio%20Olimpico%20Milano"
@@ -101,7 +125,7 @@
   ],
   "verifica_coordinate": "Poligono landuse=construction «Villaggio Olimpico 2026 - Parco Porta Romana» (OpenStreetMap)",
   "perche_conta": "Il cantiere immobiliare olimpico di Milano, primo pezzo della rigenerazione dello Scalo Romana",
-  "nota": "Candidato aggiunto dalla misura: coordinate dal poligono OpenStreetMap, data d'inizio dalle pagine pubbliche, da ricontrollare su una fonte primaria."
+  "nota": "Coordinate dal poligono OpenStreetMap; data d'inizio ricontrollata il 29/11/2026 sulle fonti citate. Date: bonifica e scavi da agosto 2022; permesso di costruire e appalto il 03/01/2023, palazzine dalla meta' di gennaio 2023; completate il 10/02/2025."
  },
  {
   "id": "rheinmetall-unterluss",
@@ -118,8 +142,12 @@
   "stato": "in esercizio dal 2025",
   "fonti": [
    {
-    "titolo": "Wikipedia, Unterlüß",
-    "url": "https://de.wikipedia.org/wiki/Unterl%C3%BC%C3%9F"
+    "titolo": "Rheinmetall, comunicato del 12/02/2024",
+    "url": "https://www.rheinmetall.com/en/media/news-watch/news/2024/02/2024-02-12-rheinmetall-builds-new-ammunition-factory-in-unterluess-ground-breaking-ceremony-with-chancellor-scholz"
+   },
+   {
+    "titolo": "Washington Post, 12/02/2024",
+    "url": "https://www.washingtonpost.com/world/2024/02/12/germany-ammunition-factory-scholz-nato/34f62188-c9b2-11ee-aa8e-1e5794a4b2d6_story.html"
    },
    {
     "titolo": "OpenStreetMap: Rheinmetall Unterlüß",
@@ -128,7 +156,7 @@
   ],
   "verifica_coordinate": "Poligono «Rheinmetall Waffe Munition GmbH, Niederlassung Unterlüß» (OpenStreetMap)",
   "perche_conta": "La piu' grande fabbrica di munizioni d'Europa, simbolo del riarmo tedesco",
-  "nota": "Candidato aggiunto dalla misura: coordinate dal poligono OpenStreetMap, data d'inizio dalle pagine pubbliche, da ricontrollare su una fonte primaria."
+  "nota": "Coordinate dal poligono OpenStreetMap; data d'inizio ricontrollata il 29/11/2026 sulle fonti citate. Date: posa della prima pietra il 12/02/2024 con Scholz e Frederiksen; produzione dal 2025."
  },
  {
   "id": "rheinmetall-weeze-f35",
@@ -141,9 +169,17 @@
   "mezzo_lato_km": 0.5,
   "cosa": "Stabilimento per le sezioni centrali della fusoliera dell'F-35 all'aeroporto di Weeze",
   "committente": "Rheinmetall, Northrop Grumman, Lockheed Martin",
-  "inizio_lavori": "2023",
+  "inizio_lavori": "2023-08",
   "stato": "in esercizio dal 2025",
   "fonti": [
+   {
+    "titolo": "Northrop Grumman, Breaking Ground for F-35 Integrated Assembly Line in Germany",
+    "url": "https://news.northropgrumman.com/f-35/breaking-ground-for-f-35-integrated-assembly-line-in-germany"
+   },
+   {
+    "titolo": "Rheinmetall, comunicato dell'08/09/2023",
+    "url": "https://www.rheinmetall.com/en/media/news-watch/news/2023/9/2023-09-08-groundbreaking-at-weeze-airport"
+   },
    {
     "titolo": "OpenStreetMap: Rheinmetall Weeze",
     "url": "https://www.openstreetmap.org/search?query=Rheinmetall%20Weeze"
@@ -151,7 +187,7 @@
   ],
   "verifica_coordinate": "Edificio «Rheinmetall Aviation Services GmbH», Limburger Tor 284 (OpenStreetMap)",
   "perche_conta": "La Germania entra nella catena di produzione dell'F-35",
-  "nota": "Candidato aggiunto dalla misura: coordinate dal poligono OpenStreetMap, data d'inizio dalle pagine pubbliche, da ricontrollare su una fonte primaria."
+  "nota": "Coordinate dal poligono OpenStreetMap; data d'inizio ricontrollata il 29/11/2026 sulle fonti citate. Date: posa della prima pietra il 01/08/2023 all'aeroporto di Weeze."
  },
  {
   "id": "electric-boat-groton",
@@ -164,12 +200,16 @@
   "mezzo_lato_km": 0.8,
   "cosa": "Ampliamento del cantiere dei sottomarini: South Yard Assembly Building e nuove banchine per la classe Columbia",
   "committente": "General Dynamics Electric Boat",
-  "inizio_lavori": "2019",
+  "inizio_lavori": "2019-09",
   "stato": "in costruzione",
   "fonti": [
    {
-    "titolo": "Wikipedia, Electric Boat",
-    "url": "https://en.wikipedia.org/wiki/Electric_Boat"
+    "titolo": "General Dynamics, 13/09/2019",
+    "url": "https://www.gd.com/Articles/2019/09/13/electric-boat-breaks-ground-on-facility-for-new-submarines"
+   },
+   {
+    "titolo": "Rep. Joe Courtney, comunicato sulla posa della prima pietra",
+    "url": "https://courtney.house.gov/media-center/press-releases/rep-courtney-celebrates-groundbreaking-electric-boats-new-submarine"
    },
    {
     "titolo": "OpenStreetMap: Electric Boat Groton",
@@ -178,6 +218,6 @@
   ],
   "verifica_coordinate": "Poligono industriale «General Dynamics Electric Boat» (OpenStreetMap)",
   "perche_conta": "Il cantiere dei sottomarini nucleari della classe Columbia",
-  "nota": "Candidato aggiunto dalla misura: coordinate dal poligono OpenStreetMap, data d'inizio dalle pagine pubbliche, da ricontrollare su una fonte primaria."
+  "nota": "Coordinate dal poligono OpenStreetMap; data d'inizio ricontrollata il 29/11/2026 sulle fonti citate. Date: posa della prima pietra del South Yard Assembly Building il 13/09/2019 (200.000 piedi quadri su 7 acri)."
  }
 ]

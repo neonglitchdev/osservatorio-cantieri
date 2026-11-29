@@ -95,10 +95,14 @@ _gettoni, _blocco = {}, threading.Lock()
 
 
 def firma(coll, href):
+    """Il token SAS scade quando dice `msft:expiry`: per Landsat e Sentinel-1 anche 13 minuti dopo l'emissione (misurato
+    il 29/11). Tenerlo 40 minuti a tempo fisso ha perso tutte le scene di 14 siti con un 403."""
     with _blocco:
         g = _gettoni.get(coll)
-        if not g or time.time() - g[1] > 40 * 60:
-            g = (_http("GET", SAS.format(coll))["token"], time.time())
+        if not g or time.time() > g[1] - 120:
+            d = _http("GET", SAS.format(coll))
+            scade = dt.datetime.fromisoformat(d["msft:expiry"].replace("Z", "+00:00")).timestamp()
+            g = (d["token"], scade)
             _gettoni[coll] = g
     return f"{href}?{g[0]}"
 
@@ -326,10 +330,15 @@ def _misura_una_volta(sito, sigla, g, precedenti, da_capo, operai=24):
     t0 = time.time()
 
     def lavora(v):
-        try:
-            return v, osserva(sigla, v, g)
-        except Exception as e:                       # una scena illeggibile si salta e si conta
-            return v, ("errore", str(e)[:120])
+        for prova in (1, 2):
+            try:
+                return v, osserva(sigla, v, g)
+            except Exception as e:                   # una scena illeggibile si salta e si conta
+                if prova == 1 and ("403" in str(e) or "authenticat" in str(e).lower()):
+                    with _blocco:
+                        _gettoni.pop(s["coll"], None)   # token scaduto prima del previsto: se ne chiede uno nuovo
+                    continue
+                return v, ("errore", str(e)[:160])
 
     errori, primo_errore = 0, ""
     with ThreadPoolExecutor(operai) as pool:
