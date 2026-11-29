@@ -63,7 +63,8 @@ GIORNO0 = dt.date(1970, 1, 1)
 # soglie tarate il 29/11/2026 su 3 controlli negativi e 2 positivi: pipeline/taratura/taratura_2026-11-29_112626_24750.json
 SENSORI = {
     "S2": {"coll": "sentinel-2-l2a", "bande": ["B02", "B03", "B04", "B08", "B11"], "maschera": "SCL",
-           # le scene escluse (nuvole >= 80% sulla tessera) hanno il sito sereno al 25% in 12 su 362: filtro-nuvole_2026-11-29_*
+           # le scene escluse (nuvole >= 80% sulla tessera) hanno il sito sereno al 25% in 90 su 2.405, nessun sito
+           # sopra 5 scene e 10%: pipeline/taratura/filtro-nuvole-tutti_2026-11-29_175551_18234.json
            "filtro": {"op": "<", "args": [{"property": "eo:cloud_cover"}, 80]},
            "chi2": 15.09, "rmse_min": 0.05, "finestra": 120, "quota": 0.9, "n_min": 6, "min_valido": 0.25},
     "LS": {"coll": "landsat-c2-l2", "bande": ["blue", "green", "red", "nir08", "swir16"], "maschera": "qa_pixel",

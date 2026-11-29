@@ -1,0 +1,385 @@
+{
+  "regola": "Somma della misura del filtro nuvole: regola fissata PRIMA dei risultati (29/11 17:55): un sito chiede un filtro meno\nsevero solo se le escluse con sereno >= 25% sono almeno 5 in 12 mesi E almeno il 10% delle sue escluse.",
+  "periodo": "2025-11-29/2026-11-29",
+  "righe": [
+    {
+      "sito": "amaala-red-sea",
+      "lat": 26.6436,
+      "escluse": 4,
+      "illeggibili": 0,
+      "sereno_25": 0,
+      "sereno_50": 0,
+      "secondi": 1
+    },
+    {
+      "sito": "amazon-rainier-in",
+      "lat": 41.693913,
+      "escluse": 86,
+      "illeggibili": 0,
+      "sereno_25": 0,
+      "sereno_50": 0,
+      "secondi": 1
+    },
+    {
+      "sito": "andoya-spaceport-norvegia",
+      "lat": 69.29417,
+      "escluse": 137,
+      "illeggibili": 0,
+      "sereno_25": 6,
+      "sereno_50": 2,
+      "secondi": 2
+    },
+    {
+      "sito": "aruba-roma-tiburtino",
+      "lat": 41.93096,
+      "escluse": 65,
+      "illeggibili": 0,
+      "sereno_25": 3,
+      "sereno_50": 3,
+      "secondi": 1
+    },
+    {
+      "sito": "baykar-milli-teknoloji-merkezi",
+      "lat": 41.09493,
+      "escluse": 68,
+      "illeggibili": 0,
+      "sereno_25": 1,
+      "sereno_50": 1,
+      "secondi": 1
+    },
+    {
+      "sito": "bowen-orbital-spaceport-australia",
+      "lat": -19.95835,
+      "escluse": 26,
+      "illeggibili": 0,
+      "sereno_25": 3,
+      "sereno_50": 3,
+      "secondi": 1
+    },
+    {
+      "sito": "controllo-acropoli",
+      "lat": 37.9715,
+      "escluse": 44,
+      "illeggibili": 0,
+      "sereno_25": 2,
+      "sereno_50": 2,
+      "secondi": 1
+    },
+    {
+      "sito": "controllo-barolo-vigneti",
+      "lat": 44.61,
+      "escluse": 68,
+      "illeggibili": 0,
+      "sereno_25": 3,
+      "sereno_50": 2,
+      "secondi": 1
+    },
+    {
+      "sito": "controllo-firenze-centro",
+      "lat": 43.7731,
+      "escluse": 23,
+      "illeggibili": 0,
+      "sereno_25": 0,
+      "sereno_50": 0,
+      "secondi": 1
+    },
+    {
+      "sito": "controllo-giga-berlin",
+      "lat": 52.3985,
+      "escluse": 95,
+      "illeggibili": 0,
+      "sereno_25": 2,
+      "sereno_50": 1,
+      "secondi": 1
+    },
+    {
+      "sito": "controllo-giga-texas",
+      "lat": 30.2225,
+      "escluse": 53,
+      "illeggibili": 0,
+      "sereno_25": 1,
+      "sereno_50": 0,
+      "secondi": 2
+    },
+    {
+      "sito": "data4-equinix-cornaredo",
+      "lat": 45.47373,
+      "escluse": 73,
+      "illeggibili": 0,
+      "sereno_25": 6,
+      "sereno_50": 4,
+      "secondi": 2
+    },
+    {
+      "sito": "electric-boat-groton",
+      "lat": 41.3456,
+      "escluse": 125,
+      "illeggibili": 0,
+      "sereno_25": 2,
+      "sereno_50": 2,
+      "secondi": 2
+    },
+    {
+      "sito": "google-west-memphis-ar",
+      "lat": 35.116293,
+      "escluse": 119,
+      "illeggibili": 0,
+      "sereno_25": 7,
+      "sereno_50": 7,
+      "secondi": 2
+    },
+    {
+      "sito": "indonesia-nusantara-kipp",
+      "lat": -0.97339,
+      "escluse": 144,
+      "illeggibili": 0,
+      "sereno_25": 3,
+      "sereno_50": 3,
+      "secondi": 3
+    },
+    {
+      "sito": "istanbul-finans-merkezi",
+      "lat": 41.00162,
+      "escluse": 68,
+      "illeggibili": 0,
+      "sereno_25": 1,
+      "sereno_50": 1,
+      "secondi": 2
+    },
+    {
+      "sito": "meta-hyperion-la",
+      "lat": 32.477149,
+      "escluse": 104,
+      "illeggibili": 0,
+      "sereno_25": 7,
+      "sereno_50": 3,
+      "secondi": 2
+    },
+    {
+      "sito": "microsoft-fairwater-wi",
+      "lat": 42.67626,
+      "escluse": 42,
+      "illeggibili": 0,
+      "sereno_25": 1,
+      "sereno_50": 0,
+      "secondi": 1
+    },
+    {
+      "sito": "milano-arena-santa-giulia",
+      "lat": 45.44138,
+      "escluse": 37,
+      "illeggibili": 0,
+      "sereno_25": 3,
+      "sereno_50": 3,
+      "secondi": 1
+    },
+    {
+      "sito": "milano-mind-ex-expo",
+      "lat": 45.51968,
+      "escluse": 73,
+      "illeggibili": 0,
+      "sereno_25": 5,
+      "sereno_50": 3,
+      "secondi": 2
+    },
+    {
+      "sito": "milano-scalo-farini",
+      "lat": 45.49365,
+      "escluse": 37,
+      "illeggibili": 0,
+      "sereno_25": 1,
+      "sereno_50": 1,
+      "secondi": 1
+    },
+    {
+      "sito": "milano-villaggio-olimpico",
+      "lat": 45.4455,
+      "escluse": 37,
+      "illeggibili": 0,
+      "sereno_25": 3,
+      "sereno_50": 3,
+      "secondi": 1
+    },
+    {
+      "sito": "nasa-lc39a-starship",
+      "lat": 28.6086,
+      "escluse": 36,
+      "illeggibili": 0,
+      "sereno_25": 3,
+      "sereno_50": 3,
+      "secondi": 1
+    },
+    {
+      "sito": "rheinmetall-unterluss",
+      "lat": 52.85449,
+      "escluse": 95,
+      "illeggibili": 0,
+      "sereno_25": 2,
+      "sereno_50": 2,
+      "secondi": 2
+    },
+    {
+      "sito": "rheinmetall-varpalota",
+      "lat": 47.1887,
+      "escluse": 78,
+      "illeggibili": 0,
+      "sereno_25": 2,
+      "sereno_50": 2,
+      "secondi": 4
+    },
+    {
+      "sito": "rheinmetall-weeze-f35",
+      "lat": 51.5985,
+      "escluse": 203,
+      "illeggibili": 0,
+      "sereno_25": 9,
+      "sereno_50": 6,
+      "secondi": 4
+    },
+    {
+      "sito": "riyadh-diriyah-gate",
+      "lat": 24.733,
+      "escluse": 6,
+      "illeggibili": 0,
+      "sereno_25": 0,
+      "sereno_50": 0,
+      "secondi": 0
+    },
+    {
+      "sito": "riyadh-new-murabba-mukaab",
+      "lat": 24.80856,
+      "escluse": 6,
+      "illeggibili": 0,
+      "sereno_25": 0,
+      "sereno_50": 0,
+      "secondi": 0
+    },
+    {
+      "sito": "rwm-italia-domusnovas",
+      "lat": 39.34338,
+      "escluse": 36,
+      "illeggibili": 0,
+      "sereno_25": 1,
+      "sereno_50": 1,
+      "secondi": 1
+    },
+    {
+      "sito": "shura-island-red-sea",
+      "lat": 25.5042,
+      "escluse": 16,
+      "illeggibili": 0,
+      "sereno_25": 0,
+      "sereno_50": 0,
+      "secondi": 1
+    },
+    {
+      "sito": "sindalah-neom",
+      "lat": 28.0469,
+      "escluse": 3,
+      "illeggibili": 0,
+      "sereno_25": 0,
+      "sereno_50": 0,
+      "secondi": 0
+    },
+    {
+      "sito": "spaceport-kii-giappone",
+      "lat": 33.54466,
+      "escluse": 27,
+      "illeggibili": 0,
+      "sereno_25": 0,
+      "sereno_50": 0,
+      "secondi": 1
+    },
+    {
+      "sito": "spacex-starbase-olm",
+      "lat": 25.99695,
+      "escluse": 28,
+      "illeggibili": 0,
+      "sereno_25": 2,
+      "sereno_50": 1,
+      "secondi": 1
+    },
+    {
+      "sito": "sslv-kulasekarapattinam-india",
+      "lat": 8.36114,
+      "escluse": 25,
+      "illeggibili": 0,
+      "sereno_25": 1,
+      "sereno_50": 1,
+      "secondi": 1
+    },
+    {
+      "sito": "stack-siziano",
+      "lat": 45.32818,
+      "escluse": 37,
+      "illeggibili": 0,
+      "sereno_25": 0,
+      "sereno_50": 0,
+      "secondi": 1
+    },
+    {
+      "sito": "stargate-abilene-tx",
+      "lat": 32.50289,
+      "escluse": 88,
+      "illeggibili": 0,
+      "sereno_25": 7,
+      "sereno_50": 6,
+      "secondi": 2
+    },
+    {
+      "sito": "trojena-neom",
+      "lat": 28.7204,
+      "escluse": 5,
+      "illeggibili": 0,
+      "sereno_25": 1,
+      "sereno_50": 1,
+      "secondi": 2
+    },
+    {
+      "sito": "tusas-b420-kahramankazan",
+      "lat": 40.077,
+      "escluse": 37,
+      "illeggibili": 0,
+      "sereno_25": 0,
+      "sereno_50": 0,
+      "secondi": 2
+    },
+    {
+      "sito": "wenchang-hainan-cina",
+      "lat": 19.59591,
+      "escluse": 34,
+      "illeggibili": 0,
+      "sereno_25": 2,
+      "sereno_50": 1,
+      "secondi": 1
+    },
+    {
+      "sito": "wynn-al-marjan-island-rak",
+      "lat": 25.6875,
+      "escluse": 5,
+      "illeggibili": 0,
+      "sereno_25": 0,
+      "sereno_50": 0,
+      "secondi": 1
+    },
+    {
+      "sito": "xai-colossus-1-memphis",
+      "lat": 35.05968,
+      "escluse": 56,
+      "illeggibili": 0,
+      "sereno_25": 0,
+      "sereno_50": 0,
+      "secondi": 1
+    },
+    {
+      "sito": "xai-colossus-2-ms",
+      "lat": 34.99722,
+      "escluse": 56,
+      "illeggibili": 0,
+      "sereno_25": 0,
+      "sereno_50": 0,
+      "secondi": 1
+    }
+  ],
+  "siti_che_chiedono": []
+}
