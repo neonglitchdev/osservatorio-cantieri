@@ -61,6 +61,20 @@ function avvisa(testo) {
   if (testo) setTimeout(() => { if (a.textContent === testo) a.hidden = true; }, 9000);
 }
 
+// quota minima della telecamera: con il campo visivo di 60° su 1440 px, a 1200 m un pixel dello schermo copre ~1 m
+// (un pixel di Sentinel-2 ne occupa gia' 10); a 300 m ~0,24 m, il dettaglio del livello 19 di Esri Wayback
+const QUOTA_MINIMA = { satelliti: 1200, altaRis: 300 };
+
+function quotaMinima() {
+  const m = QUOTA_MINIMA[stato.altaRis ? "altaRis" : "satelliti"];
+  viewer.scene.screenSpaceCameraController.minimumZoomDistance = m;
+  const c = viewer.camera.positionCartographic;
+  if (c.height < m) viewer.camera.setView({
+    destination: Cesium.Cartesian3.fromRadians(c.longitude, c.latitude, m),
+    orientation: { heading: viewer.camera.heading, pitch: viewer.camera.pitch, roll: viewer.camera.roll },
+  });
+}
+
 function provider(url, credito, opz = {}) {
   return new Cesium.UrlTemplateImageryProvider({
     url, tilingScheme: new Cesium.WebMercatorTilingScheme(), maximumLevel: opz.max ?? 16,
@@ -81,7 +95,7 @@ function avviaGlobo() {
   sc.globe.maximumScreenSpaceError = 1.5;
   sc.globe.showGroundAtmosphere = true;
   sc.backgroundColor = Cesium.Color.BLACK;
-  sc.screenSpaceCameraController.minimumZoomDistance = 1200;
+  sc.screenSpaceCameraController.minimumZoomDistance = QUOTA_MINIMA.satelliti;
   viewer.cesiumWidget.screenSpaceEventHandler.removeInputAction(Cesium.ScreenSpaceEventType.LEFT_DOUBLE_CLICK);
   strato.base = viewer.imageryLayers.addImageryProvider(provider(eox(stato.anno), creditoEox(stato.anno), { max: 15 }));
   strato.nomi = viewer.imageryLayers.addImageryProvider(provider(
@@ -716,6 +730,7 @@ function legaComandi() {
     }
     stato.altaRis = !stato.altaRis;
     b.setAttribute("aria-pressed", String(stato.altaRis));
+    quotaMinima();
     aggiornaScene();
   });
   $("#mostra-cambio").addEventListener("click", (e) => {
