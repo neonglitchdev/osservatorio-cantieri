@@ -435,6 +435,7 @@ function aggiornaLettura() {
 function posizionaDivisore() {
   const c = viewer.scene.canvas.getBoundingClientRect();
   $("#divisore").style.left = `${c.left + c.width * stato.divisore}px`;
+  $("#divisore").setAttribute("aria-valuenow", String(Math.round(stato.divisore * 100)));
 }
 
 function trascinaDivisore() {
