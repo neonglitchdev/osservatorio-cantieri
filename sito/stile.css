@@ -20,7 +20,7 @@
   --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
 
   --largo: 392px;          /* pannello */
-  --alto-tempo: 176px;     /* strumento del tempo */
+  --alto-tempo: 64px;      /* strumento del tempo: basso nel mondo, alto con un cantiere aperto */
   --ombra-2: 0 2px 6px rgb(0 0 0 / 0.45), 0 8px 24px rgb(0 0 0 / 0.35);
 }
 
@@ -279,7 +279,7 @@ table.sensori td.n, table.sensori th.n { text-align: right; font-family: var(--m
 
 /* ---------------------------------------------------------------- telefono */
 @media (max-width: 760px) {
-  :root { --largo: 0px; --alto-tempo: 168px; --alto-foglio: 42dvh; }
+  :root { --largo: 0px; --alto-tempo: 92px; --alto-foglio: 42dvh; }
   #globo { bottom: calc(var(--alto-tempo) + var(--alto-foglio)); left: 0; }
   #pannello {
     top: auto; right: 0; width: auto; height: var(--alto-foglio);
@@ -309,6 +309,9 @@ table.sensori td.n, table.sensori th.n { text-align: right; font-family: var(--m
   .crediti { bottom: calc(var(--alto-tempo) + var(--alto-foglio) + var(--s1)); max-width: 90vw; }
   .legenda .rampa { width: 96px; }
 }
+
+body.con-sito { --alto-tempo: 176px; }
+@media (max-width: 760px) { body.con-sito { --alto-tempo: 168px; } }
 
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }

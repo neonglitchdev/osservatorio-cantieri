@@ -613,6 +613,8 @@ function impostaTempoSito(acceso) {
   $("#legenda").hidden = !acceso;
   $("#invito").hidden = acceso;
   $("#anni").hidden = acceso;
+  document.body.classList.toggle("con-sito", acceso);
+  requestAnimationFrame(() => { viewer.resize(); posizionaDivisore(); viewer.scene.requestRender(); });
   if (acceso) {
     const a = 2019, b = new Date().getUTCFullYear();
     $("#legenda").innerHTML = `<span>Data del cambiamento</span><span class="num">${a}</span><span class="rampa" style="background:linear-gradient(90deg, ${RAMPA.join(",")})"></span><span class="num">oggi</span><span>· pieno: ottico e radar · tenue: un solo satellite · fascia chiara: riferimento 2017-2018</span>`;
