@@ -148,14 +148,14 @@ function segnaposti() {
   for (const s of stato.siti) {
     const st = SETTORI[s.settore] || SETTORI.controllo;
     s._entita = viewer.entities.add({
-      position: Cesium.Cartesian3.fromDegrees(s.lon, s.lat),
-      billboard: { image: disegnaForma(st.forma, st.colore), disableDepthTestDistance: Number.POSITIVE_INFINITY },
+      // 30 m sopra l'ellissoide e col test di profondita': senza, i segnaposti dell'altra faccia del globo si vedevano attraverso la Terra
+      position: Cesium.Cartesian3.fromDegrees(s.lon, s.lat, 30),
+      billboard: { image: disegnaForma(st.forma, st.colore) },
       label: {
         text: s.nome, font: "500 13px Archivo, Arial, sans-serif", fillColor: Cesium.Color.fromCssColorString("#e9ecef"),
         outlineColor: Cesium.Color.BLACK, outlineWidth: 3, style: Cesium.LabelStyle.FILL_AND_OUTLINE,
         horizontalOrigin: Cesium.HorizontalOrigin.LEFT, pixelOffset: new Cesium.Cartesian2(14, 0),
         distanceDisplayCondition: new Cesium.DistanceDisplayCondition(0, 2_600_000),
-        disableDepthTestDistance: Number.POSITIVE_INFINITY,
       },
     });
     s._entita.sitoId = s.id;
