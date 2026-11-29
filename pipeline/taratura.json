@@ -1,0 +1,48 @@
+[
+ {
+  "id": "controllo-giga-berlin",
+  "nome": "Tesla Giga Berlin",
+  "settore": "controllo",
+  "atteso": "cambia",
+  "paese": "DE",
+  "luogo": "Grünheide, Brandeburgo",
+  "lat": 52.3985,
+  "lon": 13.7925,
+  "mezzo_lato_km": 1.0,
+  "cosa": "Controllo positivo: fabbrica su bosco tagliato, taglio iniziato a febbraio 2020",
+  "committente": "Tesla",
+  "inizio_lavori": "2020-02",
+  "stato": "completato 2022",
+  "fonti": [
+   {
+    "titolo": "Wikipedia, Gigafactory Berlin-Brandenburg",
+    "url": "https://en.wikipedia.org/wiki/Gigafactory_Berlin-Brandenburg"
+   }
+  ],
+  "verifica_coordinate": "Wikipedia",
+  "perche_conta": "Data d'inizio certa al mese: misura il ritardo del metodo"
+ },
+ {
+  "id": "controllo-giga-texas",
+  "nome": "Tesla Giga Texas",
+  "settore": "controllo",
+  "atteso": "cambia",
+  "paese": "US",
+  "luogo": "Austin, Texas",
+  "lat": 30.2225,
+  "lon": -97.617,
+  "mezzo_lato_km": 1.5,
+  "cosa": "Controllo positivo: fabbrica su terreno agricolo, lavori iniziati a luglio 2020",
+  "committente": "Tesla",
+  "inizio_lavori": "2020-07",
+  "stato": "completato 2022",
+  "fonti": [
+   {
+    "titolo": "Wikipedia, Gigafactory Texas",
+    "url": "https://en.wikipedia.org/wiki/Gigafactory_Texas"
+   }
+  ],
+  "verifica_coordinate": "Wikipedia",
+  "perche_conta": "Data d'inizio certa al mese: misura il ritardo del metodo"
+ }
+]

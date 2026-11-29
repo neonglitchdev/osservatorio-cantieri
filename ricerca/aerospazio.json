@@ -1,0 +1,144 @@
+[
+  {
+    "id": "wenchang-hainan-cina",
+    "nome": "Sito commerciale di lancio di Wenchang",
+    "settore": "aerospazio",
+    "paese": "CN",
+    "luogo": "Wenchang, Hainan, Cina",
+    "lat": 19.59591,
+    "lon": 110.93079,
+    "mezzo_lato_km": 0.9,
+    "cosa": "Sito di lancio per vettori commerciali su circa 133 ettari di costa, con piazzali, rampe e capannoni; prima fase costruita fra il 2022 e il 2023, seconda fase in corso nel 2025",
+    "committente": "Hainan International Commercial Aerospace Launch Co. (HICAL), joint venture del governo dell'Hainan e di tre gruppi statali",
+    "inizio_lavori": "2022-07",
+    "stato": "in costruzione",
+    "fonti": [
+      {
+        "titolo": "Global Times: China's first spaceport for commercial launches starts construction in Wenchang, Hainan (luglio 2022)",
+        "url": "https://www.globaltimes.cn/page/202207/1269922.shtml"
+      },
+      {
+        "titolo": "hiHainan: China's 1st Commercial Spacecraft Launch Site Begins Construction in Hainan (8 luglio 2022)",
+        "url": "https://www.hicn.cn/system/2022/07/08/032791697.shtml"
+      },
+      {
+        "titolo": "Xinhua via gov.cn: First commercial space launch site reaches construction milestone (29 dicembre 2023)",
+        "url": "https://english.www.gov.cn/news/202312/29/content_WS658ec149c6d0868f4e8e29c3.html"
+      }
+    ],
+    "verifica_coordinate": "Nominatim/OSM, nodo 'Hainan Commercial Space Launch Site' (launch_complex): 19.5959109, 110.9307939. Non il sito statale di Wenchang (19.6145, 110.9511, Wikipedia). Tessera 2018: costa e bosco, nessun piazzale. Tessera 2025: complesso di capannoni grigi, piazzali e strade nel riquadro, con la costa a sud. Tessera 2017 vuota (nodata): riferimento 2018. Cambio netto. Il numero di rampe varia fra le fonti: non lo scrivo.",
+    "perche_conta": "Cambio netto e datato (inizio luglio 2022) su un'impronta di circa 133 ettari: il caso piu' pulito del settore."
+  },
+  {
+    "id": "bowen-orbital-spaceport-australia",
+    "nome": "Bowen Orbital Spaceport (Abbot Point)",
+    "settore": "aerospazio",
+    "paese": "AU",
+    "luogo": "Bowen (Abbot Point), Queensland, Australia",
+    "lat": -19.95835,
+    "lon": 148.11356,
+    "mezzo_lato_km": 0.5,
+    "cosa": "Spazioporto per il piccolo lanciatore orbitale Gilmour Eris: piazzali, rampa e strade nuove su terreno prima boscato; aperto nell'aprile 2024",
+    "committente": "Gilmour Space Technologies",
+    "inizio_lavori": "2022-02",
+    "stato": "completato 2024",
+    "fonti": [
+      {
+        "titolo": "New Space Economy: Bowen Spaceport, Australia's Gateway to the Stars (28 febbraio 2025; lavori veri dopo l'approvazione dei lavori preliminari del febbraio 2022)",
+        "url": "https://newspaceeconomy.ca/2025/02/28/bowen-spaceport-australias-gateway-to-the-stars/"
+      },
+      {
+        "titolo": "KeepTrack: Australia Tries for Orbit Again at Bowen (approvazione statale del maggio 2021)",
+        "url": "https://keeptrack.space/deep-dive/bowen-orbital-spaceport"
+      },
+      {
+        "titolo": "Orbit Codex: Bowen Orbital Spaceport (licenza di marzo 2024, apertura del 4 aprile 2024)",
+        "url": "https://orbitcodex.com/facilities/bowen-orbital-spaceport"
+      }
+    ],
+    "verifica_coordinate": "Nominatim/OSM, nodo 'Bowen Orbital Spaceport' (Abbot Point Road): -19.9591566, 148.1137236. Il punto cadeva sul bordo dell'area disboscata: ricentrato di circa 90 m a nord e 20 m a ovest, sui piazzali (-19.95835, 148.11356). Tessera 2018: terreno chiaro, bosco e una cava gia' presente a sinistra. Tessera 2025: piazzali di terra nuda e strade a destra del centro, che nella 2018 non ci sono (lettura a occhio). Tessera 2017 vuota (nodata): riferimento 2018.",
+    "perche_conta": "Impronta di qualche decina di ettari su terreno prima boscato, con piazzali e strade che in tre anni passano da bosco a cantiere e spazioporto aperto."
+  },
+  {
+    "id": "sslv-kulasekarapattinam-india",
+    "nome": "Complesso di lancio SSLV di Kulasekarapattinam",
+    "settore": "aerospazio",
+    "paese": "IN",
+    "luogo": "Kulasekarapattinam, Tamil Nadu, India",
+    "lat": 8.36114,
+    "lon": 78.01855,
+    "mezzo_lato_km": 1.0,
+    "cosa": "Complesso di lancio per il piccolo lanciatore SSLV: terreno di duna e bosco portato a suolo nudo con una strada di cantiere; circa 900 ettari assegnati, lavori iniziali su una parte",
+    "committente": "ISRO (Indian Space Research Organisation)",
+    "inizio_lavori": "2025-03",
+    "stato": "in costruzione",
+    "fonti": [
+      {
+        "titolo": "ISRO: Commencement of the construction of SSLV Launch Complex at Kulasekarapattinam, Tamil Nadu (inizio il 5 marzo 2025)",
+        "url": "https://www.isro.gov.in/SSLVLaunchComplexKulasekarapattinam.html"
+      },
+      {
+        "titolo": "Orbital Today: ISRO Breaks Ground On Kulasekarapattinam Launch Site (9 marzo 2025)",
+        "url": "https://orbitaltoday.com/2025/03/09/isro-breaks-ground-kulasekarapattinam-launch-site/"
+      },
+      {
+        "titolo": "DTNext: Construction of ISRO's third spaceport begins at TN's Kulasekarapattinam",
+        "url": "https://www.dtnext.in/news/tamilnadu/construction-of-isros-third-spaceport-begins-at-tns-kulasekarapattinam-825187"
+      }
+    ],
+    "verifica_coordinate": "Wikipedia, voce 'SSLV Launch Complex': 8.36123, 78.01572, che cadeva sul bordo della zona di lavoro. Ricentrato sul suolo nudo della tessera 2025, circa 300 m a est: 8.36114, 78.01855. Tessera 2018: duna e bosco. Tessera 2017 vuota (nodata). Tessera 2025: suolo arancione nudo e strada rettilinea lungo la costa. Cambio moderato: il riquadro di 1 km non copre tutti i 900 ettari assegnati.",
+    "perche_conta": "Primo spazioporto indiano dedicato al piccolo lanciatore, su terreno di duna e bosco; l'avvio dei lavori e' datato dall'ISRO."
+  },
+  {
+    "id": "andoya-spaceport-norvegia",
+    "nome": "Andøya Spaceport",
+    "settore": "aerospazio",
+    "paese": "NO",
+    "luogo": "Andøya (Børvågen, presso Andenes), Nordland, Norvegia",
+    "lat": 69.29417,
+    "lon": 16.02083,
+    "mezzo_lato_km": 0.6,
+    "cosa": "Spazioporto orbitale per piccoli lanciatori (Isar Aerospace): rampa A e piazzali su bosco e brughiera, con strada di accesso; rampa A finita nell'ottobre 2023",
+    "committente": "Andøya Space AS",
+    "inizio_lavori": "2022-03",
+    "stato": "completato 2023",
+    "fonti": [
+      {
+        "titolo": "Andøya Space, news sullo spazioporto: 'Started construction of the first launch pad in March 2022', completata la prima fase nell'ottobre 2023",
+        "url": "https://andoyaspace.no/news-articles/category/spaceport/"
+      },
+      {
+        "titolo": "Wikipedia: Andøya Space (coordinate e cronologia dello spazioporto)",
+        "url": "https://en.wikipedia.org/wiki/And%C3%B8ya_Space"
+      }
+    ],
+    "verifica_coordinate": "Wikipedia, voce 'Andøya Space': 69.29417, 16.02083, in zona Andenes/Børvågen. Tessera 2017: bosco e laghi. Tessera 2025: area grigia di terra nuda e strada di accesso nel quadrante nord-ovest del riquadro, a poche centinaia di metri dal punto. Cambio visibile. Il footprint non e' misurato: la stima e' a occhio. La seconda fonte e' di tipo enciclopedico, meno primaria della prima.",
+    "perche_conta": "Spazioporto gia' operativo su terreno che nella tessera 2017 era bosco e laghi: un caso di controllo per il metodo, con data di avvio dichiarata dall'operatore."
+  },
+  {
+    "id": "spaceport-kii-giappone",
+    "nome": "Spaceport Kii (Kushimoto)",
+    "settore": "aerospazio",
+    "paese": "JP",
+    "luogo": "Kushimoto, prefettura di Wakayama, Giappone",
+    "lat": 33.54466,
+    "lon": 135.88881,
+    "mezzo_lato_km": 0.4,
+    "cosa": "Spazioporto per il piccolo lanciatore Kairos di Space One: piattaforma di lancio ed edifici di supporto su versante prima boscato",
+    "committente": "Space One Co., Ltd. (costruttore: Shimizu Corporation)",
+    "inizio_lavori": "2019-11",
+    "stato": "completato 2021",
+    "fonti": [
+      {
+        "titolo": "Wikipedia: Spaceport Kii (cerimonia di avvio del 19 novembre 2019, costruzione 2019-2021)",
+        "url": "https://en.wikipedia.org/wiki/Spaceport_Kii"
+      },
+      {
+        "titolo": "Shimizu Corporation: Participating in Small Rocket Launching Business (ruolo nella progettazione e costruzione dello spazioporto)",
+        "url": "https://www.shimz.co.jp/en/topics/frontier/item01/index.html"
+      }
+    ],
+    "verifica_coordinate": "Wikipedia 'Spaceport Kii': 33.5443, 135.8895. Nodo OSM 'Spaceport Kii': 33.5451, 135.8882. Ricentrato sul terreno nudo della tessera 2025, circa 80 m a ovest e 50 m a nord del punto Wikipedia: 33.54466, 135.88881. Tessera 2017 vuota (nodata); 2018: bosco continuo; 2025: terreno nudo e chiaro con strada nel centro-basso del riquadro. Cambio moderato. Footprint non verificato: la fonte dei 15 ettari e' debole. Completamento 2021 da fonti non primarie.",
+    "perche_conta": "Spazioporto giapponese per piccoli lanciatori orbitali: un taglio di suolo visibile su una collina boscosa, con cantiere datato al novembre 2019."
+  }
+]

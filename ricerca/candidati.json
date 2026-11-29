@@ -1,0 +1,183 @@
+[
+ {
+  "id": "xai-colossus-1-memphis",
+  "nome": "xAI Colossus 1",
+  "settore": "ai",
+  "paese": "US",
+  "luogo": "Memphis, Tennessee",
+  "lat": 35.05968,
+  "lon": -90.15763,
+  "mezzo_lato_km": 0.8,
+  "cosa": "Supercalcolatore di xAI nell'ex stabilimento Electrolux, con turbine a gas e sottostazione nuove",
+  "committente": "xAI",
+  "inizio_lavori": "2024-05",
+  "stato": "in esercizio dal 2024",
+  "fonti": [
+   {
+    "titolo": "Wikipedia, Colossus (supercomputer)",
+    "url": "https://en.wikipedia.org/wiki/Colossus_(supercomputer)"
+   },
+   {
+    "titolo": "OpenStreetMap: xAI Colossus Memphis",
+    "url": "https://www.openstreetmap.org/search?query=xAI%20Colossus%20Memphis"
+   }
+  ],
+  "verifica_coordinate": "Poligono industriale «xAI Colossus», 3231 Paul R Lowry Road (OpenStreetMap)",
+  "perche_conta": "Il primo campus AI da 100.000 GPU, costruito in pochi mesi dentro una fabbrica esistente",
+  "nota": "Candidato aggiunto dalla misura: coordinate dal poligono OpenStreetMap, data d'inizio dalle pagine pubbliche, da ricontrollare su una fonte primaria."
+ },
+ {
+  "id": "nasa-lc39a-starship",
+  "nome": "LC-39A, torre Starship",
+  "settore": "aerospazio",
+  "paese": "US",
+  "luogo": "Kennedy Space Center, Florida",
+  "lat": 28.6086,
+  "lon": -80.6041,
+  "mezzo_lato_km": 0.7,
+  "cosa": "Torre di lancio e serbatoi per Starship accanto alla rampa storica dell'Apollo",
+  "committente": "SpaceX",
+  "inizio_lavori": "2021-12",
+  "stato": "in costruzione",
+  "fonti": [
+   {
+    "titolo": "Wikipedia, Kennedy Space Center Launch Complex 39A",
+    "url": "https://en.wikipedia.org/wiki/Kennedy_Space_Center_Launch_Complex_39A"
+   },
+   {
+    "titolo": "OpenStreetMap: Launch Complex 39A",
+    "url": "https://www.openstreetmap.org/search?query=Launch%20Complex%2039A"
+   }
+  ],
+  "verifica_coordinate": "Poligono «Launch Complex 39A» (OpenStreetMap, area industriale)",
+  "perche_conta": "La seconda base di Starship, sulla costa della Florida",
+  "nota": "Candidato aggiunto dalla misura: coordinate dal poligono OpenStreetMap, data d'inizio dalle pagine pubbliche, da ricontrollare su una fonte primaria."
+ },
+ {
+  "id": "spacex-starbase-olm",
+  "nome": "Starbase, sito di lancio",
+  "settore": "aerospazio",
+  "paese": "US",
+  "luogo": "Boca Chica, Texas",
+  "lat": 25.99695,
+  "lon": -97.15697,
+  "mezzo_lato_km": 0.8,
+  "cosa": "Rampe orbitali, torri e serbatoi di Starship",
+  "committente": "SpaceX",
+  "inizio_lavori": "2019",
+  "stato": "in esercizio e in ampliamento",
+  "fonti": [
+   {
+    "titolo": "Wikipedia, SpaceX Starbase",
+    "url": "https://en.wikipedia.org/wiki/SpaceX_Starbase"
+   },
+   {
+    "titolo": "OpenStreetMap: Starbase Texas",
+    "url": "https://www.openstreetmap.org/search?query=Starbase%20Texas"
+   }
+  ],
+  "verifica_coordinate": "Punto della rampa orbitale (Orbital Launch Mount); il comune di Starbase in OpenStreetMap lo contiene",
+  "perche_conta": "Il cantiere aerospaziale piu' veloce del mondo, con cambiamenti visibili a ogni passaggio",
+  "nota": "Candidato aggiunto dalla misura: coordinate dal poligono OpenStreetMap, data d'inizio dalle pagine pubbliche, da ricontrollare su una fonte primaria."
+ },
+ {
+  "id": "milano-villaggio-olimpico",
+  "nome": "Villaggio Olimpico Milano Cortina",
+  "settore": "immobiliare",
+  "paese": "IT",
+  "luogo": "Milano, Lombardia",
+  "lat": 45.4455,
+  "lon": 9.2055,
+  "mezzo_lato_km": 0.6,
+  "cosa": "Villaggio degli atleti dei Giochi 2026 nello Scalo di Porta Romana, poi residenze per studenti",
+  "committente": "COIMA, Covivio, Prada Holding",
+  "inizio_lavori": "2023",
+  "stato": "completato 2025",
+  "fonti": [
+   {
+    "titolo": "OpenStreetMap: Villaggio Olimpico Milano",
+    "url": "https://www.openstreetmap.org/search?query=Villaggio%20Olimpico%20Milano"
+   }
+  ],
+  "verifica_coordinate": "Poligono landuse=construction «Villaggio Olimpico 2026 - Parco Porta Romana» (OpenStreetMap)",
+  "perche_conta": "Il cantiere immobiliare olimpico di Milano, primo pezzo della rigenerazione dello Scalo Romana",
+  "nota": "Candidato aggiunto dalla misura: coordinate dal poligono OpenStreetMap, data d'inizio dalle pagine pubbliche, da ricontrollare su una fonte primaria."
+ },
+ {
+  "id": "rheinmetall-unterluss",
+  "nome": "Rheinmetall, munizioni di Unterlüß",
+  "settore": "difesa",
+  "paese": "DE",
+  "luogo": "Unterlüß, Bassa Sassonia",
+  "lat": 52.85449,
+  "lon": 10.31048,
+  "mezzo_lato_km": 1.0,
+  "cosa": "Nuova fabbrica di proiettili d'artiglieria da 155 mm accanto allo stabilimento storico",
+  "committente": "Rheinmetall",
+  "inizio_lavori": "2024-02",
+  "stato": "in esercizio dal 2025",
+  "fonti": [
+   {
+    "titolo": "Wikipedia, Unterlüß",
+    "url": "https://de.wikipedia.org/wiki/Unterl%C3%BC%C3%9F"
+   },
+   {
+    "titolo": "OpenStreetMap: Rheinmetall Unterlüß",
+    "url": "https://www.openstreetmap.org/search?query=Rheinmetall%20Unterlüß"
+   }
+  ],
+  "verifica_coordinate": "Poligono «Rheinmetall Waffe Munition GmbH, Niederlassung Unterlüß» (OpenStreetMap)",
+  "perche_conta": "La piu' grande fabbrica di munizioni d'Europa, simbolo del riarmo tedesco",
+  "nota": "Candidato aggiunto dalla misura: coordinate dal poligono OpenStreetMap, data d'inizio dalle pagine pubbliche, da ricontrollare su una fonte primaria."
+ },
+ {
+  "id": "rheinmetall-weeze-f35",
+  "nome": "Rheinmetall, fusoliere F-35 di Weeze",
+  "settore": "difesa",
+  "paese": "DE",
+  "luogo": "Weeze, Renania Settentrionale-Vestfalia",
+  "lat": 51.5985,
+  "lon": 6.13603,
+  "mezzo_lato_km": 0.5,
+  "cosa": "Stabilimento per le sezioni centrali della fusoliera dell'F-35 all'aeroporto di Weeze",
+  "committente": "Rheinmetall, Northrop Grumman, Lockheed Martin",
+  "inizio_lavori": "2023",
+  "stato": "in esercizio dal 2025",
+  "fonti": [
+   {
+    "titolo": "OpenStreetMap: Rheinmetall Weeze",
+    "url": "https://www.openstreetmap.org/search?query=Rheinmetall%20Weeze"
+   }
+  ],
+  "verifica_coordinate": "Edificio «Rheinmetall Aviation Services GmbH», Limburger Tor 284 (OpenStreetMap)",
+  "perche_conta": "La Germania entra nella catena di produzione dell'F-35",
+  "nota": "Candidato aggiunto dalla misura: coordinate dal poligono OpenStreetMap, data d'inizio dalle pagine pubbliche, da ricontrollare su una fonte primaria."
+ },
+ {
+  "id": "electric-boat-groton",
+  "nome": "Electric Boat, cantiere di Groton",
+  "settore": "difesa",
+  "paese": "US",
+  "luogo": "Groton, Connecticut",
+  "lat": 41.3456,
+  "lon": -72.08015,
+  "mezzo_lato_km": 0.8,
+  "cosa": "Ampliamento del cantiere dei sottomarini: South Yard Assembly Building e nuove banchine per la classe Columbia",
+  "committente": "General Dynamics Electric Boat",
+  "inizio_lavori": "2019",
+  "stato": "in costruzione",
+  "fonti": [
+   {
+    "titolo": "Wikipedia, Electric Boat",
+    "url": "https://en.wikipedia.org/wiki/Electric_Boat"
+   },
+   {
+    "titolo": "OpenStreetMap: Electric Boat Groton",
+    "url": "https://www.openstreetmap.org/search?query=Electric%20Boat%20Groton"
+   }
+  ],
+  "verifica_coordinate": "Poligono industriale «General Dynamics Electric Boat» (OpenStreetMap)",
+  "perche_conta": "Il cantiere dei sottomarini nucleari della classe Columbia",
+  "nota": "Candidato aggiunto dalla misura: coordinate dal poligono OpenStreetMap, data d'inizio dalle pagine pubbliche, da ricontrollare su una fonte primaria."
+ }
+]

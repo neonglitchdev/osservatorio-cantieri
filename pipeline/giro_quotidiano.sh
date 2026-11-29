@@ -1,0 +1,14 @@
+#!/bin/zsh
+# G.1 – ogni mattina: passaggi nuovi dei tre satelliti per tutti i siti, poi pubblicazione. Codice, nessun modello.
+set -uo pipefail
+R=/Volumes/Samsung/Progetti/osservatorio-cantieri
+[[ -d $R/.venv ]] || { echo "$(date '+%F %T') Samsung staccato: giro saltato"; exit 0; }
+cd $R
+mkdir -p log
+L=log/giro-$(date +%F).log
+echo "$(date '+%F %T') inizio" >> $L
+.venv/bin/python pipeline/osserva.py >> $L 2>&1
+esito=$?
+echo "$(date '+%F %T') misura finita, uscita $esito" >> $L
+pipeline/pubblica.sh >> $L 2>&1 && echo "$(date '+%F %T') pubblicato" >> $L
+exit $esito

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Osservatorio dei cantieri</title>
+<meta name="description" content="Globo dei cantieri di difesa, aerospazio, data center AI, immobiliare e hospitality, misurati a ogni passaggio di Sentinel-2, Landsat 8/9 e Sentinel-1.">
+<meta name="theme-color" content="#07090b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/cesium@1.147.0/Build/Cesium/Widgets/widgets.css">
+<link rel="stylesheet" href="stile.css">
+<script>window.CESIUM_BASE_URL = "https://cdn.jsdelivr.net/npm/cesium@1.147.0/Build/Cesium/";</script>
+<script src="https://cdn.jsdelivr.net/npm/cesium@1.147.0/Build/Cesium/Cesium.js"></script>
+</head>
+<body>
+<main id="globo" aria-label="Globo con le immagini satellitari"></main>
+
+<aside id="pannello" aria-label="Cantieri">
+  <header class="testata">
+    <h1>Osservatorio dei cantieri</h1>
+    <p class="fonti-riga" id="fonti-riga">Sentinel-2 · Landsat 8/9 · Sentinel-1</p>
+    <button class="riduci" id="riduci" type="button" aria-expanded="true" aria-controls="pannello">Riduci</button>
+  </header>
+
+  <section id="vista-elenco" aria-label="Elenco dei cantieri">
+    <div class="filtri" id="filtri" role="group" aria-label="Settori da mostrare"></div>
+    <div class="strumenti">
+      <input type="search" id="cerca" placeholder="Cerca nome, luogo o paese" aria-label="Cerca un cantiere" autocomplete="off">
+      <select id="ordina" aria-label="Ordine dell'elenco">
+        <option value="attivi">Più attivi adesso</option>
+        <option value="ettari">Più ettari cambiati</option>
+        <option value="recenti">Inizio misurato più recente</option>
+        <option value="nome">Nome</option>
+      </select>
+    </div>
+    <p class="stato-elenco" id="stato-elenco" aria-live="polite">Carico i cantieri…</p>
+    <ol class="elenco" id="elenco"></ol>
+    <div class="vuoto" id="elenco-vuoto" hidden>
+      <p>Nessun cantiere con questi filtri.</p>
+      <button type="button" class="pulsante" id="azzera">Mostra tutti i settori</button>
+    </div>
+  </section>
+
+  <section id="vista-scheda" aria-label="Scheda del cantiere" hidden>
+    <button type="button" class="indietro" id="indietro">← Tutti i cantieri</button>
+    <div id="scheda"></div>
+  </section>
+</aside>
+
+<section id="tempo" aria-label="Tempo e immagini">
+  <div class="tempo-riga">
+    <div class="anni" id="anni" role="group" aria-label="Mosaico annuale di Sentinel-2"></div>
+    <div class="comandi-sito" id="comandi-sito" hidden>
+      <div class="intervallo" role="group" aria-label="Intervallo della linea del tempo">
+        <button type="button" data-intervallo="tutto" aria-pressed="true">Dal 2017</button>
+        <button type="button" data-intervallo="365" aria-pressed="false">12 mesi</button>
+        <button type="button" data-intervallo="90" aria-pressed="false">90 giorni</button>
+      </div>
+      <div class="lati" role="group" aria-label="Lato del confronto che riceve il prossimo passaggio">
+        <button type="button" id="lato-A" data-lato="A" aria-pressed="false">A <span></span></button>
+        <button type="button" id="lato-B" data-lato="B" aria-pressed="true">B <span></span></button>
+      </div>
+      <button type="button" class="interruttore" id="confronto" aria-pressed="true">Confronto</button>
+      <button type="button" class="interruttore" id="mostra-cambio" aria-pressed="true">Mappa del cambiamento</button>
+    </div>
+  </div>
+  <div class="linea" id="linea" tabindex="0" role="slider" aria-label="Passaggi dei satelliti" aria-valuemin="0" aria-valuemax="0" aria-valuenow="0" aria-valuetext="Scegli un cantiere" hidden>
+    <canvas id="linea-tela"></canvas>
+    <div class="suggerimento" id="suggerimento" hidden></div>
+  </div>
+  <div class="legenda" id="legenda" hidden></div>
+  <p class="invito" id="invito">Scegli un cantiere sul globo o nell'elenco: si aprono i passaggi dei tre satelliti, dal 2017 a oggi.</p>
+</section>
+
+<div class="lettura" id="lettura" aria-live="polite"></div>
+<div class="divisore" id="divisore" role="separator" aria-orientation="vertical" aria-label="Divisore del confronto: frecce per spostarlo" tabindex="0" hidden><span></span></div>
+<div class="avviso" id="avviso" role="alert" hidden></div>
+<div class="crediti" id="crediti"></div>
+
+<script src="app.js"></script>
+</body>
+</html>

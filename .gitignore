@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+log/
+pipeline/stato/
+sito/dati/
+ricerca/tessere/
+.DS_Store

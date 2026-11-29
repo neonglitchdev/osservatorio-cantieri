@@ -1,0 +1,812 @@
+[
+  {
+    "sito": "controllo-firenze-centro",
+    "atteso": "fermo",
+    "sensore": "S2",
+    "rmse_min": 0.03,
+    "quota": 0.04973333333333333,
+    "inizio": "2021-11-24",
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-firenze-centro",
+    "atteso": "fermo",
+    "sensore": "S2",
+    "rmse_min": 0.03,
+    "quota": 0.033244444444444445,
+    "inizio": "2022-04-18",
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-firenze-centro",
+    "atteso": "fermo",
+    "sensore": "S2",
+    "rmse_min": 0.04,
+    "quota": 0.030222222222222223,
+    "inizio": "2022-10-05",
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-firenze-centro",
+    "atteso": "fermo",
+    "sensore": "S2",
+    "rmse_min": 0.04,
+    "quota": 0.021066666666666668,
+    "inizio": "2023-02-07",
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-firenze-centro",
+    "atteso": "fermo",
+    "sensore": "S2",
+    "rmse_min": 0.05,
+    "quota": 0.01711111111111111,
+    "inizio": "2022-11-24",
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-firenze-centro",
+    "atteso": "fermo",
+    "sensore": "S2",
+    "rmse_min": 0.05,
+    "quota": 0.012311111111111111,
+    "inizio": "2024-11-23",
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-firenze-centro",
+    "atteso": "fermo",
+    "sensore": "LS",
+    "rmse_min": 0.03,
+    "quota": 0.0092,
+    "inizio": null,
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-firenze-centro",
+    "atteso": "fermo",
+    "sensore": "LS",
+    "rmse_min": 0.03,
+    "quota": 0.006622222222222222,
+    "inizio": null,
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-firenze-centro",
+    "atteso": "fermo",
+    "sensore": "LS",
+    "rmse_min": 0.04,
+    "quota": 0.0013333333333333333,
+    "inizio": null,
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-firenze-centro",
+    "atteso": "fermo",
+    "sensore": "LS",
+    "rmse_min": 0.04,
+    "quota": 0.0007111111111111111,
+    "inizio": null,
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-firenze-centro",
+    "atteso": "fermo",
+    "sensore": "LS",
+    "rmse_min": 0.05,
+    "quota": 8.888888888888889e-05,
+    "inizio": null,
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-firenze-centro",
+    "atteso": "fermo",
+    "sensore": "LS",
+    "rmse_min": 0.05,
+    "quota": 0.0,
+    "inizio": null,
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-firenze-centro",
+    "atteso": "fermo",
+    "sensore": "S1",
+    "rmse_min": 1.5,
+    "quota": 0.0009777777777777777,
+    "inizio": null,
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-firenze-centro",
+    "atteso": "fermo",
+    "sensore": "S1",
+    "rmse_min": 1.5,
+    "quota": 0.0006666666666666666,
+    "inizio": null,
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-firenze-centro",
+    "atteso": "fermo",
+    "sensore": "S1",
+    "rmse_min": 2.0,
+    "quota": 0.0008444444444444444,
+    "inizio": null,
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-firenze-centro",
+    "atteso": "fermo",
+    "sensore": "S1",
+    "rmse_min": 2.0,
+    "quota": 0.0006222222222222223,
+    "inizio": null,
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-firenze-centro",
+    "atteso": "fermo",
+    "sensore": "S1",
+    "rmse_min": 2.5,
+    "quota": 0.0006666666666666666,
+    "inizio": null,
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-firenze-centro",
+    "atteso": "fermo",
+    "sensore": "S1",
+    "rmse_min": 2.5,
+    "quota": 0.0003111111111111111,
+    "inizio": null,
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-acropoli",
+    "atteso": "fermo",
+    "sensore": "S2",
+    "rmse_min": 0.03,
+    "quota": 0.15146666666666667,
+    "inizio": "2020-10-27",
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-acropoli",
+    "atteso": "fermo",
+    "sensore": "S2",
+    "rmse_min": 0.03,
+    "quota": 0.1212,
+    "inizio": "2021-11-06",
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-acropoli",
+    "atteso": "fermo",
+    "sensore": "S2",
+    "rmse_min": 0.04,
+    "quota": 0.08088888888888889,
+    "inizio": "2022-04-25",
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-acropoli",
+    "atteso": "fermo",
+    "sensore": "S2",
+    "rmse_min": 0.04,
+    "quota": 0.061955555555555555,
+    "inizio": "2022-07-04",
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-acropoli",
+    "atteso": "fermo",
+    "sensore": "S2",
+    "rmse_min": 0.05,
+    "quota": 0.04391111111111111,
+    "inizio": "2022-10-02",
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-acropoli",
+    "atteso": "fermo",
+    "sensore": "S2",
+    "rmse_min": 0.05,
+    "quota": 0.032044444444444445,
+    "inizio": "2022-10-17",
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-acropoli",
+    "atteso": "fermo",
+    "sensore": "LS",
+    "rmse_min": 0.03,
+    "quota": 0.016755555555555555,
+    "inizio": "2026-05-29",
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-acropoli",
+    "atteso": "fermo",
+    "sensore": "LS",
+    "rmse_min": 0.03,
+    "quota": 0.008355555555555555,
+    "inizio": null,
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-acropoli",
+    "atteso": "fermo",
+    "sensore": "LS",
+    "rmse_min": 0.04,
+    "quota": 0.0030666666666666668,
+    "inizio": null,
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-acropoli",
+    "atteso": "fermo",
+    "sensore": "LS",
+    "rmse_min": 0.04,
+    "quota": 0.0004,
+    "inizio": null,
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-acropoli",
+    "atteso": "fermo",
+    "sensore": "LS",
+    "rmse_min": 0.05,
+    "quota": 0.0,
+    "inizio": null,
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-acropoli",
+    "atteso": "fermo",
+    "sensore": "LS",
+    "rmse_min": 0.05,
+    "quota": 0.0,
+    "inizio": null,
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-acropoli",
+    "atteso": "fermo",
+    "sensore": "S1",
+    "rmse_min": 1.5,
+    "quota": 0.0014222222222222223,
+    "inizio": null,
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-acropoli",
+    "atteso": "fermo",
+    "sensore": "S1",
+    "rmse_min": 1.5,
+    "quota": 0.0010666666666666667,
+    "inizio": null,
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-acropoli",
+    "atteso": "fermo",
+    "sensore": "S1",
+    "rmse_min": 2.0,
+    "quota": 0.0008444444444444444,
+    "inizio": null,
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-acropoli",
+    "atteso": "fermo",
+    "sensore": "S1",
+    "rmse_min": 2.0,
+    "quota": 0.0006666666666666666,
+    "inizio": null,
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-acropoli",
+    "atteso": "fermo",
+    "sensore": "S1",
+    "rmse_min": 2.5,
+    "quota": 0.00013333333333333334,
+    "inizio": null,
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-acropoli",
+    "atteso": "fermo",
+    "sensore": "S1",
+    "rmse_min": 2.5,
+    "quota": 4.4444444444444447e-05,
+    "inizio": null,
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-barolo-vigneti",
+    "atteso": "fermo",
+    "sensore": "S2",
+    "rmse_min": 0.03,
+    "quota": 0.06653333333333333,
+    "inizio": "2020-02-24",
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-barolo-vigneti",
+    "atteso": "fermo",
+    "sensore": "S2",
+    "rmse_min": 0.03,
+    "quota": 0.0412,
+    "inizio": "2021-06-25",
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-barolo-vigneti",
+    "atteso": "fermo",
+    "sensore": "S2",
+    "rmse_min": 0.04,
+    "quota": 0.041022222222222224,
+    "inizio": "2021-07-23",
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-barolo-vigneti",
+    "atteso": "fermo",
+    "sensore": "S2",
+    "rmse_min": 0.04,
+    "quota": 0.024755555555555555,
+    "inizio": "2022-02-08",
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-barolo-vigneti",
+    "atteso": "fermo",
+    "sensore": "S2",
+    "rmse_min": 0.05,
+    "quota": 0.023688888888888888,
+    "inizio": "2022-02-18",
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-barolo-vigneti",
+    "atteso": "fermo",
+    "sensore": "S2",
+    "rmse_min": 0.05,
+    "quota": 0.01248888888888889,
+    "inizio": "2023-11-22",
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-barolo-vigneti",
+    "atteso": "fermo",
+    "sensore": "LS",
+    "rmse_min": 0.03,
+    "quota": 0.02288888888888889,
+    "inizio": "2022-02-07",
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-barolo-vigneti",
+    "atteso": "fermo",
+    "sensore": "LS",
+    "rmse_min": 0.03,
+    "quota": 0.014844444444444445,
+    "inizio": "2022-05-14",
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-barolo-vigneti",
+    "atteso": "fermo",
+    "sensore": "LS",
+    "rmse_min": 0.04,
+    "quota": 0.0108,
+    "inizio": "2025-06-30",
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-barolo-vigneti",
+    "atteso": "fermo",
+    "sensore": "LS",
+    "rmse_min": 0.04,
+    "quota": 0.0068,
+    "inizio": null,
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-barolo-vigneti",
+    "atteso": "fermo",
+    "sensore": "LS",
+    "rmse_min": 0.05,
+    "quota": 0.0044,
+    "inizio": null,
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-barolo-vigneti",
+    "atteso": "fermo",
+    "sensore": "LS",
+    "rmse_min": 0.05,
+    "quota": 0.002533333333333333,
+    "inizio": null,
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-barolo-vigneti",
+    "atteso": "fermo",
+    "sensore": "S1",
+    "rmse_min": 1.5,
+    "quota": 8.888888888888889e-05,
+    "inizio": null,
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-barolo-vigneti",
+    "atteso": "fermo",
+    "sensore": "S1",
+    "rmse_min": 1.5,
+    "quota": 0.0,
+    "inizio": null,
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-barolo-vigneti",
+    "atteso": "fermo",
+    "sensore": "S1",
+    "rmse_min": 2.0,
+    "quota": 0.0,
+    "inizio": null,
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-barolo-vigneti",
+    "atteso": "fermo",
+    "sensore": "S1",
+    "rmse_min": 2.0,
+    "quota": 0.0,
+    "inizio": null,
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-barolo-vigneti",
+    "atteso": "fermo",
+    "sensore": "S1",
+    "rmse_min": 2.5,
+    "quota": 0.0,
+    "inizio": null,
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-barolo-vigneti",
+    "atteso": "fermo",
+    "sensore": "S1",
+    "rmse_min": 2.5,
+    "quota": 0.0,
+    "inizio": null,
+    "scarto_giorni": null
+  },
+  {
+    "sito": "controllo-giga-berlin",
+    "atteso": "cambia",
+    "sensore": "S2",
+    "rmse_min": 0.03,
+    "quota": 0.58595,
+    "inizio": "2020-02-18",
+    "scarto_giorni": 3
+  },
+  {
+    "sito": "controllo-giga-berlin",
+    "atteso": "cambia",
+    "sensore": "S2",
+    "rmse_min": 0.03,
+    "quota": 0.5758,
+    "inizio": "2020-02-18",
+    "scarto_giorni": 3
+  },
+  {
+    "sito": "controllo-giga-berlin",
+    "atteso": "cambia",
+    "sensore": "S2",
+    "rmse_min": 0.04,
+    "quota": 0.574075,
+    "inizio": "2020-03-04",
+    "scarto_giorni": 18
+  },
+  {
+    "sito": "controllo-giga-berlin",
+    "atteso": "cambia",
+    "sensore": "S2",
+    "rmse_min": 0.04,
+    "quota": 0.562875,
+    "inizio": "2020-03-04",
+    "scarto_giorni": 18
+  },
+  {
+    "sito": "controllo-giga-berlin",
+    "atteso": "cambia",
+    "sensore": "S2",
+    "rmse_min": 0.05,
+    "quota": 0.554,
+    "inizio": "2020-03-14",
+    "scarto_giorni": 28
+  },
+  {
+    "sito": "controllo-giga-berlin",
+    "atteso": "cambia",
+    "sensore": "S2",
+    "rmse_min": 0.05,
+    "quota": 0.517425,
+    "inizio": "2020-03-14",
+    "scarto_giorni": 28
+  },
+  {
+    "sito": "controllo-giga-berlin",
+    "atteso": "cambia",
+    "sensore": "LS",
+    "rmse_min": 0.03,
+    "quota": 0.597575,
+    "inizio": "2020-03-22",
+    "scarto_giorni": 36
+  },
+  {
+    "sito": "controllo-giga-berlin",
+    "atteso": "cambia",
+    "sensore": "LS",
+    "rmse_min": 0.03,
+    "quota": 0.593325,
+    "inizio": "2020-03-22",
+    "scarto_giorni": 36
+  },
+  {
+    "sito": "controllo-giga-berlin",
+    "atteso": "cambia",
+    "sensore": "LS",
+    "rmse_min": 0.04,
+    "quota": 0.585975,
+    "inizio": "2020-03-22",
+    "scarto_giorni": 36
+  },
+  {
+    "sito": "controllo-giga-berlin",
+    "atteso": "cambia",
+    "sensore": "LS",
+    "rmse_min": 0.04,
+    "quota": 0.580125,
+    "inizio": "2020-03-22",
+    "scarto_giorni": 36
+  },
+  {
+    "sito": "controllo-giga-berlin",
+    "atteso": "cambia",
+    "sensore": "LS",
+    "rmse_min": 0.05,
+    "quota": 0.55225,
+    "inizio": "2020-03-22",
+    "scarto_giorni": 36
+  },
+  {
+    "sito": "controllo-giga-berlin",
+    "atteso": "cambia",
+    "sensore": "LS",
+    "rmse_min": 0.05,
+    "quota": 0.51945,
+    "inizio": "2020-03-22",
+    "scarto_giorni": 36
+  },
+  {
+    "sito": "controllo-giga-berlin",
+    "atteso": "cambia",
+    "sensore": "S1",
+    "rmse_min": 1.5,
+    "quota": 0.558575,
+    "inizio": "2020-03-13",
+    "scarto_giorni": 27
+  },
+  {
+    "sito": "controllo-giga-berlin",
+    "atteso": "cambia",
+    "sensore": "S1",
+    "rmse_min": 1.5,
+    "quota": 0.460325,
+    "inizio": "2020-03-13",
+    "scarto_giorni": 27
+  },
+  {
+    "sito": "controllo-giga-berlin",
+    "atteso": "cambia",
+    "sensore": "S1",
+    "rmse_min": 2.0,
+    "quota": 0.466625,
+    "inizio": "2020-03-14",
+    "scarto_giorni": 28
+  },
+  {
+    "sito": "controllo-giga-berlin",
+    "atteso": "cambia",
+    "sensore": "S1",
+    "rmse_min": 2.0,
+    "quota": 0.299525,
+    "inizio": "2020-03-19",
+    "scarto_giorni": 33
+  },
+  {
+    "sito": "controllo-giga-berlin",
+    "atteso": "cambia",
+    "sensore": "S1",
+    "rmse_min": 2.5,
+    "quota": 0.259275,
+    "inizio": "2020-03-20",
+    "scarto_giorni": 34
+  },
+  {
+    "sito": "controllo-giga-berlin",
+    "atteso": "cambia",
+    "sensore": "S1",
+    "rmse_min": 2.5,
+    "quota": 0.18855,
+    "inizio": "2020-03-23",
+    "scarto_giorni": 37
+  },
+  {
+    "sito": "controllo-giga-texas",
+    "atteso": "cambia",
+    "sensore": "S2",
+    "rmse_min": 0.03,
+    "quota": 0.5295222222222222,
+    "inizio": "2020-02-01",
+    "scarto_giorni": -165
+  },
+  {
+    "sito": "controllo-giga-texas",
+    "atteso": "cambia",
+    "sensore": "S2",
+    "rmse_min": 0.03,
+    "quota": 0.4948777777777778,
+    "inizio": "2020-07-05",
+    "scarto_giorni": -10
+  },
+  {
+    "sito": "controllo-giga-texas",
+    "atteso": "cambia",
+    "sensore": "S2",
+    "rmse_min": 0.04,
+    "quota": 0.5120555555555556,
+    "inizio": "2020-05-01",
+    "scarto_giorni": -75
+  },
+  {
+    "sito": "controllo-giga-texas",
+    "atteso": "cambia",
+    "sensore": "S2",
+    "rmse_min": 0.04,
+    "quota": 0.4787444444444444,
+    "inizio": "2020-07-18",
+    "scarto_giorni": 3
+  },
+  {
+    "sito": "controllo-giga-texas",
+    "atteso": "cambia",
+    "sensore": "S2",
+    "rmse_min": 0.05,
+    "quota": 0.48163333333333336,
+    "inizio": "2020-07-18",
+    "scarto_giorni": 3
+  },
+  {
+    "sito": "controllo-giga-texas",
+    "atteso": "cambia",
+    "sensore": "S2",
+    "rmse_min": 0.05,
+    "quota": 0.4481,
+    "inizio": "2020-07-20",
+    "scarto_giorni": 5
+  },
+  {
+    "sito": "controllo-giga-texas",
+    "atteso": "cambia",
+    "sensore": "LS",
+    "rmse_min": 0.03,
+    "quota": 0.5768777777777778,
+    "inizio": "2019-07-31",
+    "scarto_giorni": -350
+  },
+  {
+    "sito": "controllo-giga-texas",
+    "atteso": "cambia",
+    "sensore": "LS",
+    "rmse_min": 0.03,
+    "quota": 0.5485,
+    "inizio": "2019-11-20",
+    "scarto_giorni": -238
+  },
+  {
+    "sito": "controllo-giga-texas",
+    "atteso": "cambia",
+    "sensore": "LS",
+    "rmse_min": 0.04,
+    "quota": 0.5094222222222222,
+    "inizio": "2020-04-12",
+    "scarto_giorni": -94
+  },
+  {
+    "sito": "controllo-giga-texas",
+    "atteso": "cambia",
+    "sensore": "LS",
+    "rmse_min": 0.04,
+    "quota": 0.4865888888888889,
+    "inizio": "2020-07-17",
+    "scarto_giorni": 2
+  },
+  {
+    "sito": "controllo-giga-texas",
+    "atteso": "cambia",
+    "sensore": "LS",
+    "rmse_min": 0.05,
+    "quota": 0.45774444444444445,
+    "inizio": "2020-08-02",
+    "scarto_giorni": 18
+  },
+  {
+    "sito": "controllo-giga-texas",
+    "atteso": "cambia",
+    "sensore": "LS",
+    "rmse_min": 0.05,
+    "quota": 0.4338222222222222,
+    "inizio": "2020-08-02",
+    "scarto_giorni": 18
+  },
+  {
+    "sito": "controllo-giga-texas",
+    "atteso": "cambia",
+    "sensore": "S1",
+    "rmse_min": 1.5,
+    "quota": 0.4008777777777778,
+    "inizio": "2020-02-20",
+    "scarto_giorni": -146
+  },
+  {
+    "sito": "controllo-giga-texas",
+    "atteso": "cambia",
+    "sensore": "S1",
+    "rmse_min": 1.5,
+    "quota": 0.36212222222222223,
+    "inizio": "2020-07-25",
+    "scarto_giorni": 10
+  },
+  {
+    "sito": "controllo-giga-texas",
+    "atteso": "cambia",
+    "sensore": "S1",
+    "rmse_min": 2.0,
+    "quota": 0.30673333333333336,
+    "inizio": "2020-08-18",
+    "scarto_giorni": 34
+  },
+  {
+    "sito": "controllo-giga-texas",
+    "atteso": "cambia",
+    "sensore": "S1",
+    "rmse_min": 2.0,
+    "quota": 0.2739888888888889,
+    "inizio": "2020-10-05",
+    "scarto_giorni": 82
+  },
+  {
+    "sito": "controllo-giga-texas",
+    "atteso": "cambia",
+    "sensore": "S1",
+    "rmse_min": 2.5,
+    "quota": 0.22067777777777778,
+    "inizio": "2020-11-22",
+    "scarto_giorni": 130
+  },
+  {
+    "sito": "controllo-giga-texas",
+    "atteso": "cambia",
+    "sensore": "S1",
+    "rmse_min": 2.5,
+    "quota": 0.18835555555555555,
+    "inizio": "2021-01-09",
+    "scarto_giorni": 178
+  }
+]

@@ -1,0 +1,79 @@
+# Osservatorio dei cantieri – Codifica delle aree
+Versione 1.0 del 29/11/2026. Fonti: codice del repository (sito/index.html, sito/app.js, pipeline/osserva.py), richiesta di Francesco del 29/11/2026.
+
+| Codice | Macro-sezione | Che cosa comprende (pagine di oggi) | Dettaglio in questa versione |
+|---|---|---|---|
+| A | Globo | Globo CesiumJS, mosaici, scene, confronto | Sì |
+| B | Elenco dei cantieri | Filtri, ricerca, ordinamento, righe | Sì |
+| C | Scheda del cantiere | Letture, grafico, passaggi, fonti, metodo | Sì |
+| D | Linea del tempo | Corsie dei satelliti, intervallo, lati A/B | Sì |
+| E | Pipeline di misura | Ricerca, lettura, modello, soglie, fusione, stato | Sì |
+| F | Elenco dei siti | Ricerca per settore, controlli, candidati | Sì |
+| G | Giro quotidiano e pubblicazione | launchd, gh-pages | Sì |
+| M | Regole trasversali | Telefono, tastiera, licenze, prove | Sì |
+| Z | Cassetto delle idee | Idee rimandate | Sì |
+
+## A – Globo (/, sito/index.html #globo, sito/app.js avviaGlobo)
+- **A.1** – Mosaico annuale Sentinel-2 cloudless di EOX: 2016 e 2018-2025 (il 2017 di EOX è vuoto).
+- **A.2** – Segnaposti dei cantieri: colore e forma per settore, nome sotto i 2.600 km.
+- **A.3** – Riquadro del cantiere e mappa del cambiamento: PNG per sito, rampa 2019→oggi, pieno se ottico e radar, tenue se un solo satellite.
+- **A.4** – Scena del passaggio scelto dal tiler del Planetary Computer (S2, Landsat, S1), limitata a 2,5 riquadri attorno al cantiere.
+- **A.5** – Confronto diviso A/B con divisore trascinabile e da tastiera.
+- **A.6** – Lettura delle scene in alto a destra e crediti delle fonti.
+
+## B – Elenco dei cantieri (#vista-elenco)
+- **B.1** – Filtri per settore con conteggio.
+- **B.2** – Ricerca per nome, luogo, paese, committente.
+- **B.3** – Ordinamento: più attivi adesso, ettari, inizio misurato, nome.
+- **B.4** – Riga: nome, luogo, ettari cambiati, ettari in allerta.
+- **B.5** – Stato vuoto e stato di errore.
+
+## C – Scheda del cantiere (#vista-scheda)
+- **C.1** – Intestazione: settore, nome, luogo, committente, che cosa si costruisce.
+- **C.2** – Letture: cambiati dal 2019, confermati da ottico e radar, in allerta adesso, inizio misurato contro dichiarato.
+- **C.3** – Grafico mensile cumulato degli ettari cambiati.
+- **C.4** – Tabella dei passaggi per satellite.
+- **C.5** – Perché conta, fonti, verifica delle coordinate, nota dei candidati.
+- **C.6** – Nota di metodo.
+- **C.7** – Esito dei controlli del metodo (negativi e positivi).
+
+## D – Linea del tempo (#tempo, #linea)
+- **D.1** – Corsie S2, LS, S1: passaggi usati e nuvolosi, fascia del riferimento 2017-2018.
+- **D.2** – Intervallo: dal 2017, 12 mesi, 90 giorni.
+- **D.3** – Scelta del passaggio: clic, frecce, lati A e B.
+- **D.4** – Interruttori: confronto, mappa del cambiamento.
+- **D.5** – Legenda della rampa.
+
+## E – Pipeline di misura (pipeline/osserva.py)
+- **E.1** – Ricerca STAC sul Planetary Computer e una scena per passaggio (la più coprente).
+- **E.2** – Lettura su griglia comune di 10 m; maschere SCL e QA_PIXEL; offset della baseline 04.00; speckle del radar.
+- **E.3** – Modello armonico annuale per pixel sul 2017-2018.
+- **E.4** – Soglia statistica e fisica, persistenza (finestra 120 giorni, quota 90%), salto di scena.
+- **E.5** – Fusione ottico/radar, immagine del cambiamento, sintesi (inizio misurato, allerta, curva mensile).
+- **E.6** – Stato incrementale in pipeline/stato.
+- **E.7** – Taratura (pipeline/calibra.py) e autoprova (pipeline/prova_osserva.py).
+
+## F – Elenco dei siti (ricerca/*.json, pipeline/controlli.json, pipeline/taratura.json)
+- **F.1** – Ricerca per settore: difesa, aerospazio, ai, immobiliare, hospitality.
+- **F.2** – Controlli negativi (Firenze, Acropoli, Barolo) e positivi (Giga Berlin, Giga Texas).
+- **F.3** – Candidati da OpenStreetMap, ammessi dalla misura (ricerca/candidati.json).
+
+## G – Giro quotidiano e pubblicazione
+- **G.1** – launchd it.francesco.osservatorio-cantieri alle 07:15, pipeline/giro_quotidiano.sh.
+- **G.2** – pipeline/pubblica.sh: ramo gh-pages, GitHub Pages.
+
+## M – Regole trasversali
+- **M.1** – Uso da telefono: pannello come foglio in basso.
+- **M.2** – Tastiera e accessibilità.
+- **M.3** – Attribuzioni e licenze (EOX 2018+ CC BY-NC-SA 4.0, uso non commerciale).
+- **M.4** – Prove prima del rilascio: autoprova, rubrica, sguardo, fotografie con le tessere caricate.
+
+## Z – Cassetto delle idee
+- **Z.1** – Immagini d'archivio ad alta risoluzione (Esri Wayback) per i dettagli sotto i 10 m.
+- **Z.2** – CCDC completo: nuovo modello dopo il cambiamento, per seguire le fasi successive del cantiere.
+- **Z.3** – Riquadro dal poligono OpenStreetMap invece del quadrato.
+- **Z.4** – Luci notturne (VIIRS) per l'accensione dei data center.
+
+## Domande per codice
+| Domanda | Codice |
+|---|---|

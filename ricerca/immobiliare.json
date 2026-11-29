@@ -1,0 +1,125 @@
+[
+  {
+    "id": "milano-mind-ex-expo",
+    "nome": "MIND Milano Innovation District (ex Expo 2015)",
+    "settore": "immobiliare",
+    "paese": "IT",
+    "luogo": "Milano (Municipio 8, ex area Expo 2015), Lombardia",
+    "lat": 45.51968,
+    "lon": 9.10560,
+    "mezzo_lato_km": 0.8,
+    "cosa": "Distretto dell'innovazione sull'ex area Expo: nucleo privato di circa 20 ha (200.000 m² di sviluppo), 4,5 mld di investimenti previsti, avanzamento 30% a maggio 2025.",
+    "committente": "Arexpo S.p.A. (proprietaria dell'area); sviluppo privato Lendlease",
+    "inizio_lavori": "2023",
+    "stato": "in costruzione",
+    "fonti": [
+      {"titolo": "Milano Finanza, «Partiti nell'autunno dello scorso anno i lavori di costruzione» (MIND, cantiere dei primi edifici, 19/03/2024)", "url": "https://www.milanofinanza.it/news/a-milano-conclusa-la-prima-fase-di-sviluppo-di-mind-l-innovation-district-che-sorge-sull-ex-area-expo-202403191853386073"},
+      {"titolo": "Milano Finanza, «Mind completato al 30%» (05/05/2025)", "url": "https://www.milanofinanza.it/news/milano-dall-expo-al-polo-dell-innovazione-di-mind-dopo-10-anni-completato-al-30-in-arrivo-altri-300-milioni-202505051752109760"},
+      {"titolo": "Regione Lombardia, «Mind trasforma l'area Expo» (aprile 2025; conferma il progetto, non la data d'inizio)", "url": "https://www.lombardiaspeciale.regione.lombardia.it/wps/portal/LS/Home/News/Dettaglio-News/2025/04-aprile/nws-mind-trasforma-area-expo"}
+    ],
+    "verifica_coordinate": "Nominatim 45.5196766, 9.1055987 ('MIND - Milano Innovation District, Cascina Triulza'): il centro sta sul nodo Triulza, al margine del distretto. Tessere EOX 2017 e 2025 (zoom 14): nel 2017 padiglioni Expo e linea ferroviaria; nel 2025 nuove strutture e movimenti di terra nella parte nord della tessera, linea invariata. Cambiamento visibile.",
+    "perche_conta": "Cantiere urbano di grande scala su area pubblica di ex Expo, con scadenze dichiarate: Molo e Horizon nel 2026, campus nel 2027."
+  },
+  {
+    "id": "milano-scalo-farini",
+    "nome": "Scalo Farini (Milano)",
+    "settore": "immobiliare",
+    "paese": "IT",
+    "luogo": "Milano (Municipio 9), Lombardia",
+    "lat": 45.49365,
+    "lon": 9.17467,
+    "mezzo_lato_km": 0.8,
+    "cosa": "Ex scalo ferroviario in trasformazione per lotti: 468.000 m² di sviluppo, di cui 300.000 m² a parco (Il Sole 24 Ore), oppure circa 62 ha di area (Milano Città Stato, 2026); campus dell'Accademia di Brera in costruzione.",
+    "committente": "FS Sistemi Urbani (venditrice dei lotti, da fonte di ricerca non letta); Coima per il lotto Valtellina-Farini",
+    "inizio_lavori": "2022",
+    "stato": "in costruzione",
+    "fonti": [
+      {"titolo": "Il Sole 24 Ore, «Rigenerazione urbana Milano» (campus di Brera partito nell'estate 2022; area di sviluppo 468.000 m²)", "url": "https://en.ilsole24ore.com/art/rigenerazione-urbana-milano-rischio-progetti-12-miliardi-AGCwmijC"},
+      {"titolo": "Milano Città Stato, «Scalo Farini: le prime immagini della trasformazione» (20/01/2026; area di circa 62 ettari; lotto Valtellina-Farini avviato da Coima)", "url": "https://www.milanocittastato.it/news/scalo-farini-le-prime-immagini-della-trasformazione/"}
+    ],
+    "verifica_coordinate": "Nominatim 45.4936519, 9.1746724 ('Scalo Farini', railway). Tessere EOX 2017 e 2025 (zoom 14): nel 2017 quartiere denso e una fascia grigia ferroviaria in basso; nel 2025 la stessa fascia mostra terra sgombra e strutturata sopra i binari. Cambiamento moderato, leggibile solo a ingrandimento: il centro va confermato con il perimetro del lotto.",
+    "perche_conta": "Ex scalo ferroviario venduto per lotti: la trasformazione si legge per fasi, dal campus del 2022 ai lotti privati."
+  },
+  {
+    "id": "istanbul-finans-merkezi",
+    "nome": "İstanbul Finans Merkezi (İFM)",
+    "settore": "immobiliare",
+    "paese": "TR",
+    "luogo": "İstanbul (Finanskent; comune incerto: Ataşehir, Ümraniye o Finanskent secondo le fonti)",
+    "lat": 41.00162,
+    "lon": 29.10972,
+    "mezzo_lato_km": 0.6,
+    "cosa": "Centro finanziario su 310.000 m² di area con circa 3,3 milioni di m² di costruzione; 66% di avanzamento e 8.000 operai in cantiere nel marzo 2021 (Anadolu Ajansı).",
+    "committente": "Emlak Konut GYO (sviluppatrice); proprietà Türkiye Varlık Fonu (secondo Wikipedia)",
+    "inizio_lavori": "2016",
+    "stato": "completato 2023 (inaugurato 17/04/2023)",
+    "fonti": [
+      {"titolo": "Anadolu Ajansı, dichiarazioni del ministro Kurum sull'İFM (09/03/2021: 66%, 8.000 operai, 310.000 m²)", "url": "https://www.aa.com.tr/tr/politika/bakan-kurum-2022de-istanbul-finans-merkezi-hayata-gececek/2169729"},
+      {"titolo": "Gazete Duvar, «İstanbul Finans Merkezi'ne 3 milyar dolar harcadılar» (contratti di costruzione del 17/12/2019 e luglio 2020; letto solo come estratto di ricerca, 403 alla lettura)", "url": "https://www.gazeteduvar.com.tr/istanbul-finans-merkezine-3-milyar-dolar-harcadilar-haber-1573061"},
+      {"titolo": "Wikipedia (EN), Istanbul Financial Center (apertura 17/04/2023; estratto di ricerca)", "url": "https://en.wikipedia.org/wiki/Istanbul_Financial_Center"}
+    ],
+    "verifica_coordinate": "Nominatim 41.0016232, 29.1097239 ('İstanbul Finans Merkezi', admin). Tessere EOX 2017 e 2025 (zoom 14): nel 2017 area sgombra vicino allo snodo stradale; nel 2025 torri e blocchi alti nel centro-destra della tessera. Cambiamento netto. Data d'inizio 2016 (prima pietra) con fase grossa 2019-2021: si dichiara perché il cantiere è iniziato prima del 2019.",
+    "perche_conta": "Fase grossa 2019-2021 misurata con avanzamento dichiarato e apertura nel 2023: un cantiere concluso dentro la finestra di osservazione."
+  },
+  {
+    "id": "riyadh-new-murabba-mukaab",
+    "nome": "New Murabba, The Mukaab (Riyadh)",
+    "settore": "immobiliare",
+    "paese": "SA",
+    "luogo": "Riyadh (governatorato di Al Diriyah, nord-ovest), Arabia Saudita",
+    "lat": 24.80856,
+    "lon": 46.56912,
+    "mezzo_lato_km": 1.0,
+    "cosa": "Cubo di 400 m di lato (The Mukaab) nel distretto New Murabba: scavi all'86% a ottobre 2024; lavori oltre scavi e pali sospesi a gennaio 2026 secondo Reuters (fonte non ufficiale).",
+    "committente": "New Murabba Development Company (NMDC)",
+    "inizio_lavori": "2024",
+    "stato": "in costruzione (sospensione segnalata a gennaio 2026, non confermata ufficialmente)",
+    "fonti": [
+      {"titolo": "Wikipedia (EN), Mukaab (costruzione iniziata nel 2024; sospensione di gennaio 2026 riportata da Reuters; cubo di 400 m)", "url": "https://en.wikipedia.org/wiki/Mukaab"},
+      {"titolo": "Construction Week Online, «Mukaab excavation 86% complete, says New Murabba» (ottobre 2024; estratto di ricerca)", "url": "https://www.constructionweekonline.com/projects-tenders/mukaab-excavation-86-complete-says-new-murabba"},
+      {"titolo": "Construction Week Online, «New Murabba: Construction work suspended for Mukaab megaproject» (estratto di ricerca)", "url": "https://www.constructionweekonline.com/news/new-murabba-construction-mukaab"}
+    ],
+    "verifica_coordinate": "Nominatim 24.8085561, 46.5691184 ('Mukaab', construction). Riferimento 2018: la tessera 2017 è vuota (668 byte, nessuna copertura EOX) e la 2018 è usata come base. Tessere 2018 e 2025: nel 2018 deserto con una strada diagonale; nel 2025 strade nuove, strutture e un grande scavo nel centro-sinistra della tessera. Cambiamento netto.",
+    "perche_conta": "Cantiere di scala urbana nel Golfo con data d'inizio e una sospensione segnalata: caso utile per misurare un cantiere fermato o rallentato."
+  },
+  {
+    "id": "riyadh-diriyah-gate",
+    "nome": "Diriyah Gate (Riyadh)",
+    "settore": "immobiliare",
+    "paese": "SA",
+    "luogo": "Al Diriyah, nord-ovest di Riyadh, Arabia Saudita",
+    "lat": 24.73300,
+    "lon": 46.57338,
+    "mezzo_lato_km": 1.5,
+    "cosa": "Distretto urbano-storico lungo il Wadi Hanifah: Diriyah Square e Bujairi Terrace (15.000 m² di ristorazione e negozi, Wikipedia); superficie totale non verificata su fonte aperta.",
+    "committente": "Diriyah Gate Development Authority (DGDA)",
+    "inizio_lavori": "2019",
+    "stato": "in costruzione",
+    "fonti": [
+      {"titolo": "CBNME, «Diriyah Gate unveils mega plans for commercial district Diriyah Square» (costruzione di Diriyah Square iniziata nel 2019)", "url": "https://www.cbnme.com/news/diriyah-gate-unveils-mega-plans-for-commercial-district-diriyah-square/"},
+      {"titolo": "Wikipedia (EN), Diriyah (DGDA; conferma il progetto, non una data d'inizio)", "url": "https://en.wikipedia.org/wiki/Diriyah"}
+    ],
+    "verifica_coordinate": "Nominatim 24.7329962, 46.5733836 ('At-Turaif'): nodo storico al bordo del progetto, non il centro del cantiere. Riferimento 2018 (2017 vuota). Tessere 2018 e 2025 (zoom 14): nel 2018 tessuto urbano a nord-est e deserto con vegetazione lungo il wadi; nel 2025 scavi e strade nuove a sud-ovest del Turaif. Cambiamento visibile; il centro va confermato con il perimetro OSM. Fonte con data 2020 (scheda di progetto, estratto) in disaccordo sul 2019.",
+    "perche_conta": "Progetto Vision 2030 con avvio 2019 e grandi movimenti di terra: caso di urbanistica che cambia un'area storica."
+  },
+  {
+    "id": "indonesia-nusantara-kipp",
+    "nome": "Nusantara, Kawasan Inti Pusat Pemerintahan (KIPP)",
+    "settore": "immobiliare",
+    "paese": "ID",
+    "luogo": "Penajam Paser Utara, Kalimantan Timur, Indonesia",
+    "lat": -0.97339,
+    "lon": 116.69281,
+    "mezzo_lato_km": 2.0,
+    "cosa": "Nucleo governativo della nuova capitale: 68,56 km² (Wikipedia; 6.671 ha nel comunicato NCA 2023, citato dalla ricerca), palazzo presidenziale inaugurato l'11/10/2024.",
+    "committente": "Otorita Ibu Kota Nusantara (Nusantara Capital Authority, ente statale)",
+    "inizio_lavori": "2022",
+    "stato": "in costruzione",
+    "fonti": [
+      {"titolo": "Wikipedia (EN), Nusantara (KIPP 68,56 km²; fase 1 «Main Governmental Area» avviata nell'agosto 2022)", "url": "https://en.wikipedia.org/wiki/Nusantara"},
+      {"titolo": "Wikipedia (EN), Istana Negara (Nusantara) (costruzione iniziata nel 2022; inaugurato l'11/10/2024)", "url": "https://en.wikipedia.org/wiki/Istana_Negara_(Nusantara)"}
+    ],
+    "verifica_coordinate": "Nominatim -0.9733911, 116.6928118 ('Kawasan Inti Pusat Pemerintahan'). Riferimento 2018 (2017 vuota). Tessere 2018 e 2025 (zoom 14): nel 2018 foresta uniforme; nel 2025 reticolo di strade nuove e aree sgombre. Cambiamento netto. Le fonti primarie (NCA, HKTDC) non si sono aperte (403): da ricontrollare. Il tratto di 2 km è quello più attivo, non tutto il KIPP.",
+    "perche_conta": "Cambiamento netto e misurabile in una capitale nuova, con data d'inizio agosto 2022 dichiarata."
+  }
+]

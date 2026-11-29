@@ -1,0 +1,107 @@
+[
+  {
+    "id": "shura-island-red-sea",
+    "nome": "Shura Island (Red Sea Destination)",
+    "settore": "hospitality",
+    "paese": "SA",
+    "luogo": "isola di Shura, provincia di Tabuk, Arabia Saudita",
+    "lat": 25.50420,
+    "lon": 36.95750,
+    "mezzo_lato_km": 1.5,
+    "cosa": "Isola-resort principale del Red Sea Destination, 5,6 km2 (circa 560 ha), con 11 hotel pianificati; tre aperti a settembre 2025, il Four Seasons il 20 maggio 2026",
+    "committente": "Red Sea Global (Public Investment Fund)",
+    "inizio_lavori": "2019-02",
+    "stato": "in costruzione (primi hotel aperti dal 2025)",
+    "fonti": [
+      {"titolo": "Construction begins on The Red Sea Project (blooloop)", "url": "https://blooloop.com/play/news/saudi-giga-red-sea-project/"},
+      {"titolo": "Shura Island (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Shura_Island"},
+      {"titolo": "First Shura Island Red Sea resorts set to open (AGBI, settembre 2025)", "url": "https://www.agbi.com/tourism/2025/09/first-shura-island-red-sea-resorts-set-to-open/"}
+    ],
+    "verifica_coordinate": "Coordinate di Wikipedia (25,5042 N, 36,9575 E, letto dalla API del sito). Tessera 2017: isola chiara, costa senza edifici. Tessera 2025: isola con edifici e strade lungo la costa, cambiamento leggibile. La data 2019-02 e' quella dell'intero Red Sea Destination (Base Camp), non di Shura da sola: per Shura non ho una data propria.",
+    "perche_conta": "Isola-resort di un megaprogetto costiero con impronta leggibile e date di apertura documentate: buon caso di controllo sul cambiamento."
+  },
+  {
+    "id": "trojena-neom",
+    "nome": "Trojena (NEOM)",
+    "settore": "hospitality",
+    "paese": "SA",
+    "luogo": "NEOM, provincia di Tabuk, Arabia Saudita",
+    "lat": 28.72040,
+    "lon": 35.31470,
+    "mezzo_lato_km": 1.5,
+    "cosa": "Destinazione montana con villaggio sciistico e lago artificiale di circa 2,8 km (scavi da inizio 2022, circa 3 milioni di m3 di terra movimentati entro ottobre 2023); area di progetto 60 km2",
+    "committente": "NEOM (Public Investment Fund)",
+    "inizio_lavori": "2022",
+    "stato": "in costruzione, stato contestato (contratti principali cancellati a marzo 2026, consegna oltre il 2030)",
+    "fonti": [
+      {"titolo": "NEOM's futuristic ski destination taking big construction strides (Gulf Construction)", "url": "https://gulfconstructiononline.com/ArticleTA/279875/neom-s-futuristic-ski-destination-taking-big-construction-strides"},
+      {"titolo": "Saudi Arabia's desert ski resort Trojena delayed until after 2030 (Snow Sports News, luglio 2026)", "url": "https://www.snowsportsnews.com/newsrepository/2026/july/saudi-arabias-desert-ski-resort-trojena-delayed-until-after-2030-as-neom-shifts-priorities/"},
+      {"titolo": "Trojena (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Trojena"}
+    ],
+    "verifica_coordinate": "Il punto di Wikipedia (28,6882 N, 35,2963 E) inquadra un tratto desertico senza cambiamento leggibile fra 2017 e 2025: scartato. Uso il punto OSM 'construction' di Nominatim (28,7204 N, 35,3147 E): nel 2025 compaiono un insediamento e una strada ad anello assenti nel 2017. Il cambiamento e' piccolo a zoom 14. Data 'early 2022' dal testo del Gulf Construction (verificato); la data di Wikipedia (annuncio 3 marzo 2022) non e' un inizio lavori.",
+    "perche_conta": "Cantiere di montagna in deserto con terra e lago: buon caso per misurare la variazione; lo stato contestato lo rende anche un caso di sospensione."
+  },
+  {
+    "id": "amaala-red-sea",
+    "nome": "AMAALA (Red Sea Global)",
+    "settore": "hospitality",
+    "paese": "SA",
+    "luogo": "costa del Mar Rosso, provincia di Tabuk, Arabia Saudita",
+    "lat": 26.64360,
+    "lon": 36.22580,
+    "mezzo_lato_km": 2.0,
+    "cosa": "Destinazione costiera di resort con 25 hotel e 3.000 camere pianificati (Wikipedia); primo appalto infrastrutturale del Triple Bay di circa 1 miliardo di riyal (circa 266 mln $) nel gennaio 2023; primi resort aperti dal giugno 2026",
+    "committente": "Red Sea Global (Public Investment Fund)",
+    "inizio_lavori": "2023-01",
+    "stato": "in costruzione (fase 1 in consegna, primi resort aperti nel 2026)",
+    "fonti": [
+      {"titolo": "RSG awards $266mn contract to AL-AYUNI for first phase at Amaala (MEED Construction News)", "url": "https://meconstructionnews.com/56300/rsg-awards-266mn-contract-to-al-ayuni-for-first-phase-of-development-at-amaala"},
+      {"titolo": "Red Sea Global awards $267mn contract for Amaala (Construction Week)", "url": "https://www.constructionweekonline.com/projects-tenders/red-sea-global-awards-267mn-contract-for-amaala-saudi-arabia"},
+      {"titolo": "Amaala (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Amaala"}
+    ],
+    "verifica_coordinate": "Coordinate di Wikipedia (26,6436 N, 36,2258 E). Tessera 2017: baia-laguna con penisola, costa libera. Tessera 2025: sul lato destro della baia strade ed edifici, cambiamento leggibile. Attenzione: la data 2023-01 e' l'aggiudicazione del primo appalto infrastrutturale, non l'inizio effettivo dei lavori; da confermare con una fonte del cantiere.",
+    "perche_conta": "Destinazione costiera di resort con infrastrutture della prima fase gia' visibili nelle due tessere."
+  },
+  {
+    "id": "wynn-al-marjan-island-rak",
+    "nome": "Wynn Al Marjan Island",
+    "settore": "hospitality",
+    "paese": "AE",
+    "luogo": "isola di Al Marjan, Ras Al Khaimah, Emirati Arabi Uniti",
+    "lat": 25.68750,
+    "lon": 55.75500,
+    "mezzo_lato_km": 0.8,
+    "cosa": "Resort integrato con casino di 20.900 m2 e 1.530 unita' ricettive (1.217 camere); sito di oltre 60 ha (fonte di stampa)",
+    "committente": "Wynn Resorts (con Marjan, Ras Al Khaimah)",
+    "inizio_lavori": "2023-09",
+    "stato": "in costruzione (apertura prevista settembre 2027)",
+    "fonti": [
+      {"titolo": "Wynn Al Marjan Island Reaches Topping Out (Wynn Resorts, 15 dicembre 2025)", "url": "https://www.newsroom.wynnresorts.com/en/wynnalmarjan/wynn-al-marjan-island-reaches-topping-out--marking-a-defining-milestone-in-the-creation-of-the-regio/s/da1723ed-0469-43cc-9133-bc854c750dc8"},
+      {"titolo": "Wynn Resorts Offers Construction Update of Wynn Al Marjan Island (Wynn Resorts, 21 novembre 2024)", "url": "https://www.newsroom.wynnresorts.com/en/wynnalmarjan/press-releases/wynn-resorts-offers-construction-update-of-wynn-al-marjan-island/s/b27a39a8-6dec-45ad-9766-b83dee2ada42"},
+      {"titolo": "Wynn Al Marjan Island (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Wynn_Al_Marjan_Island"}
+    ],
+    "verifica_coordinate": "Coordinate di Wikipedia (25,6875 N, 55,7550 E). Tessera 2017: terreno chiaro di riporto, senza il complesso. Tessera 2025: complesso con edifici e torri, cambiamento netto. Data 2023-09: il comunicato del 15/12/2025 dice che la torre ha raggiunto il punto piu' alto 27 mesi dopo l'inizio dei lavori di fondazione, quindi settembre 2023 per calcolo.",
+    "perche_conta": "Grande cantiere di resort negli Emirati, con data primaria di Wynn e cambiamento netto nelle due tessere."
+  },
+  {
+    "id": "sindalah-neom",
+    "nome": "Sindalah (NEOM)",
+    "settore": "hospitality",
+    "paese": "SA",
+    "luogo": "isola di Sindalah, provincia di Tabuk, Mar Rosso, Arabia Saudita",
+    "lat": 28.04690,
+    "lon": 34.71310,
+    "mezzo_lato_km": 0.7,
+    "cosa": "Isola di lusso di 84 ha (Wikipedia; Dezeen indica circa 8 ha) con 413 camere di hotel e 333 appartamenti pianificati, marina e campo da golf; inaugurazione ufficiale il 27 ottobre 2024",
+    "committente": "NEOM",
+    "inizio_lavori": "2023",
+    "stato": "completato 2024 (inaugurazione ottobre 2024, apertura al pubblico non confermata)",
+    "fonti": [
+      {"titolo": "NEOM - Sindalah construction updates (ResortX, data di inizio 2023)", "url": "https://www.resortx.com/neom---sindalah/"},
+      {"titolo": "Saudi Arabia opens Sindalah luxury island as first phase of NEOM megaproject (E&T, 30 ottobre 2024)", "url": "https://eandt.theiet.org/2024/10/30/saudi-arabia-opens-sindalah-luxury-island-first-phase-neom-megaproject"},
+      {"titolo": "Sindalah (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sindalah"}
+    ],
+    "verifica_coordinate": "Coordinate di Wikipedia (28,0469 N, 34,7131 E). Tessera 2017: bassi di sabbia e acqua senza costruzioni. Tessera 2025: piattaforma di riporto e edifici sull'isola, cambiamento netto. Area in conflitto (84 ha contro circa 8 ha). La data 2023 viene solo da un tracker (ResortX) e da 'circa due anni di lavori' di E&T: non confermata da una fonte primaria.",
+    "perche_conta": "Isola artificiale che passa da bassi a un'isola costruita: cambiamento forte e tempi brevi, con la data d'inizio ancora da confermare."
+  }
+]

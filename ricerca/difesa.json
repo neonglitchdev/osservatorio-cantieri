@@ -1,0 +1,58 @@
+[
+  {
+    "id": "tusas-b420-kahramankazan",
+    "nome": "TUSAŞ, complesso compositi B420",
+    "settore": "difesa",
+    "paese": "TR",
+    "luogo": "Akıncı, Kahramankazan, Ankara",
+    "lat": 40.07700,
+    "lon": 32.58960,
+    "mezzo_lato_km": 0.6,
+    "cosa": "Edificio di produzione compositi per l'aeronautica e servizi, circa 95.000 m² coperti (impronta non misurata)",
+    "committente": "TUSAŞ (Türk Havacılık ve Uzay Sanayii); appaltatore Kolin İnşaat",
+    "inizio_lavori": "2019-08",
+    "stato": "completato 2021",
+    "fonti": [
+      {
+        "titolo": "Tusaş B420 Kompozit Üretim Binası Ve Yardımcı Tesisler (scheda di progetto: committente TUSAŞ, appaltatore Kolin İnşaat, inizio agosto 2019, 95.000 m²)",
+        "url": "https://www.soz1.com.tr/tusas-b420-kompozit-uretim-binasi-ve-yardimci-tesisler"
+      },
+      {
+        "titolo": "Türkiye'nin en büyük kompozit üretim tesisi üretime başladı (investimento di 181 milioni di dollari, circa 95.000 m² coperti)",
+        "url": "https://www.defenceturk.net/turkiyenin-en-buyuk-kompozit-uretim-tesisi-uretime-basladi"
+      }
+    ],
+    "verifica_coordinate": "Nominatim (OSM way 1184888130, area industriale 'TUSAŞ-Türk Havacılık ve Uzay Sanayii A.Ş.', Akıncı, Kahramankazan): 40,07297; 32,58267. Il centro e' stato spostato a 40,0770; 32,5896 perche' la tessera EOX 2025 (zoom 14) mostra li' un cluster di capannoni bianchi che nel 2017 sono campi. Il B420 non e' identificato con certezza sulla tessera: il riquadro puo' includere capannoni di altre aziende della stessa area industriale.",
+    "perche_conta": "Primo sito turco con data d'inizio documentata (agosto 2019) e cambiamento visibile fra 2017 e 2025 per la produzione di compositi aeronautici."
+  },
+  {
+    "id": "rheinmetall-varpalota",
+    "nome": "Rheinmetall, fabbrica di munizioni di Várpalota",
+    "settore": "difesa",
+    "paese": "HU",
+    "luogo": "Várpalota, Veszprém (presso Inota)",
+    "lat": 47.18870,
+    "lon": 18.21890,
+    "mezzo_lato_km": 1.0,
+    "cosa": "Fabbrica di munizioni per artiglieria da 155 mm e 120 mm; sito dichiarato di 120-150 ha (fonti discordanti), fase 2 in costruzione dal gennaio 2024",
+    "committente": "Rheinmetall Waffe Munition GmbH (51%) e Stato ungherese (49%)",
+    "inizio_lavori": "2022-12",
+    "stato": "in costruzione",
+    "fonti": [
+      {
+        "titolo": "Lerakták a lőszergyár alapkövét Várpalotán (posa della prima pietra della fabbrica di munizioni, dicembre 2022)",
+        "url": "https://www.hirbalaton.hu/leraktak-a-loszergyar-alapkovet-varpalotan-veol-hu/"
+      },
+      {
+        "titolo": "Rheinmetall's Várpalota plant expanding as planned (comunicato Rheinmetall, gennaio 2024, avvio della fase 2)",
+        "url": "https://www.rheinmetall.com/Rheinmetall%20Group/Presse/News/Documents/2024/01/2024-01-30-Varpalota-growth.pdf"
+      },
+      {
+        "titolo": "Rheinmetall moves to second phase of construction with ammo plant in Várpalota (European Security & Defence, gennaio 2024)",
+        "url": "https://euro-sd.com/2024/01/major-news/36219/ammo-plant-in-varpalota/"
+      }
+    ],
+    "verifica_coordinate": "Nominatim non trova il sito (solo Inota, 47,2017; 18,1780, e la citta'). Posizione dalla descrizione del sito: di fronte alla centrale di Inota, a sud della strada 8 (veol.hu). Tessere EOX 2017 e 2025 centrate su 47,1887; 18,2189: nel 2025 aree sgombre e capannoni a est, dove nel 2017 ci sono campi e vegetazione. Le vasche a ovest esistevano gia' nel 2017 e non sono il cantiere. Impronta della fase 2 non misurata.",
+    "perche_conta": "Fabbrica di munizioni per l'artiglieria NATO con un cantiere documentato dal produttore e una tessera che mostra il cambiamento."
+  }
+]

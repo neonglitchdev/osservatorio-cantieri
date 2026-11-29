@@ -1,0 +1,182 @@
+[
+ {
+  "id": "stargate-abilene-tx",
+  "nome": "Stargate Abilene (Lancium Clean Campus)",
+  "settore": "ai",
+  "paese": "US",
+  "luogo": "Abilene (Taylor County), Texas",
+  "lat": 32.50289,
+  "lon": -99.78343,
+  "mezzo_lato_km": 1.2,
+  "cosa": "Campus AI di Crusoe per OpenAI e Oracle: 8 edifici, circa 1,2 GW previsti, su 800-1.100 acri (le fonti non concordano); a meta' 2026 un tracker ne conta 4 in esercizio",
+  "committente": "Crusoe (costruzione), Oracle e OpenAI",
+  "inizio_lavori": "2024-06",
+  "stato": "in costruzione",
+  "fonti": [
+   {
+    "titolo": "Stargate Artificial Intelligence Data Center Under Way in Texas (Construction Equipment Guide)",
+    "url": "https://www.constructionequipmentguide.com/stargate-artificial-intelligence-data-center-under-way-in-texas/67171"
+   },
+   {
+    "titolo": "Abilene data center (AI Wiki): costruzione da giugno 2024",
+    "url": "https://aiwiki.ai/wiki/abilene_data_center"
+   },
+   {
+    "titolo": "Crusoe Abilene Stargate Campus Data Center (DataCenterMap)",
+    "url": "https://www.datacentermap.com/usa/texas/abilene/abilene-clean-campus/"
+   }
+  ],
+  "verifica_coordinate": "Centro del poligono OSM landuse=construction 'Lancium Clean Campus' (Nominatim, 32,50289 / -99,78343). Tessera 2017 EOX vuota sugli USA (668 byte): riferimento 2018. Nel 2018 il terreno e' campagna asciutta con poche strade; nel 2025 compaiono file di edifici chiari e grandi piazzali sullo stesso centro.",
+  "perche_conta": "Primo sito Stargate: un campus di centinaia di ettari su terreno agricolo, cambiamento netto e leggibile da satellite."
+ },
+ {
+  "id": "meta-hyperion-la",
+  "nome": "Meta Hyperion (Richland Parish)",
+  "settore": "ai",
+  "paese": "US",
+  "luogo": "Holly Ridge (Richland Parish), Louisiana",
+  "lat": 32.477149,
+  "lon": -91.632333,
+  "mezzo_lato_km": 1.5,
+  "cosa": "Campus AI di Meta su circa 2.250 acri (9,1 km2) e 4 milioni di piedi quadrati; il progetto e' stato poi esteso a 3.200 acri e 5 GW (le fonti non concordano sull'estensione finale)",
+  "committente": "Meta (con Entergy per l'alimentazione)",
+  "inizio_lavori": "2024-12",
+  "stato": "in costruzione",
+  "fonti": [
+   {
+    "titolo": "Meta Richland Parish Data Center (DPR Construction): costruzione dalla fine del 2024",
+    "url": "https://www.dpr.com/projects/meta-richland-parish-data-center"
+   },
+   {
+    "titolo": "Hyperion Data Center (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hyperion_Data_Center"
+   },
+   {
+    "titolo": "Meta's Richland Parish Data Center Is Now a $50 Billion Project (KPEL)",
+    "url": "https://kpel965.com/meta-hyperion-data-center-expansion-richland/"
+   }
+  ],
+  "verifica_coordinate": "Coordinate di Wikipedia (Hyperion Data Center, 32,477149 / -91,632333), a circa 1 km dal centro di Holly Ridge (Nominatim): il centro del villaggio non e' il campus. Nella tessera 2018 ci sono campi e un canale scuro; nella 2025 compaiono ampie aree di terra scavata e piazzole chiare, piu' estese che nel 2018.",
+  "perche_conta": "Scavi e piazzole su terreno agricolo: un cantiere da circa 9 km2, uno dei piu' grandi del campione."
+ },
+ {
+  "id": "microsoft-fairwater-wi",
+  "nome": "Microsoft Fairwater (Mount Pleasant)",
+  "settore": "ai",
+  "paese": "US",
+  "luogo": "Mount Pleasant (Racine County), Wisconsin",
+  "lat": 42.677255,
+  "lon": -87.933429,
+  "mezzo_lato_km": 0.8,
+  "cosa": "Campus AI Fairwater di Microsoft, investimento annunciato 3,3 mld USD nel 2023; il primo edificio e' completato a giugno 2026, il secondo e' in costruzione con fine prevista nel 2028",
+  "committente": "Microsoft",
+  "inizio_lavori": "2023",
+  "stato": "in costruzione (primo edificio completato a giugno 2026)",
+  "fonti": [
+   {
+    "titolo": "Microsoft to invest $3.3B in AI data center campus in Mount Pleasant (Construction Review Online): costruzione nel 2023",
+    "url": "https://constructionreviewonline.com/microsoft-to-invest-3-3b-in-ai-data-center-campus-in-mount-pleasant-wisconsin/"
+   },
+   {
+    "titolo": "Construction complete for first data center facility in Mount Pleasant (Spectrum News, 23 giugno 2026)",
+    "url": "https://spectrumlocalnews.com/section/hurricane-safety/news/2026/06/23/construction-data-center-facility-microsoft-mount-pleasant-"
+   },
+   {
+    "titolo": "Microsoft's Fairwater Wisconsin: built on Foxconn's foundations (Measured AI)",
+    "url": "https://measuredai.substack.com/p/microsoft-fairwater-wisconsin-data-centers"
+   }
+  ],
+  "verifica_coordinate": "Centro del poligono OSM landuse=construction 'Foxconn, Mount Pleasant' (Nominatim, 42,67725 / -87,93343). Il punto del 90th Street citato da idcnova (42,736 / -87,894) cade su quartieri residenziali e l'ho scartato. Tessera 2018: terra nuda e campi; tessera 2025: grandi tetti scuri e piazzali nuovi. Da confermare che il poligono sia proprio il campus Microsoft.",
+  "perche_conta": "Campus per il training AI di Microsoft, con un edificio gia' in linea: utile per misurare il dopo, non solo il durante."
+ },
+ {
+  "id": "amazon-rainier-in",
+  "nome": "Amazon Project Rainier (New Carlisle)",
+  "settore": "ai",
+  "paese": "US",
+  "luogo": "New Carlisle (St. Joseph County), Indiana",
+  "lat": 41.693913,
+  "lon": -86.472058,
+  "mezzo_lato_km": 1.5,
+  "cosa": "Campus AWS su circa 1.200 acri (882-1.200 secondo le fonti), 30 edifici previsti e 11 mld USD dichiarati; sette edifici del campus nord in esercizio a novembre 2026",
+  "committente": "Amazon Web Services",
+  "inizio_lavori": "2024-09",
+  "stato": "in costruzione (sette edifici in esercizio, novembre 2026)",
+  "fonti": [
+   {
+    "titolo": "AWS breaks ground on $11bn data center campus in Indiana (DCD)",
+    "url": "https://www.datacenterdynamics.com/en/news/aws-breaks-ground-on-11bn-data-center-campus-in-indiana/"
+   },
+   {
+    "titolo": "AWS Project Rainier, Indiana: latest updates (Black Ridge Research): inizio lavori nel 2024",
+    "url": "https://www.blackridgeresearch.com/project-profiles/aws-project-rainier-new-carlisle-indiana-usa-data-center-supercluster-cost-contractors-timeline-latest-updates"
+   },
+   {
+    "titolo": "Amazon to begin construction on final St. Joseph County data center campus (InkFreeNews, 9 novembre 2026)",
+    "url": "https://www.inkfreenews.com/2026/11/09/amazon-to-begin-construction-on-final-st-joseph-county-data-center-campus/"
+   }
+  ],
+  "verifica_coordinate": "Punto sulla strada Edison Road, New Carlisle (OSM, 41,69391 / -86,47206). Amazon non pubblica il perimetro e le fonti collocano il campus a sud di Edison Road: la coordinata e' approssimata e va corretta con il perimetro. Tessera 2018: campi e griglia di strade; tessera 2025: edifici grandi e piazzali nuovi attorno alla strada.",
+  "perche_conta": "Campus AWS da circa 1.200 acri su terreno agricolo, con edifici in esercizio gia' nel 2025: un cantiere che si puo' seguire passaggio per passaggio."
+ },
+ {
+  "id": "xai-colossus-2-ms",
+  "nome": "xAI Colossus 2 (Tulane Road)",
+  "settore": "ai",
+  "paese": "US",
+  "luogo": "Southaven (DeSoto County), Mississippi, al confine con Memphis (Tennessee)",
+  "lat": 34.99722,
+  "lon": -90.03719,
+  "mezzo_lato_km": 0.6,
+  "cosa": "Campus AI di xAI su parcelle di Tulane Road (circa 186 acri acquistati per 79,9 mln USD nel 2025); cluster GPU in esercizio da gennaio 2026 e nuovi edifici in costruzione",
+  "committente": "xAI",
+  "inizio_lavori": "2025",
+  "stato": "in costruzione",
+  "fonti": [
+   {
+    "titolo": "xAI Colossus 2 Data Center: What the Filing Proves About the Gigawatt Cluster (VLSI, con i dati di acquisto dei terreni di Shelby County)",
+    "url": "https://www.vlsi.kr/en/xai-colossus-2-datacenter-en/"
+   },
+   {
+    "titolo": "More xAI construction coming as neighbors complain about noise, traffic (AOL): permesso di costruzione",
+    "url": "https://www.aol.com/news/20m-construction-permit-approved-xai-102530531.html"
+   },
+   {
+    "titolo": "A battle over data centers heats up along the Mississippi-Tennessee state line (Tennessee Lookout, marzo 2026)",
+    "url": "https://tennesseelookout.com/2026/03/18/a-battle-over-data-centers-heats-up-along-the-mississippi-tennessee-state-line/"
+   }
+  ],
+  "verifica_coordinate": "Corretto il 29/11 sul poligono industriale «Colossus 2» di OpenStreetMap (34,9951-35,0012 N, -90,0415 -90,033 E); il punto di prima era sulla strada. Coordinata debole: punto sulla strada Tulane Road (OSM, 34,98970 / -90,04302), non un punto del campus, che non ha poligono pubblico. Tessera 2018: edifici industriali esistenti e bosco; tessera 2025: cambiamenti piu' deboli (un edificio nuovo e aree sgombrate) che la risoluzione di una tessera non permette di contare. Da correggere con il perimetro.",
+  "perche_conta": "Campus AI di xAI vicino al confine Tennessee-Mississippi, con turbine a gas al centro del contenzioso: utile per misurare l'espansione, ma la coordinata va corretta prima di usarla."
+ },
+ {
+  "id": "google-west-memphis-ar",
+  "nome": "Google West Memphis (Project Pyramid)",
+  "settore": "ai",
+  "paese": "US",
+  "luogo": "West Memphis (Crittenden County), Arkansas",
+  "lat": 35.116293,
+  "lon": -90.211517,
+  "mezzo_lato_km": 1.2,
+  "cosa": "Campus per data center di cinque edifici su circa 920 acri dentro un lotto di 1.178 acri (Corpo degli ingegneri); investimento annunciato da 4 a 10 mld USD secondo le fonti",
+  "committente": "Google (tramite Groot LLC, secondo la stampa locale)",
+  "inizio_lavori": "2025-10",
+  "stato": "in costruzione",
+  "fonti": [
+   {
+    "titolo": "Google behind $10B data center in West Memphis (Arkansas Online, settembre 2025)",
+    "url": "https://www.arkansasonline.com/news/2025/sep/05/google-behind-10b-data-center-in-west-memphis/"
+   },
+   {
+    "titolo": "Google Breaks Ground on $4B Data Center In West Memphis (Business Facilities)",
+    "url": "https://businessfacilities.com/google-breaks-ground-on-4b-data-center-in-west-memphis/"
+   },
+   {
+    "titolo": "Google West Memphis Data Center, Arkansas: Status & Timeline (Data Center Census): costruzione da ottobre 2025",
+    "url": "https://datacentercensus.com/dc/google-west-memphis-ar"
+   }
+  ],
+  "verifica_coordinate": "Punto su Bollinger Road, lato sud del Rail Port Logistics Park (OSM, 35,11629 / -90,21152): il campus e' dichiarato a sud della strada. Il perimetro non e' pubblico e il lotto e' di 1.178 acri. Tessera 2018: campi irrigati a pivot; tessera 2025: terra sbancata e tracce di piazzali in parte del riquadro, nessun edificio finito.",
+  "perche_conta": "Cantiere di sbancamento e piazzali su campi irrigati: il segnale del 2025-2026 e' di terra, non ancora di edifici."
+ }
+]
