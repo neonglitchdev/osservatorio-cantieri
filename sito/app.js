@@ -27,6 +27,10 @@ const SENSORI = {
         credito: "Copernicus Sentinel-1 RTC" },
 };
 const CORSIE = ["S2", "LS", "S1"];
+// A.7: immagini d'archivio sotto il metro (Esri World Imagery Wayback, 199 versioni dal 2014): solo da guardare,
+// non sono dati aperti e non entrano nelle misure
+const WAYBACK = "https://s3-us-west-2.amazonaws.com/config.maptiles.arcgis.com/waybackconfig.json";
+let versioni = null;
 // rampa della data del cambiamento: 2019 scuro e recessivo, oggi chiaro (deve coincidere con RAMPA di osserva.py)
 const RAMPA = ["#7a1252", "#e74c3c", "#fdae61", "#ffeca0"];
 
@@ -44,7 +48,7 @@ const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "
 const stato = {
   siti: [], filtro: new Set(Object.keys(SETTORI)), ordine: "attivi", cerca: "",
   scelto: null, usati: { S2: [], LS: [], S1: [] }, sel: { A: null, B: null }, lato: "B",
-  confronto: true, cambio: true, intervallo: "tutto", anno: 2025, divisore: 0.5,
+  confronto: true, cambio: true, intervallo: "tutto", anno: 2025, divisore: 0.5, altaRis: false,
 };
 let viewer, strato = {};
 
@@ -104,7 +108,7 @@ function creditoEox(a) {
 
 function aggiornaCrediti() {
   const voci = new Set([creditoEox(stato.anno), "Nomi © OpenStreetMap"]);
-  for (const k of ["A", "B"]) if (stato.sel[k]) voci.add(`${SENSORI[stato.sel[k][1]].credito}, Microsoft Planetary Computer`);
+  for (const k of ["A", "B"]) if (stato.sel[k]) voci.add(stato.altaRis ? "Esri World Imagery Wayback (Esri, Maxar, Earthstar Geographics), non entra nelle misure" : `${SENSORI[stato.sel[k][1]].credito}, Microsoft Planetary Computer`);
   voci.add("CesiumJS");
   $("#crediti").textContent = [...voci].join(" · ");
 }
@@ -392,11 +396,35 @@ function urlScena(o) {
   return `${PC_TILE}?` + [["collection", c.coll], ["item", id], ...resa].map(([k, v]) => `${k}=${encodeURIComponent(v)}`).join("&");
 }
 
+async function caricaWayback() {
+  if (versioni) return versioni;
+  const r = await fetch(WAYBACK);
+  if (!r.ok) throw new Error(`HTTP ${r.status}`);
+  const d = await r.json();
+  versioni = Object.values(d).map((v) => ({ data: (v.itemTitle.match(/\d{4}-\d{2}-\d{2}/) || [""])[0],
+    url: v.itemURL.replace("{level}", "{z}").replace("{row}", "{y}").replace("{col}", "{x}") }))
+    .filter((v) => v.data).sort((a, b) => a.data.localeCompare(b.data));
+  return versioni;
+}
+
+function versione(data) {
+  let v = versioni[0];
+  for (const x of versioni) if (x.data <= data) v = x;
+  return v;
+}
+
 function strScena(o, lato) {
   const [W, S, E, N] = stato.scelto.riquadro;
   const dx = (E - W) * 2.5, dy = (N - S) * 2.5;
+  const rett = Cesium.Rectangle.fromDegrees(W - dx, S - dy, E + dx, N + dy);
+  if (stato.altaRis && versioni) {
+    const l = viewer.imageryLayers.addImageryProvider(provider(versione(o[0]).url,
+      "Esri World Imagery Wayback (Esri, Maxar, Earthstar Geographics): solo da guardare", { min: 8, max: 19, rettangolo: rett }));
+    l.splitDirection = lato;
+    return l;
+  }
   const p = provider(urlScena(o), `${SENSORI[o[1]].credito}, Microsoft Planetary Computer`,
-    { min: 8, max: 16, rettangolo: Cesium.Rectangle.fromDegrees(W - dx, S - dy, E + dx, N + dy) });
+    { min: 8, max: 16, rettangolo: rett });
   let segnalato = false;
   p.errorEvent.addEventListener(() => {
     if (!segnalato) { segnalato = true; avvisa(`Il Planetary Computer non risponde per la scena ${SENSORI[o[1]].nome} del ${dataIt(o[0])}: sotto resta il mosaico annuale.`); }
@@ -436,7 +464,8 @@ function aggiornaLettura() {
   const r = [];
   for (const k of stato.confronto ? ["A", "B"] : ["B"]) {
     const o = stato.sel[k];
-    if (o) r.push(`<span>${stato.confronto ? `<b>${k}</b> ` : ""}${SENSORI[o[1]].nome} · ${dataIt(o[0])} · ${o[1] === "S1" ? "radar" : `${num0.format(o[3] * 100)}% limpido`}</span>`);
+    if (o && stato.altaRis && versioni) r.push(`<span>${stato.confronto ? `<b>${k}</b> ` : ""}Esri Wayback · versione pubblicata il ${dataIt(versione(o[0]).data)} · la piu' vicina al ${dataIt(o[0])}</span>`);
+    else if (o) r.push(`<span>${stato.confronto ? `<b>${k}</b> ` : ""}${SENSORI[o[1]].nome} · ${dataIt(o[0])} · ${o[1] === "S1" ? "radar" : `${num0.format(o[3] * 100)}% limpido`}</span>`);
   }
   if (!stato.scelto) r.push(`<span>Mosaico Sentinel-2 senza nuvole · ${stato.anno}</span>`);
   $("#lettura").innerHTML = r.join("");
@@ -672,6 +701,21 @@ function legaComandi() {
     stato.confronto = !stato.confronto;
     e.currentTarget.setAttribute("aria-pressed", String(stato.confronto));
     if (!stato.confronto) { stato.lato = "B"; document.querySelectorAll(".lati button").forEach((x) => x.setAttribute("aria-pressed", String(x.dataset.lato === "B"))); }
+    aggiornaScene();
+  });
+  $("#alta-ris").addEventListener("click", async (e) => {
+    const b = e.currentTarget;
+    if (!stato.altaRis) {
+      b.setAttribute("aria-busy", "true");
+      try { await caricaWayback(); } catch (err) {
+        b.removeAttribute("aria-busy");
+        avvisa(`L'archivio Esri Wayback non risponde (${err.message}): restano le scene dei satelliti.`);
+        return;
+      }
+      b.removeAttribute("aria-busy");
+    }
+    stato.altaRis = !stato.altaRis;
+    b.setAttribute("aria-pressed", String(stato.altaRis));
     aggiornaScene();
   });
   $("#mostra-cambio").addEventListener("click", (e) => {

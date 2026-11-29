@@ -1,5 +1,5 @@
 # Osservatorio dei cantieri – Codifica delle aree
-Versione 1.1 del 29/11/2026. Fonti: codice del repository (sito/index.html, sito/app.js, pipeline/osserva.py, pipeline/poligoni.py), richiesta di Francesco del 29/11/2026.
+Versione 1.2 del 29/11/2026. Fonti: codice del repository (sito/index.html, sito/app.js, pipeline/osserva.py, pipeline/poligoni.py), richiesta di Francesco del 29/11/2026.
 
 | Codice | Macro-sezione | Che cosa comprende (pagine di oggi) | Dettaglio in questa versione |
 |---|---|---|---|
@@ -20,6 +20,7 @@ Versione 1.1 del 29/11/2026. Fonti: codice del repository (sito/index.html, sito
 - **A.4** – Scena del passaggio scelto dal tiler del Planetary Computer (S2, Landsat, S1), limitata a 2,5 riquadri attorno al cantiere.
 - **A.5** – Confronto diviso A/B con divisore trascinabile e da tastiera.
 - **A.6** – Lettura delle scene in alto a destra e crediti delle fonti.
+- **A.7** – Alta risoluzione d'archivio (Esri World Imagery Wayback, 199 versioni dal 2014) nel confronto A/B: solo da guardare, non entra nelle misure.
 
 ## B – Elenco dei cantieri (#vista-elenco)
 - **B.1** – Filtri per settore con conteggio.
@@ -52,7 +53,7 @@ Versione 1.1 del 29/11/2026. Fonti: codice del repository (sito/index.html, sito
 - **E.5** – Fusione ottico/radar, immagine del cambiamento, sintesi (inizio misurato, allerta, curva mensile).
 - **E.6** – Stato incrementale in pipeline/stato.
 - **E.7** – Taratura (pipeline/calibra.py), autoprova (pipeline/prova_osserva.py) e verifica delle date (pipeline/verifica_date.py).
-- **E.8** – Poligoni OpenStreetMap dei cantieri (pipeline/poligoni.py, pipeline/poligoni.json): le cifre si contano dentro il poligono.
+- **E.8** – Poligoni OpenStreetMap dei cantieri (pipeline/poligoni.py per nome, pipeline/poligoni_contenitori.py per l'area che contiene il centro, pipeline/poligoni.json): le cifre si contano dentro il poligono.
 
 ## F – Elenco dei siti (ricerca/*.json, pipeline/controlli.json, pipeline/taratura.json)
 - **F.1** – Ricerca per settore: difesa, aerospazio, ai, immobiliare, hospitality.
@@ -70,7 +71,7 @@ Versione 1.1 del 29/11/2026. Fonti: codice del repository (sito/index.html, sito
 - **M.4** – Prove prima del rilascio: autoprova, rubrica, sguardo, fotografie con le tessere caricate.
 
 ## Z – Cassetto delle idee
-- **Z.1** – Immagini d'archivio ad alta risoluzione (Esri Wayback) per i dettagli sotto i 10 m.
+- **Z.1** – ritirato (era «Immagini d'archivio ad alta risoluzione (Esri Wayback)», realizzato come A.7 il 29/11/2026)
 - **Z.2** – CCDC completo: nuovo modello dopo il cambiamento, per seguire le fasi successive del cantiere.
 - **Z.3** – ritirato (era «Riquadro dal poligono OpenStreetMap», realizzato come E.8 il 29/11/2026)
 - **Z.4** – Luci notturne (VIIRS) per l'accensione dei data center.

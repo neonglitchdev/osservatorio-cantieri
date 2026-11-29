@@ -222,6 +222,7 @@ table.sensori td.n, table.sensori th.n { text-align: right; font-family: var(--m
 .interruttore[aria-pressed="true"] { color: var(--testo); border-color: var(--linea-forte); }
 .interruttore[aria-pressed="true"]::before { content: "● "; color: var(--accento); }
 .interruttore[aria-pressed="false"]::before { content: "○ "; }
+.interruttore[aria-busy="true"] { opacity: 0.6; cursor: progress; }
 
 .linea { position: relative; flex: 1; min-height: 0; border-radius: var(--r); cursor: crosshair; }
 .linea[hidden] { display: none; }

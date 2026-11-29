@@ -219,5 +219,171 @@
   "verifica_coordinate": "Poligono industriale «General Dynamics Electric Boat» (OpenStreetMap)",
   "perche_conta": "Il cantiere dei sottomarini nucleari della classe Columbia",
   "nota": "Coordinate dal poligono OpenStreetMap; data d'inizio ricontrollata il 29/11/2026 sulle fonti citate. Date: posa della prima pietra del South Yard Assembly Building il 13/09/2019 (200.000 piedi quadri su 7 acri)."
+ },
+ {
+  "id": "stack-siziano",
+  "nome": "STACK, campus di Siziano",
+  "settore": "ai",
+  "paese": "IT",
+  "luogo": "Siziano, Lombardia",
+  "lat": 45.32818,
+  "lon": 9.20777,
+  "mezzo_lato_km": 0.67,
+  "cosa": "Campus di data center (MIL01A/B/C, MIL02A, MIL08 in costruzione) su circa 10 ettari, 12 MW nel solo MIL01B",
+  "committente": "STACK Infrastructure (ex SUPERNAP Italia)",
+  "inizio_lavori": "",
+  "stato": "in costruzione (MIL08)",
+  "fonti": [
+   {
+    "titolo": "STACK, scheda MIL01B (novembre 2022)",
+    "url": "https://www.stackinfra.com/wp-content/uploads/2022/02/STACK-MIL01B-Nov-22.pdf"
+   },
+   {
+    "titolo": "DatacenterHawk, STACK MIL01",
+    "url": "https://datacenterhawk.com/marketplace/providers/stack-infrastructure/via-lombardia-zona-industriale-via-marche-8-10/mil01"
+   }
+  ],
+  "verifica_coordinate": "Centro del poligono OpenStreetMap way/524879451 + 1024899085 + 1147199695 + 1463774167 (inviluppo + 60 m)",
+  "perche_conta": "Il polo di data center piu' grande a sud di Milano, dove Terna concentra le richieste di connessione",
+  "nota": "Nessuna data d'inizio certa: il campus nasce come SUPERNAP Italia, MIL01B risulta del 2021 (DatacenterHawk), MIL02A e MIL08 dopo. Decide la misura."
+ },
+ {
+  "id": "data4-equinix-cornaredo",
+  "nome": "Data4 ed Equinix, Cornaredo e Settimo Milanese",
+  "settore": "ai",
+  "paese": "IT",
+  "luogo": "Cornaredo e Settimo Milanese, Lombardia",
+  "lat": 45.47373,
+  "lon": 9.03724,
+  "mezzo_lato_km": 0.5,
+  "cosa": "Due campus confinanti: Data4 MIL01 (DC1-DC12) ed Equinix ML5/ML7x/ML8, con un nuovo edificio Data4 in costruzione",
+  "committente": "Data4 Italia, Equinix",
+  "inizio_lavori": "",
+  "stato": "in costruzione",
+  "fonti": [
+   {
+    "titolo": "Equinix ML5, Settimo Milanese (apertura novembre 2020)",
+    "url": "https://www.equinix.com/it/it/data-centers/europe-colocation/italy-colocation/milan-data-centers/ml5"
+   },
+   {
+    "titolo": "Baxtel, Data4 Milan campus",
+    "url": "https://baxtel.com/data-center/unidata-milan"
+   }
+  ],
+  "verifica_coordinate": "Centro del poligono OpenStreetMap way/1368730489 + 1368730490 + 1482049979 + 1482049978 + 1482049977 (inviluppo + 60 m)",
+  "perche_conta": "Il nodo di rete piu' denso di Milano, dove i data center crescono a edifici successivi",
+  "nota": "Nessuna data d'inizio unica: i due campus crescono per edifici dal 2012; Equinix ML5 apre a novembre 2020. Decide la misura."
+ },
+ {
+  "id": "aruba-roma-tiburtino",
+  "nome": "Aruba, Hyper Cloud Data Center di Roma",
+  "settore": "ai",
+  "paese": "IT",
+  "luogo": "Roma, Tecnopolo Tiburtino",
+  "lat": 41.93096,
+  "lon": 12.63146,
+  "mezzo_lato_km": 0.5,
+  "cosa": "Campus da 74.000 m2, cinque data center per 30 MW a regime, oltre 300 milioni di euro",
+  "committente": "Aruba",
+  "inizio_lavori": "",
+  "stato": "primo edificio in esercizio dal 02/10/2024, secondo nel 2025",
+  "fonti": [
+   {
+    "titolo": "DCD, Aruba inaugura il campus di Roma",
+    "url": "https://www.datacenterdynamics.com/en/news/italys-aruba-inaugurates-rome-data-center-campus/"
+   },
+   {
+    "titolo": "AGI, 07/10/2024",
+    "url": "https://www.agi.it/economia/news/2024-10-07/aruba-hyper-cloud-data-center-roma-28154669/"
+   }
+  ],
+  "verifica_coordinate": "Centro del poligono OpenStreetMap way/1269297685 + 1269297686 (inviluppo + 60 m)",
+  "perche_conta": "Il primo campus hyperscale di Roma, al Tecnopolo Tiburtino",
+  "nota": "Annunciato nel 2018, inaugurato il 02/10/2024; nessuna fonte da' l'inizio dei lavori. Decide la misura."
+ },
+ {
+  "id": "milano-arena-santa-giulia",
+  "nome": "Arena Santa Giulia (Unipol Dome)",
+  "settore": "immobiliare",
+  "paese": "IT",
+  "luogo": "Milano, Lombardia",
+  "lat": 45.44138,
+  "lon": 9.25518,
+  "mezzo_lato_km": 0.5,
+  "cosa": "Arena olimpica dell'hockey da 16.000 posti di Eventim, progetto Chipperfield-Arup, 240-280 milioni",
+  "committente": "CTS Eventim",
+  "inizio_lavori": "2023-06",
+  "stato": "inaugurata il 10/01/2026",
+  "fonti": [
+   {
+    "titolo": "Avvenire, partono i lavori dell'arena (06/06/2023)",
+    "url": "https://www.avvenire.it/attualita/pagine/santa-giulia-olimpiadi"
+   },
+   {
+    "titolo": "Il Post, l'arena inaugurata ma da finire (12/01/2026)",
+    "url": "https://www.ilpost.it/2026/01/12/olimpiadi-invernali-arena-santa-giulia-non-pronta/"
+   },
+   {
+    "titolo": "Wikipedia, PalaItalia",
+    "url": "https://en.wikipedia.org/wiki/PalaItalia"
+   }
+  ],
+  "verifica_coordinate": "Centro del poligono OpenStreetMap way/1218239972",
+  "perche_conta": "Il motore immobiliare di Santa Giulia: l'arena apre il quartiere",
+  "nota": "Cantiere aperto fra fine maggio e inizio giugno 2023 (Eventim 25/05/2023, Avvenire 06/06/2023)."
+ },
+ {
+  "id": "rwm-italia-domusnovas",
+  "nome": "RWM Italia, Domusnovas",
+  "settore": "difesa",
+  "paese": "IT",
+  "luogo": "Domusnovas e Iglesias, Sardegna",
+  "lat": 39.34338,
+  "lon": 8.67562,
+  "mezzo_lato_km": 0.6,
+  "cosa": "Nuovi reparti R200 e R210 e campo prove R140 su 13 ettari, per ordigni (35 milioni)",
+  "committente": "RWM Italia (Rheinmetall)",
+  "inizio_lavori": "",
+  "stato": "costruito, VIA ex post contestata al TAR",
+  "fonti": [
+   {
+    "titolo": "ANSA, progetto per ampliare lo stabilimento (07/07/2018)",
+    "url": "https://www.ansa.it/sardegna/notizie/2018/07/07/rwm-progetto-per-ampliare-stabilimento_e9652293-2bfd-4e5f-b381-9c0af76f6987.html"
+   },
+   {
+    "titolo": "Prefettura di Cagliari, piano di emergenza esterna 2023",
+    "url": "https://prefettura.interno.gov.it/sites/default/files/1/2024-01/piano_emergenza_esterna_rwm_italia_-_ed_2023.pdf"
+   }
+  ],
+  "verifica_coordinate": "Centro del poligono OpenStreetMap way/598512374 «Polveriera RWM»",
+  "perche_conta": "L'unica fabbrica di bombe d'aereo in Italia, al centro di un contenzioso sulla VIA",
+  "nota": "Permesso chiesto a luglio 2018, relazione di sicurezza definitiva del 14/05/2021: costruito fra il 2018 e il 2021, data d'inizio esatta non pubblicata. Decide la misura."
+ },
+ {
+  "id": "baykar-milli-teknoloji-merkezi",
+  "nome": "Baykar, Özdemir Bayraktar Milli Teknoloji Merkezi",
+  "settore": "difesa",
+  "paese": "TR",
+  "luogo": "Esenyurt, Istanbul",
+  "lat": 41.09493,
+  "lon": 28.63943,
+  "mezzo_lato_km": 0.5,
+  "cosa": "Campus di Baykar su 200.000 m2: 58.000 m2 di ricerca e progetto e 100.000 m2 coperti di produzione dei droni",
+  "committente": "Baykar",
+  "inizio_lavori": "",
+  "stato": "in esercizio",
+  "fonti": [
+   {
+    "titolo": "CNN Türk, immagini del centro (07/04/2023)",
+    "url": "https://www.cnnturk.com/turkiye/selcuk-bayraktar-ozdemir-bayraktar-milli-teknoloji-merkezine-ait-goruntuleri-paylasti-1908712"
+   },
+   {
+    "titolo": "Baykar, comunicato sul centro",
+    "url": "https://www.baykartech.com/tr/press/milli-ihalarin-mimari-ozdemir-bayraktar-ile-milli-teknoloji-yuruyusu-suruyor/"
+   }
+  ],
+  "verifica_coordinate": "Centro del poligono OpenStreetMap way/668348372",
+  "perche_conta": "Il campus dove si costruiscono i Bayraktar TB2, Akıncı e Kızılelma",
+  "nota": "Nessuna fonte da' l'inizio dei lavori: decide la misura."
  }
 ]
