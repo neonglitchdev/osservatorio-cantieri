@@ -40,6 +40,7 @@ const RAMPA = ["#7a1252", "#e74c3c", "#fdae61", "#ffeca0"];
 const $ = (s) => document.querySelector(s);
 const num = new Intl.NumberFormat("it-IT", { maximumFractionDigits: 1 });
 const num0 = new Intl.NumberFormat("it-IT", { maximumFractionDigits: 0 });
+const metri = (x) => `${new Intl.NumberFormat("it-IT", { maximumFractionDigits: 2 }).format(x)} m`;   // 0,34 m, non 0,3
 const ha = (x) => (x == null ? "—" : `${(x >= 100 ? num0 : num).format(x)} ha`);
 const dataIt = (d) => (d ? `${d.slice(8, 10)}/${d.slice(5, 7)}/${d.slice(0, 4)}` : "—");
 const meseIt = (d) => (d ? (d.length >= 7 ? `${d.slice(5, 7)}/${d.slice(0, 4)}` : d) : "—");
@@ -129,7 +130,9 @@ function aggiornaCrediti() {
     const o = stato.sel[k];
     if (!o) continue;
     if (!stato.altaRis) { voci.add(`${SENSORI[o[1]].credito}, Microsoft Planetary Computer`); continue; }
-    voci.add(ripresa(o[0])?.tipo === "naip" ? "NAIP, USDA Farm Production and Conservation, Microsoft Planetary Computer, non entra nelle misure"
+    const rp = ripresa(o[0]);
+    voci.add(rp?.tipo === "naip" ? "NAIP, USDA Farm Production and Conservation, Microsoft Planetary Computer, non entra nelle misure"
+      : rp?.tipo === "wms" ? `Ortofoto © GeoBasis-DE / ${rp.fonte}, non entra nelle misure`
       : "Esri World Imagery Wayback (Esri, Vantor, Earthstar Geographics e fornitori locali), non entra nelle misure");
   }
   voci.add("CesiumJS");
@@ -343,7 +346,7 @@ function rendiMetro() {
   if (!r.length) return `<div class="sezione"><h3>Immagini sotto il metro</h3><p>Nessuna ripresa gratuita a 1 m o meglio sul centro del sito.</p>${nota}</div>`;
   const u = r[r.length - 1];
   return `<div class="sezione"><h3>Immagini sotto il metro</h3>
-    <p><span class="num">${num0.format(r.length)}</span> riprese dal ${r[0].data.slice(0, 4)}; l'ultima del <span class="num">${dataIt(u.data)}</span>, ${durata(giorni(oggi()) - giorni(u.data))} fa, ${num.format(u.ris)} m, ${esc(u.fonte)}.</p>
+    <p><span class="num">${num0.format(r.length)}</span> riprese dal ${r[0].data.slice(0, 4)}; l'ultima del <span class="num">${dataIt(u.data)}</span>, ${durata(giorni(oggi()) - giorni(u.data))} fa, ${metri(u.ris)}, ${esc(u.fonte)}.</p>
     ${nota}</div>`;
 }
 
@@ -478,8 +481,10 @@ function strScena(o, lato) {
   const rett = Cesium.Rectangle.fromDegrees(W - dx, S - dy, E + dx, N + dy);
   if (stato.altaRis && versioni) {
     const rp = ripresa(o[0]), url = urlRipresa(rp);
-    const l = viewer.imageryLayers.addImageryProvider(url
-      ? provider(url, rp.tipo === "naip" ? "NAIP, USDA, Microsoft Planetary Computer" : "Esri World Imagery Wayback", { min: 8, max: rp.tipo === "naip" ? 18 : 19, rettangolo: rett })
+    const l = viewer.imageryLayers.addImageryProvider(rp?.tipo === "wms"
+      ? new Cesium.WebMapServiceImageryProvider({ url: rp.rif.url, layers: rp.rif.layer, parameters: { format: "image/jpeg" },
+          tilingScheme: new Cesium.WebMercatorTilingScheme(), rectangle: rett, minimumLevel: 8, maximumLevel: 20, credit: new Cesium.Credit(rp.fonte) })
+      : url ? provider(url, rp.tipo === "naip" ? "NAIP, USDA, Microsoft Planetary Computer" : "Esri World Imagery Wayback", { min: 8, max: rp.tipo === "naip" ? 18 : 19, rettangolo: rett })
       : provider(versione(o[0]).url, "Esri World Imagery Wayback", { min: 8, max: 19, rettangolo: rett }));
     l.splitDirection = lato;
     return l;
@@ -529,7 +534,7 @@ function aggiornaLettura() {
     const rp = o && stato.altaRis && versioni ? ripresa(o[0]) : null;
     if (rp) {
       const g = giorni(o[0]) - giorni(rp.data);
-      r.push(`<span>${stato.confronto ? `<b>${k}</b> ` : ""}Ripresa del ${dataIt(rp.data)} · ${num.format(rp.ris)} m · ${esc(rp.fonte)}${rp.tipo === "naip" ? "" : " via Esri"} · ${g >= 0 ? `${durata(g)} prima della scena del ${dataIt(o[0])}` : `nessuna prima della scena: questa è ${durata(g)} dopo`}</span>`);
+      r.push(`<span>${stato.confronto ? `<b>${k}</b> ` : ""}Ripresa del ${dataIt(rp.data)} · ${metri(rp.ris)} · ${esc(rp.fonte)}${rp.tipo === "wayback" ? " via Esri" : ""} · ${g >= 0 ? `${durata(g)} prima della scena del ${dataIt(o[0])}` : `nessuna prima della scena: questa è ${durata(g)} dopo`}</span>`);
     } else if (o && stato.altaRis && versioni) r.push(`<span>${stato.confronto ? `<b>${k}</b> ` : ""}Esri Wayback · versione pubblicata il ${dataIt(versione(o[0]).data)} (data della ripresa non letta)</span>`);
     else if (o) r.push(`<span>${stato.confronto ? `<b>${k}</b> ` : ""}${SENSORI[o[1]].nome} · ${dataIt(o[0])} · ${o[1] === "S1" ? "radar" : `${num0.format(o[3] * 100)}% limpido`}</span>`);
   }
