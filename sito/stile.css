@@ -242,7 +242,7 @@ table.sensori td.n, table.sensori th.n { text-align: right; font-family: var(--m
 .lettura {
   position: fixed; top: calc(var(--s4) + env(safe-area-inset-top, 0px)); right: var(--s4);
   display: flex; flex-direction: column; align-items: flex-end; gap: var(--s1);
-  pointer-events: none; z-index: 2;
+  pointer-events: none; z-index: 3;   /* sopra il divisore, che la taglierebbe: i clic passano lo stesso */
 }
 .lettura span {
   padding: var(--s1) var(--s2);

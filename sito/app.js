@@ -341,7 +341,7 @@ function rendiScheda(d) {
 // C: quanto e' vecchia l'immagine sotto il metro, perche' un dettaglio di 0,3 m di due anni fa non dice com'e' oggi
 function rendiMetro() {
   const r = metro?.riprese || [];
-  const nota = `<p class="piccolo">Si guardano con «Alta risoluzione»: per ogni scena compare l'ultima ripresa sotto il metro fatta entro quel giorno, con la sua data vera. Fonti gratuite: Esri World Imagery Wayback (letta la data di ripresa in ognuna delle ${num0.format(metro?.versioni_totali || 0)} versioni dal 2014) e, negli Stati Uniti, NAIP. Si rinnovano da pochi mesi a qualche anno e non entrano nelle misure.</p>`;
+  const nota = `<p class="piccolo">Si guardano con «Alta risoluzione»: per ogni scena compare l'ultima ripresa sotto il metro fatta entro quel giorno, con la sua data vera. Fonti gratuite: Esri World Imagery Wayback (letta la data di ripresa in ogni versione in cui l'immagine del cantiere cambia, fra le ${num0.format(metro?.versioni_totali || 0)} dal 2014) e, negli Stati Uniti, NAIP. Si rinnovano da pochi mesi a qualche anno e non entrano nelle misure.</p>`;
   if (!metro) return `<div class="sezione"><h3>Immagini sotto il metro</h3><p class="piccolo">L'elenco delle riprese di questo sito non si carica: il giro di aggiornamento non l'ha ancora scritto.</p></div>`;
   if (!r.length) return `<div class="sezione"><h3>Immagini sotto il metro</h3><p>Nessuna ripresa gratuita a 1 m o meglio sul centro del sito.</p>${nota}</div>`;
   const u = r[r.length - 1];
