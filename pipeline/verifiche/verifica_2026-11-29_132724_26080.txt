@@ -1,0 +1,40 @@
+aerospazio  andoya-spaceport-norvegia              dich 2022-03  mis —          cambiati     6.2 conf     0.1 allerta   0.39 nessun cambiamento
+aerospazio  bowen-orbital-spaceport-australia      dich 2022-02  mis 2022-04-15 cambiati     3.5 conf     1.1 allerta   0.87 coincide
+aerospazio  nasa-lc39a-starship                    dich 2021-12  mis 2019-10-16 cambiati    28.4 conf    13.3 allerta   1.92 prima
+aerospazio  spaceport-kii-giappone                 dich 2019-11  mis —          cambiati     3.0 conf     0.6 allerta   0.05 nessun cambiamento
+aerospazio  spacex-starbase-olm                    dich 2020-06  mis 2019-04-04 cambiati    40.6 conf    12.1 allerta   6.76 prima
+aerospazio  sslv-kulasekarapattinam-india          dich 2025-03  mis 2021-04-26 cambiati    72.7 conf    18.2 allerta   9.01 prima
+aerospazio  wenchang-hainan-cina                   dich 2022-07  mis 2022-05-31 cambiati    83.6 conf    11.6 allerta    0.2 coincide
+ai          amazon-rainier-in                      dich 2024-09  mis 2024-04-09 cambiati   123.2 conf    59.2 allerta   5.58 coincide
+ai          google-west-memphis-ar                 dich 2025-10  mis 2020-04-20 cambiati    68.1 conf     9.4 allerta  12.32 prima
+ai          meta-hyperion-la                       dich 2024-12  mis 2025-06-14 cambiati    49.4 conf     7.9 allerta  21.54 coincide
+ai          microsoft-fairwater-wi                 dich 2023     mis 2023-11-19 cambiati   123.7 conf    45.8 allerta  13.17 coincide
+ai          stargate-abilene-tx                    dich 2024-06  mis 2021-12-03 cambiati   214.8 conf   134.9 allerta  15.63 prima
+ai          xai-colossus-1-memphis                 dich 2024-04  mis 2022-09-05 cambiati    53.1 conf    13.5 allerta   4.05 prima
+ai          xai-colossus-2-ms                      dich 2025     mis 2022-06-24 cambiati    48.7 conf    39.8 allerta   2.97 prima
+controllo   controllo-acropoli                     dich —        mis —          cambiati     9.4 conf     0.1 allerta   1.49 fermo, come atteso
+controllo   controllo-barolo-vigneti               dich —        mis —          cambiati     3.7 conf     0.0 allerta   1.68 fermo, come atteso
+controllo   controllo-firenze-centro               dich —        mis —          cambiati     5.8 conf     0.1 allerta   0.64 fermo, come atteso
+controllo   controllo-giga-berlin                  dich 2020-02  mis 2020-03-13 cambiati   236.2 conf   208.1 allerta  16.86 coincide
+controllo   controllo-giga-texas                   dich 2020-07  mis 2020-08-02 cambiati   482.5 conf   301.9 allerta  13.48 coincide
+difesa      electric-boat-groton                   dich 2019-09  mis 2019-07-08 cambiati     8.6 conf     3.5 allerta   0.51 coincide
+difesa      rheinmetall-unterluss                  dich 2024-02  mis 2024-03-18 cambiati    29.9 conf    16.0 allerta   2.85 coincide
+difesa      rheinmetall-varpalota                  dich 2022-12  mis 2023-03-04 cambiati   102.9 conf    36.0 allerta   6.02 coincide
+difesa      rheinmetall-weeze-f35                  dich 2023-08  mis 2023-08-01 cambiati    15.4 conf     3.8 allerta   2.44 coincide
+difesa      tusas-b420-kahramankazan               dich 2019-08  mis 2019-03-11 cambiati    72.4 conf    35.1 allerta   3.94 coincide
+hospitality amaala-red-sea                         dich 2023-01  mis 2020-07-07 cambiati   359.9 conf   202.5 allerta  24.67 prima
+hospitality shura-island-red-sea                   dich 2019-02  mis 2020-11-26 cambiati   556.7 conf   413.2 allerta  21.39 dopo
+hospitality sindalah-neom                          dich 2023     mis 2019-10-28 cambiati    81.3 conf    52.7 allerta   0.92 prima
+hospitality trojena-neom                           dich 2022     mis 2022-01-26 cambiati    28.2 conf     3.3 allerta   9.59 coincide
+hospitality wynn-al-marjan-island-rak              dich 2023-09  mis 2023-03-28 cambiati   104.6 conf    79.8 allerta   3.47 coincide
+immobiliare indonesia-nusantara-kipp               dich 2022     mis 2019-05-12 cambiati   989.3 conf   130.3 allerta 100.75 prima
+immobiliare istanbul-finans-merkezi                dich 2016     mis 2019-04-15 cambiati    73.5 conf    26.8 allerta   5.19 dopo
+immobiliare milano-mind-ex-expo                    dich 2023     mis 2019-03-25 cambiati    31.9 conf     8.1 allerta   2.37 prima
+immobiliare milano-scalo-farini                    dich 2022     mis 2021-01-14 cambiati    30.9 conf     7.1 allerta   1.23 coincide
+immobiliare milano-villaggio-olimpico              dich 2022-08  mis 2019-09-27 cambiati     4.7 conf     1.4 allerta   0.32 prima
+immobiliare riyadh-diriyah-gate                    dich 2019     mis 2019-01-29 cambiati   333.7 conf   145.3 allerta  12.57 coincide
+immobiliare riyadh-new-murabba-mukaab              dich 2024     mis 2022-03-01 cambiati   331.4 conf   122.1 allerta   6.94 prima
+cantieri con l'inizio misurato entro 12 mesi da quello dichiarato: 14 su 29 = 48.3%
+cantieri senza cambiamento oltre la soglia: 2 su 31 = 6.5%
+controlli: controllo-acropoli: fermo, come atteso, controllo-barolo-vigneti: fermo, come atteso, controllo-firenze-centro: fermo, come atteso, controllo-giga-berlin: coincide, controllo-giga-texas: coincide
+siti integri: 36 su 36 = 100.0%
