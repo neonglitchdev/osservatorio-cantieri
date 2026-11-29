@@ -1,5 +1,5 @@
 # Osservatorio dei cantieri – Codifica delle aree
-Versione 1.0 del 29/11/2026. Fonti: codice del repository (sito/index.html, sito/app.js, pipeline/osserva.py), richiesta di Francesco del 29/11/2026.
+Versione 1.1 del 29/11/2026. Fonti: codice del repository (sito/index.html, sito/app.js, pipeline/osserva.py, pipeline/poligoni.py), richiesta di Francesco del 29/11/2026.
 
 | Codice | Macro-sezione | Che cosa comprende (pagine di oggi) | Dettaglio in questa versione |
 |---|---|---|---|
@@ -48,10 +48,11 @@ Versione 1.0 del 29/11/2026. Fonti: codice del repository (sito/index.html, sito
 - **E.1** – Ricerca STAC sul Planetary Computer e una scena per passaggio (la più coprente).
 - **E.2** – Lettura su griglia comune di 10 m; maschere SCL e QA_PIXEL; offset della baseline 04.00; speckle del radar.
 - **E.3** – Modello armonico annuale per pixel sul 2017-2018.
-- **E.4** – Soglia statistica e fisica, persistenza (finestra 120 giorni, quota 90%), salto di scena.
+- **E.4** – Soglia statistica e fisica, persistenza (finestra 120 giorni, quota 90%), salto di scena; radar con un modello per orbita relativa e conferma in almeno due orbite.
 - **E.5** – Fusione ottico/radar, immagine del cambiamento, sintesi (inizio misurato, allerta, curva mensile).
 - **E.6** – Stato incrementale in pipeline/stato.
-- **E.7** – Taratura (pipeline/calibra.py) e autoprova (pipeline/prova_osserva.py).
+- **E.7** – Taratura (pipeline/calibra.py), autoprova (pipeline/prova_osserva.py) e verifica delle date (pipeline/verifica_date.py).
+- **E.8** – Poligoni OpenStreetMap dei cantieri (pipeline/poligoni.py, pipeline/poligoni.json): le cifre si contano dentro il poligono.
 
 ## F – Elenco dei siti (ricerca/*.json, pipeline/controlli.json, pipeline/taratura.json)
 - **F.1** – Ricerca per settore: difesa, aerospazio, ai, immobiliare, hospitality.
@@ -71,7 +72,7 @@ Versione 1.0 del 29/11/2026. Fonti: codice del repository (sito/index.html, sito
 ## Z – Cassetto delle idee
 - **Z.1** – Immagini d'archivio ad alta risoluzione (Esri Wayback) per i dettagli sotto i 10 m.
 - **Z.2** – CCDC completo: nuovo modello dopo il cambiamento, per seguire le fasi successive del cantiere.
-- **Z.3** – Riquadro dal poligono OpenStreetMap invece del quadrato.
+- **Z.3** – ritirato (era «Riquadro dal poligono OpenStreetMap», realizzato come E.8 il 29/11/2026)
 - **Z.4** – Luci notturne (VIIRS) per l'accensione dei data center.
 
 ## Domande per codice

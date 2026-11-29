@@ -1,0 +1,56 @@
+{
+  "prova": "radar per orbita, 29/11/2026: pixel radar cambiati dentro la maschera, dagli stati salvati",
+  "modello_unico": {
+    "villaggio_olimpico": [
+      87,
+      1847
+    ],
+    "firenze": "0,1% (taratura 112626)",
+    "acropoli": "0,1% (taratura 112626)"
+  },
+  "per_orbita": {
+    "almeno_1": {
+      "villaggio_olimpico": [
+        573,
+        1847
+      ],
+      "firenze": [
+        1805,
+        22500
+      ],
+      "acropoli": [
+        1596,
+        22500
+      ]
+    },
+    "almeno_2": {
+      "villaggio_olimpico": [
+        229,
+        1847
+      ],
+      "firenze": [
+        309,
+        22500
+      ],
+      "acropoli": [
+        230,
+        22500
+      ]
+    },
+    "almeno_3": {
+      "villaggio_olimpico": [
+        102,
+        1847
+      ],
+      "firenze": [
+        60,
+        22500
+      ],
+      "acropoli": [
+        36,
+        22500
+      ]
+    }
+  },
+  "scelta": "almeno 2 orbite (min_orbite=2), una dove il riferimento ne ha una sola"
+}
