@@ -71,7 +71,7 @@ SENSORI = {
                {"op": "in", "args": [{"property": "platform"}, ["landsat-8", "landsat-9"]]}]},
            "chi2": 15.09, "rmse_min": 0.04, "finestra": 120, "quota": 0.9, "n_min": 4, "min_valido": 0.25},
     "S1": {"coll": "sentinel-1-rtc", "bande": ["vv", "vh"], "maschera": None, "filtro": None,
-           "chi2": 9.21, "rmse_min": 1.5, "finestra": 120, "quota": 0.9, "n_min": 6, "min_valido": 0.5},
+           "chi2": 9.21, "rmse_min": 1.5, "finestra": 120, "quota": 0.9, "n_min": 6, "min_valido": 0.5, "per_orbita": True, "min_orbite": 2},
 }
 
 
@@ -232,7 +232,7 @@ class Modello:
         self.cnt = np.zeros(P, np.int32)
         self.pronto = False
 
-    def base(self, giorno, y):
+    def base(self, giorno, y, orb=None):
         ok = np.isfinite(y).all(0)
         x = armoniche(giorno)
         yo = y[:, ok].T.astype(np.float64)
@@ -262,7 +262,11 @@ class Modello:
         # le somme servono solo alla stima: lo stato salvato resta piccolo
         del self.XtX, self.Xty, self.yy
 
-    def controlla(self, giorno, y):
+    def vivi(self):
+        """Pixel in allerta: candidati con almeno 3 passaggi, non ancora confermati."""
+        return (self.avvio > 0) & (self.nv >= 3) & (self.cambio == 0)
+
+    def controlla(self, giorno, y, orb=None):
         """Torna (pixel valutati, in allerta, cambiati in tutto), oppure None se la scena e' scartata.
 
         Un candidato nasce al primo superamento; muore se i superamenti scendono sotto la quota; e' confermato
@@ -296,17 +300,103 @@ class Modello:
         return int(ok.sum()), int(allerta.sum()), int((self.cambio > 0).sum())
 
     def salva(self, f):
-        np.savez_compressed(f, beta=self.beta, rmse=self.rmse, valido=self.valido, avvio=self.avvio, nv=self.nv,
-                            nf=self.nf, cambio=self.cambio, cnt=self.cnt, ultima=self.ultima)
+        np.savez_compressed(f, **{c: getattr(self, c) for c in CAMPI})
 
     @classmethod
     def carica(cls, f, par):
         d = np.load(f)
         m = cls.__new__(cls)
         m.par, m.pronto = par, True
-        for c in ("beta", "rmse", "valido", "avvio", "nv", "nf", "cambio", "cnt", "ultima"):
+        for c in CAMPI:
             setattr(m, c, d[c])
         return m
+
+
+CAMPI = ("beta", "rmse", "valido", "avvio", "nv", "nf", "cambio", "cnt", "ultima")
+
+
+class PerOrbita:
+    """Radar: un modello per orbita relativa. Un edificio rimanda un'eco forte da un'orbita e debole dall'altra:
+    mescolate in un modello solo, la persistenza al 90% non regge (29/11, Villaggio Olimpico: 0,9 ha confermati su
+    18,5). Un pixel e' cambiato se e' confermato in almeno un'orbita; la data e' la piu' antica."""
+
+    def __init__(self, P, B, par):
+        self.P, self.B, self.par, self.orbite, self.pronto = P, B, par, {}, False
+
+    def _m(self, orb):
+        if orb not in self.orbite:
+            self.orbite[orb] = Modello(self.P, self.B, self.par)
+        return self.orbite[orb]
+
+    def base(self, giorno, y, orb=None):
+        self._m(orb).base(giorno, y)
+
+    def chiudi(self):
+        for m in self.orbite.values():
+            if not m.pronto:
+                m.chiudi()
+        self.pronto = True
+
+    def controlla(self, giorno, y, orb=None):
+        m = self._m(orb)
+        if not m.pronto:
+            m.chiudi()          # orbita comparsa dopo il riferimento: nessun pixel col modello, nessun superamento
+        e = m.controlla(giorno, y)
+        return None if e is None else (e[0], int(self.vivi().sum()), int((self.cambio > 0).sum()))
+
+    def _pronti(self):
+        return [m for m in self.orbite.values() if m.pronto]
+
+    def _richieste(self):
+        """Orbite che devono confermare un pixel: `min_orbite`, ma non piu' di quante ne hanno un modello valido li'.
+        Tarato il 29/11 sui radar per orbita: con «basta un'orbita» Firenze e Acropoli davano l'8,0% e il 7,1% di falsi,
+        con «almeno due» l'1,4% e l'1,0%, mentre il Villaggio Olimpico passa da 87 a 229 pixel."""
+        validi = np.sum([m.valido for m in self._pronti()], axis=0) if self._pronti() else np.zeros(self.P)
+        return np.clip(validi, 1, self.par.get("min_orbite", 1))
+
+    @property
+    def cambio(self):
+        pronti = self._pronti()
+        if not pronti:
+            return np.zeros(self.P, np.int32)
+        date = np.stack([np.where(m.cambio > 0, m.cambio, np.iinfo(np.int32).max) for m in pronti])
+        quante = (date < np.iinfo(np.int32).max).sum(0)
+        prima = date.min(0)
+        return np.where(quante >= self._richieste(), prima, 0).astype(np.int32)
+
+    @property
+    def valido(self):
+        v = np.zeros(self.P, bool)
+        for m in self._pronti():
+            v |= m.valido
+        return v
+
+    def vivi(self):
+        quante = np.sum([m.vivi() | (m.cambio > 0) for m in self._pronti()], axis=0) if self._pronti() else 0
+        return (quante >= self._richieste()) & (self.cambio == 0)
+
+    def salva(self, f):
+        self.chiudi()
+        np.savez_compressed(f, **{f"o{o}__{c}": getattr(m, c) for o, m in self.orbite.items() for c in CAMPI})
+
+    @classmethod
+    def carica(cls, f, par):
+        d = np.load(f)
+        if not any("__" in k for k in d.files):
+            raise ValueError(f"{f.name}: stato del radar a modello unico, va rimisurato per orbita")
+        x = cls.__new__(cls)
+        x.par, x.orbite, x.pronto, x.B = par, {}, True, 2
+        for k in d.files:
+            o, c = k[1:].split("__", 1)
+            m = x.orbite.setdefault(o, Modello.__new__(Modello))
+            m.par, m.pronto = par, True
+            setattr(m, c, d[k])
+        x.P = next(iter(x.orbite.values())).cambio.size
+        return x
+
+
+def classe(sigla):
+    return PerOrbita if SENSORI[sigla].get("per_orbita") else Modello
 
 
 # ---------------------------------------------------------------- un sensore su un sito
@@ -315,13 +405,18 @@ def _misura_una_volta(sito, sigla, g, precedenti, da_capo, operai=24):
     s = SENSORI[sigla]
     f_stato = STATO / f"{sito['id']}_{sigla}.npz"
     P, B = g["n"] ** 2, len(s["bande"])
+    m = None
     if f_stato.exists() and not da_capo and precedenti:
-        m = Modello.carica(f_stato, s)
-        oss = precedenti
-        # le scene arrivano in ritardo e non in ordine: si rileggono gli ultimi 10 giorni, i doppioni li toglie `visti`
-        da = dt.date.fromisoformat(oss[-1][0]) - dt.timedelta(days=10)
-    else:
-        m, oss, da = Modello(P, B, s), [], INIZIO
+        try:
+            m = classe(sigla).carica(f_stato, s)
+            oss = precedenti
+            # le scene arrivano in ritardo e non in ordine: si rileggono gli ultimi 10 giorni, i doppioni li toglie `visti`
+            da = dt.date.fromisoformat(oss[-1][0]) - dt.timedelta(days=10)
+        except (KeyError, ValueError) as e:          # stato di un formato vecchio: si rifa' da capo
+            print(f"  {sigla}: {e}", flush=True)
+            m = None
+    if m is None:
+        m, oss, da = classe(sigla)(P, B, s), [], INIZIO
     cache = os.environ.get("OSSERVA_CACHE")          # per la taratura: le serie grezze restano sul disco
     serie_grezza = []
     voci = scegli(sigla, cerca(sigla, g["bbox"], da), g["bbox"])
@@ -353,13 +448,14 @@ def _misura_una_volta(sito, sigla, g, precedenti, da_capo, operai=24):
             if y is not None:
                 if cache:
                     serie_grezza.append((giorno, y.astype(np.float16)))
+                orb = str(v["properties"].get("sat:relative_orbit"))
                 if giorno < FINE_BASE:
-                    m.base(giorno, y)
+                    m.base(giorno, y, orb)
                     riga[4], riga[5] = 0.0, 0.0
                 else:
                     if not m.pronto:
                         m.chiudi()
-                    esito = m.controlla(giorno, y)
+                    esito = m.controlla(giorno, y, orb)
                     if esito is None:
                         riga[3] = -abs(riga[3])          # scartata dal salto di scena: quota negativa
                     else:
@@ -428,8 +524,30 @@ def immagine(primo, due, n, f, oggi):
     Image.fromarray(rgba.reshape(n, n, 4), "RGBA").save(f, optimize=True)
 
 
-def sintesi(sito, g, d_ott, d_sar, primo, due, oggi, oss):
+def maschera(g, poligono):
+    """Pixel della griglia dentro il poligono OSM del cantiere (E.8); senza poligono, tutto il riquadro."""
     n = g["n"]
+    if not poligono:
+        return np.ones(n * n, bool)
+    from PIL import ImageDraw
+    T = g["T"]
+    img = Image.new("1", (n, n), 0)
+    disegno = ImageDraw.Draw(img)
+    gj = poligono["geojson"]
+    for poli in (gj["coordinates"] if gj["type"] == "MultiPolygon" else [gj["coordinates"]]):
+        for i, anello in enumerate(poli):
+            punti = [((lon - T.c) / T.a, (lat - T.f) / T.e) for lon, lat in anello]
+            disegno.polygon(punti, fill=0 if i else 1)    # il primo anello e' il bordo, gli altri sono buchi
+    return np.array(img, bool).ravel()
+
+
+def ha_sensori(modelli, dentro):
+    return {k: round(int(((m.cambio > 0) & dentro).sum()) * HA_PX, 2) for k, m in modelli.items()}
+
+
+def sintesi(sito, g, d_ott, d_sar, primo, due, oggi, oss, modelli):
+    dentro = maschera(g, sito.get("poligono"))
+    d_ott, d_sar, primo, due = d_ott[dentro], d_sar[dentro], primo[dentro], due[dentro]
     # inizio = giorno del 10% degli ettari confermati da ottico e radar, meta' = del 50%; servono almeno 1 ha confermato.
     # Tarato il 29/11: la soglia fissa dell'1% del riquadro anticipava Giga Texas di un anno (le cave vicine).
     conf = np.sort(primo[due])
@@ -437,12 +555,13 @@ def sintesi(sito, g, d_ott, d_sar, primo, due, oggi, oss):
         if len(conf) < int(round(1 / HA_PX)):
             return None
         return (GIORNO0 + dt.timedelta(days=int(conf[int(q * (len(conf) - 1))]))).isoformat()
-    # un cambiamento si conferma solo dopo `finestra` giorni: la lettura del presente e' l'allerta dell'ultimo passaggio
+    # un cambiamento si conferma solo dopo `finestra` giorni: la lettura del presente e' l'allerta dopo l'ultimo
+    # passaggio, letta dallo stato per pixel (candidati con almeno 3 passaggi, non ancora confermati) e dentro la maschera
     allerta = {}
-    for sigla in SENSORI:
+    for sigla, m in modelli.items():
         usate = [o for o in oss if o[1] == sigla and o[4] is not None and o[3] > 0 and o[0] >= FINE_BASE.isoformat()]
         if usate:
-            allerta[sigla] = {"data": usate[-1][0], "ha": usate[-1][4]}
+            allerta[sigla] = {"data": usate[-1][0], "ha": round(int((m.vivi() & dentro).sum()) * HA_PX, 2)}
     g365 = (oggi - dt.timedelta(days=365) - GIORNO0).days
     mesi = []
     if (primo > 0).any():
@@ -453,7 +572,8 @@ def sintesi(sito, g, d_ott, d_sar, primo, due, oggi, oss):
                          round(int((due & (primo < fine)).sum()) * HA_PX, 2)])
             m = dt.date(m.year + (m.month == 12), m.month % 12 + 1, 1)
     return {
-        "ha_area": round(n * n * HA_PX, 1),
+        "ha_area": round(int(dentro.sum()) * HA_PX, 1),
+        "misurato_su": (f"poligono OpenStreetMap {sito['poligono']['osm']}" if sito.get("poligono") else "riquadro"),
         "ha_cambiati": round(int((primo > 0).sum()) * HA_PX, 2),
         "ha_confermati": round(int(due.sum()) * HA_PX, 2),
         "ha_solo_ottico": round(int(((d_ott > 0) & ~due).sum()) * HA_PX, 2),
@@ -473,25 +593,33 @@ def ricomponi(sito):
     f_json = USCITA / "siti" / f"{sito['id']}.json"
     d = json.loads(f_json.read_text())
     g = griglia(sito["lat"], sito["lon"], sito["mezzo_lato_km"])
-    modelli = {k: Modello.carica(STATO / f"{sito['id']}_{k}.npz", SENSORI[k]) for k in SENSORI}
+    modelli = {k: classe(k).carica(STATO / f"{sito['id']}_{k}.npz", SENSORI[k]) for k in SENSORI}
     oggi = dt.date.today()
     d_ott, d_sar, primo, due = fondi(modelli, g["n"])
     immagine(primo, due, g["n"], USCITA / "siti" / f"{sito['id']}.png", oggi)
     d.update({k: v for k, v in sito.items()})
-    d["sintesi"] = sintesi(sito, g, d_ott, d_sar, primo, due, oggi, d["oss"])
+    d["sintesi"] = sintesi(sito, g, d_ott, d_sar, primo, due, oggi, d["oss"], modelli)
+    for k, v in ha_sensori(modelli, maschera(g, sito.get("poligono"))).items():
+        d["sensori"][k]["ha_cambiati"] = v
     f_json.write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":")))
     return d
 
 
-def misura_sito(sito, da_capo=False):
+def misura_sito(sito, da_capo=False, solo=None):
+    """`solo`: i satelliti da misurare; gli altri si riprendono dallo stato e dalle osservazioni gia' scritte."""
     g = griglia(sito["lat"], sito["lon"], sito["mezzo_lato_km"])
     f_json = USCITA / "siti" / f"{sito['id']}.json"
-    vecchio = json.loads(f_json.read_text()) if f_json.exists() and not da_capo else {}
+    vecchio = json.loads(f_json.read_text()) if f_json.exists() else {}
     prec = vecchio.get("oss", [])
     print(f"{sito['id']}: griglia {g['n']}x{g['n']} a {RES:.0f} m", flush=True)
     modelli, oss, errori = {}, [], {}
     for sigla in SENSORI:
-        m, o, e = misura_sensore(sito, sigla, g, [x for x in prec if x[1] == sigla], da_capo)
+        if solo and sigla not in solo:
+            m = classe(sigla).carica(STATO / f"{sito['id']}_{sigla}.npz", SENSORI[sigla])
+            o = [x for x in prec if x[1] == sigla]
+            e = vecchio.get("sensori", {}).get(sigla, {}).get("illeggibili_ultimo_giro", 0)
+        else:
+            m, o, e = misura_sensore(sito, sigla, g, [] if da_capo else [x for x in prec if x[1] == sigla], da_capo)
         modelli[sigla], errori[sigla] = m, e
         oss += o
     oss.sort(key=lambda o: (o[0], o[1]))
@@ -505,12 +633,12 @@ def misura_sito(sito, da_capo=False):
         usate = [o for o in mie if o[4] is not None]
         sensori[sigla] = {"passaggi": len(mie), "usati": len(usate), "illeggibili_ultimo_giro": errori[sigla],
                           "ultimo": mie[-1][0] if mie else None,
-                          "ha_cambiati": round(int((modelli[sigla].cambio > 0).sum()) * HA_PX, 2),
+                          "ha_cambiati": ha_sensori({sigla: modelli[sigla]}, maschera(g, sito.get("poligono")))[sigla],
                           "pixel_col_modello": int(modelli[sigla].valido.sum())}
     W, S, E, N = g["bbox"]
     uscita = {**{k: v for k, v in sito.items()}, "metodo": METODO, "aggiornato": oggi.isoformat(),
               "riquadro": [round(W, 6), round(S, 6), round(E, 6), round(N, 6)], "pixel": g["n"],
-              "sensori": sensori, "sintesi": sintesi(sito, g, d_ott, d_sar, primo, due, oggi, oss), "oss": oss}
+              "sensori": sensori, "sintesi": sintesi(sito, g, d_ott, d_sar, primo, due, oggi, oss, modelli), "oss": oss}
     f_json.write_text(json.dumps(uscita, ensure_ascii=False, separators=(",", ":")))
     return uscita
 
@@ -520,8 +648,12 @@ def carica_siti():
     for f in sorted((RADICE / "ricerca").glob("*.json")) + [RADICE / "pipeline" / "controlli.json", RADICE / "pipeline" / "taratura.json"]:
         if f.exists():
             siti += json.loads(f.read_text())
+    f_pol = RADICE / "pipeline" / "poligoni.json"
+    poligoni = json.loads(f_pol.read_text()) if f_pol.exists() else {}
     visti = set()
     for s in siti:
+        if s["id"] in poligoni:
+            s["poligono"] = poligoni[s["id"]]
         assert s["id"] not in visti, f"id doppio: {s['id']}"
         visti.add(s["id"])
         assert -85 < s["lat"] < 85 and -180 <= s["lon"] <= 180 and 0.3 <= s["mezzo_lato_km"] <= 3, s["id"]
@@ -546,6 +678,7 @@ if __name__ == "__main__":
     ap.add_argument("--siti", help="id separati da virgola; senza, tutti")
     ap.add_argument("--da-capo", action="store_true", help="ignora lo stato e rifai dal 2017")
     ap.add_argument("--solo-sintesi", action="store_true", help="rifai mappe e sintesi dagli stati, senza scaricare")
+    ap.add_argument("--sensori", help="misura solo questi satelliti (es. S1); gli altri dallo stato salvato")
     a = ap.parse_args()
     if a.solo_sintesi:
         fatti, saltati = [], []
@@ -563,7 +696,7 @@ if __name__ == "__main__":
     falliti = []
     for s in scelti:
         try:
-            r = misura_sito(s, a.da_capo)
+            r = misura_sito(s, a.da_capo, a.sensori.split(",") if a.sensori else None)
             x = r["sintesi"]
             print(f"  => cambiati {x['ha_cambiati']} ha su {x['ha_area']}, confermati {x['ha_confermati']}, "
                   f"inizio misurato {x['inizio_misurato']} ({x['inizio_misurato_da']}), dichiarato "

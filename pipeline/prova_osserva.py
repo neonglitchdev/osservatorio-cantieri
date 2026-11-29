@@ -100,3 +100,38 @@ autoprova([
     ("guasto a entrambi i tentativi: il sito fallisce, stato non salvato", 2, False),
 ], lambda k: esiti[k] == "salvato", "secondo tentativo")
 print(f"autoprova del secondo tentativo: 3 casi su 3, 1 negativo; esiti {esiti}")
+
+
+# ---- radar per orbita: due geometrie, la regola «almeno due orbite» (ripristino delle funzioni vere dopo i finti)
+import importlib  # noqa: E402
+o = importlib.reload(o)
+P1 = 4    # 0 gradino in entrambe le orbite, 1 gradino in una sola, 2 fermo con medie diverse per orbita, 3 fermo
+par = {"chi2": 9.21, "rmse_min": 0.3, "finestra": 120, "quota": 0.9, "n_min": 6, "min_orbite": 2}
+
+
+def radar(orbite_valide):
+    m = o.PerOrbita(P1, 2, par)
+    for n, g in enumerate(INIZIO + dt.timedelta(days=d) for d in range(0, (dt.date(2024, 1, 1) - INIZIO).days, 6)):
+        orb = orbite_valide[n % len(orbite_valide)]
+        y = np.full((2, P1), -12.0 if orb == "A" else -15.0) + rng.normal(0, 0.3, (2, P1))
+        if g >= GRADINO:
+            y[:, 0] += 6
+            if orb == "A":
+                y[:, 1] += 6
+        if g < FINE_BASE:
+            m.base(g, y, orb)
+        else:
+            if not m.pronto:
+                m.chiudi()
+            m.controlla(g, y, orb)
+    return m.cambio
+
+
+due, una = radar(["A", "B"]), radar(["A"])
+autoprova([
+    ("gradino visto da due orbite: cambiato", "due0", True),
+    ("gradino visto da una sola orbita su due: non basta", "due1", False),
+    ("pixel fermo con medie diverse per orbita: non cambiato", "due2", False),
+    ("una sola orbita col modello: il gradino basta", "una0", True),
+], lambda k: bool({"due": due, "una": una}[k[:-1]][int(k[-1])] > 0), "radar per orbita")
+print("autoprova del radar per orbita: 4 casi su 4, 2 negativi")
