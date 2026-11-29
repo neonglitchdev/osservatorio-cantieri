@@ -67,7 +67,7 @@ Versione 1.3 del 29/11/2026. Fonti: codice del repository (sito/index.html, sito
 - **F.3** – Candidati da OpenStreetMap, ammessi dalla misura (ricerca/candidati.json).
 
 ## G – Giro quotidiano e pubblicazione
-- **G.1** – launchd it.francesco.osservatorio-cantieri alle 07:15, pipeline/giro_quotidiano.sh.
+- **G.1** – launchd it.francesco.osservatorio-cantieri alle 07:15 e alle 19:15 (dal 29/11: un distacco del disco non costa un giorno e le scene nuove arrivano prima), pipeline/giro_quotidiano.sh.
 - **G.2** – pipeline/pubblica.sh: ramo gh-pages, GitHub Pages.
 
 ## M – Regole trasversali

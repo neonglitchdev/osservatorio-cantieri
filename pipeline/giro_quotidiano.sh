@@ -1,5 +1,5 @@
 #!/bin/zsh
-# G.1 – ogni mattina: passaggi nuovi dei tre satelliti per tutti i siti, poi pubblicazione. Codice, nessun modello.
+# G.1 – alle 07:15 e alle 19:15: passaggi nuovi dei tre satelliti per tutti i siti, poi pubblicazione. Codice, nessun modello.
 set -uo pipefail
 R=/Volumes/Samsung/Progetti/osservatorio-cantieri
 [[ -d $R/.venv ]] || { echo "$(date '+%F %T') Samsung staccato: giro saltato"; exit 0; }
