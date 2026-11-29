@@ -10,5 +10,6 @@ echo "$(date '+%F %T') inizio" >> $L
 .venv/bin/python pipeline/osserva.py >> $L 2>&1
 esito=$?
 echo "$(date '+%F %T') misura finita, uscita $esito" >> $L
+.venv/bin/python pipeline/inventario.py >> $L 2>&1 || echo "$(date '+%F %T') inventario: ci sono siti da rifare (sopra)" >> $L
 pipeline/pubblica.sh >> $L 2>&1 && echo "$(date '+%F %T') pubblicato" >> $L
 exit $esito

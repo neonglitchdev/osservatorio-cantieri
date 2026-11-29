@@ -130,7 +130,11 @@ def cerca(sigla, bbox, da):
 def scegli(sigla, voci, bbox):
     """Una scena per passaggio: la stessa acquisizione compare in piu' tessere vicine, si tiene la piu' coprente."""
     aoi, migliori = box(*bbox), {}
+    servono = set(SENSORI[sigla]["bande"]) | ({SENSORI[sigla]["maschera"]} if SENSORI[sigla]["maschera"] else set())
     for v in voci:
+        # le scene radar 1SDH/1SSH sono in HH/HV, senza VV: non sono guasti, sono prodotti che questo metodo non legge
+        if not servono <= set(v.get("assets", {})):
+            continue
         p = v["properties"]
         chiave = (p.get("platform"), p["datetime"][:10], p.get("sat:relative_orbit"))
         cop = shape(v["geometry"]).intersection(aoi).area / aoi.area
