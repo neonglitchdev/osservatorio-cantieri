@@ -23,7 +23,7 @@ Versione 1.3 del 29/11/2026. Fonti: codice del repository (sito/index.html, sito
 - **A.7** – Alta risoluzione d'archivio (Esri World Imagery Wayback, 199 versioni dal 2014) nel confronto A/B: solo da guardare, non entra nelle misure.
   - **A.7.1** – Per ogni lato, l'ultima ripresa sotto il metro fatta entro il giorno della scena (E.9), con la data vera di ripresa, la risoluzione, la fonte e lo scarto dalla scena; non più la versione per data di pubblicazione.
   - **A.7.2** – Riprese NAIP (USDA, 0,3-1 m, Stati Uniti) dal tiler del Planetary Computer.
-  - **A.7.3** – Ortofoto regionali aperte via WMS dove sono più recenti o più fini di Esri: Bassa Sassonia (LGLN, 20 cm, CC BY 4.0) e Renania Settentrionale-Vestfalia (Geobasis NRW, 10 cm, dl-de/zero-2.0).
+  - **A.7.3** – Ortofoto regionali aperte via WMS dove sono più recenti o più fini di Esri: Bassa Sassonia (LGLN, 20 cm, CC BY 4.0), Renania Settentrionale-Vestfalia (Geobasis NRW, 10 cm, dl-de/zero-2.0) e Queensland (QSIP, data del volo dalle impronte dell'ImageServer). Norge i bilder escluso: chiede l'autenticazione.
 - **A.8** – Quota minima della telecamera: 1.200 m con i satelliti, 300 m con l'alta risoluzione (un pixel dello schermo ~0,24 m).
 
 ## B – Elenco dei cantieri (#vista-elenco)

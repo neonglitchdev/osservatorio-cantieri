@@ -136,15 +136,34 @@ def catena(lat, lon, vers, lette):
 # volata il 01/05/2026 contro la foto Esri del 18/04/2022). Il WMS mostra solo l'ultimo volo: la ripresa si rilegge
 # a ogni giro, cosi' quando cambia il volo cambia anche la data scritta.
 ORTOFOTO = [
-    {"fonte": "LGLN Niedersachsen, CC BY 4.0", "bbox": (6.6, 51.29, 11.6, 53.9),
+    {"fonte": "GeoBasis-DE/LGLN Niedersachsen, CC BY 4.0", "bbox": (6.6, 51.29, 11.6, 53.9),
      "wms": "https://opendata.lgln.niedersachsen.de/doorman/noauth/dop_wms", "layer": "ni_dop20", "info": "ni_dop20_info",
      "formato": "text/html", "data": r"Datum der Befliegung:\s*(?P<a>\d{4})(?P<m>\d{2})(?P<g>\d{2})",
      "ris": r"Pixels \[cm\]\s*(\d+)", "cm": True},
-    {"fonte": "Geobasis NRW, dl-de/zero-2.0", "bbox": (5.86, 50.32, 9.46, 52.53),
+    {"fonte": "GeoBasis-DE/Geobasis NRW, dl-de/zero-2.0", "bbox": (5.86, 50.32, 9.46, 52.53),
      "wms": "https://www.wms.nrw.de/geobasis/wms_nw_dop", "layer": "nw_dop_rgb", "info": "nw_dop_utm_info",
      "formato": "text/plain", "data": r"Bildflugdatum = '(?P<g>\d{2})\.(?P<m>\d{2})\.(?P<a>\d{4})'",
      "ris": r"Bodenaufl\S* = '([\d.]+)'", "cm": False},
+    # Queensland: le date non stanno nel WMS ma nelle impronte dell'ImageServer (query ArcGIS); il mosaico «latest»
+    # mostra il volo piu' recente. Bowen: Abbot Point 10 cm del 11-14/07/2022 (Esri e' piu' recente ma a 0,31 m).
+    {"fonte": "State of Queensland (QSIP)", "bbox": (137.9, -29.2, 153.6, -9.0),
+     "wms": "https://spatial-img.information.qld.gov.au/arcgis/services/Basemaps/LatestStateProgram_AllUsers/ImageServer/WMSServer",
+     "layer": "LatestStateProgram_AllUsers",
+     "rest": "https://spatial-img.information.qld.gov.au/arcgis/rest/services/Basemaps/LatestStateProgram_AllUsers/ImageServer/query"},
 ]
+
+
+def leggi_impronte(o, impronte):
+    """Il volo piu' recente fra le impronte al punto; None se e' piu' grossolano di MAX_RIS (res_unit 2 = cm)."""
+    voli = [a for a in (f["attributes"] for f in impronte) if a.get("capturestart") and a.get("res_unit") == 2]
+    if not voli:
+        return None
+    a = max(voli, key=lambda a: a["capturestart"])
+    ris = a["res_value"] / 100
+    if ris > MAX_RIS:
+        return None
+    return {"data": dt.datetime.fromtimestamp(a["capturestart"] / 1000, dt.timezone.utc).date().isoformat(), "ris": ris,
+            "fonte": o["fonte"], "tipo": "wms", "rif": {"url": o["wms"], "layer": o["layer"]}}
 
 
 def leggi_info(o, testo):
@@ -160,6 +179,16 @@ def ortofoto(lat, lon):
     for o in ORTOFOTO:
         W, S, E, N = o["bbox"]
         if not (W <= lon <= E and S <= lat <= N):
+            continue
+        if "rest" in o:
+            q = urllib.parse.urlencode({"geometry": f"{lon},{lat}", "geometryType": "esriGeometryPoint", "inSR": 4326,
+                                        "spatialRel": "esriSpatialRelIntersects", "outFields": "*", "returnGeometry": "false", "f": "json"})
+            try:
+                r = leggi_impronte(o, get(f"{o['rest']}?{q}").get("features") or [])
+            except Exception:
+                continue    # shortcut: come sotto, il servizio giu' toglie la ripresa fino al giro dopo
+            if r:
+                out.append(r)
             continue
         q = urllib.parse.urlencode({
             "SERVICE": "WMS", "VERSION": "1.3.0", "REQUEST": "GetFeatureInfo", "LAYERS": o["info"], "QUERY_LAYERS": o["info"],
@@ -220,7 +249,12 @@ def _autoprova():
         ("NAIP 1,0 m al limite", ({}, [("2015-09-22", 1.0, "y")]), True),
         ("NAIP senza risoluzione", ({}, [("2015-09-22", None, "z")]), False),
     ], lambda x: bool(riprese(*x)), "riprese sotto il metro")
-    lgln, nrw = ORTOFOTO
+    lgln, nrw, qld = ORTOFOTO
+    imp = lambda anno, cm: {"attributes": {"capturestart": dt.datetime(anno, 7, 11, tzinfo=dt.timezone.utc).timestamp() * 1000,
+                                           "res_value": cm, "res_unit": 2}}
+    assert leggi_impronte(qld, [imp(2019, 20), imp(2022, 10)])["data"] == "2022-07-11", "vale il volo piu' recente"
+    assert leggi_impronte(qld, [imp(2022, 10), imp(2024, 240)]) is None, "il piu' recente a 2,4 m non passa il metro"
+    assert leggi_impronte(qld, []) is None
     assert leggi_info(lgln, "Datum der Befliegung: \n 20260501 \n Bodenaufl&ouml;sung eines Pixels [cm] \n 20")["data"] == "2026-05-01"
     assert leggi_info(nrw, "Bildflugdatum = '07.06.2024'\n Bodenauflösung = '0.10'")["ris"] == 0.10
     assert leggi_info(nrw, "Layer 'nw_dop_utm_info'\n Feature 6449:") is None, "fuori dal Land: nessuna ripresa"

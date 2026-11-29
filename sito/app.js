@@ -132,7 +132,7 @@ function aggiornaCrediti() {
     if (!stato.altaRis) { voci.add(`${SENSORI[o[1]].credito}, Microsoft Planetary Computer`); continue; }
     const rp = ripresa(o[0]);
     voci.add(rp?.tipo === "naip" ? "NAIP, USDA Farm Production and Conservation, Microsoft Planetary Computer, non entra nelle misure"
-      : rp?.tipo === "wms" ? `Ortofoto © GeoBasis-DE / ${rp.fonte}, non entra nelle misure`
+      : rp?.tipo === "wms" ? `Ortofoto © ${rp.fonte}, non entra nelle misure`
       : "Esri World Imagery Wayback (Esri, Vantor, Earthstar Geographics e fornitori locali), non entra nelle misure");
   }
   voci.add("CesiumJS");
