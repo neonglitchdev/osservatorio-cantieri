@@ -11,5 +11,7 @@ echo "$(date '+%F %T') inizio" >> $L
 esito=$?
 echo "$(date '+%F %T') misura finita, uscita $esito" >> $L
 .venv/bin/python pipeline/inventario.py >> $L 2>&1 || echo "$(date '+%F %T') inventario: ci sono siti da rifare (sopra)" >> $L
+# E.9: riprese sotto il metro, solo le versioni Wayback nuove (una al mese) e NAIP
+.venv/bin/python pipeline/riprese_metro.py >> $L 2>&1 || echo "$(date '+%F %T') riprese sotto il metro: qualche versione senza risposta, si richiede domani" >> $L
 pipeline/pubblica.sh >> $L 2>&1 && echo "$(date '+%F %T') pubblicato" >> $L
 exit $esito

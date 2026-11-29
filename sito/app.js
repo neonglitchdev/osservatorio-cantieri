@@ -31,6 +31,9 @@ const CORSIE = ["S2", "LS", "S1"];
 // non sono dati aperti e non entrano nelle misure
 const WAYBACK = "https://s3-us-west-2.amazonaws.com/config.maptiles.arcgis.com/waybackconfig.json";
 let versioni = null;
+// E.9: riprese sotto il metro del sito aperto, con la data VERA di acquisizione (sito/dati/metro/<id>.json)
+let metro = null;
+const URL_NAIP = (item) => `${PC_TILE}?collection=naip&item=${encodeURIComponent(item)}&assets=image&asset_bidx=${encodeURIComponent("image|1,2,3")}&nodata=0`;
 // rampa della data del cambiamento: 2019 scuro e recessivo, oggi chiaro (deve coincidere con RAMPA di osserva.py)
 const RAMPA = ["#7a1252", "#e74c3c", "#fdae61", "#ffeca0"];
 
@@ -122,7 +125,13 @@ function creditoEox(a) {
 
 function aggiornaCrediti() {
   const voci = new Set([creditoEox(stato.anno), "Nomi © OpenStreetMap"]);
-  for (const k of ["A", "B"]) if (stato.sel[k]) voci.add(stato.altaRis ? "Esri World Imagery Wayback (Esri, Maxar, Earthstar Geographics), non entra nelle misure" : `${SENSORI[stato.sel[k][1]].credito}, Microsoft Planetary Computer`);
+  for (const k of ["A", "B"]) {
+    const o = stato.sel[k];
+    if (!o) continue;
+    if (!stato.altaRis) { voci.add(`${SENSORI[o[1]].credito}, Microsoft Planetary Computer`); continue; }
+    voci.add(ripresa(o[0])?.tipo === "naip" ? "NAIP, USDA Farm Production and Conservation, Microsoft Planetary Computer, non entra nelle misure"
+      : "Esri World Imagery Wayback (Esri, Vantor, Earthstar Geographics e fornitori locali), non entra nelle misure");
+  }
   voci.add("CesiumJS");
   $("#crediti").textContent = [...voci].join(" · ");
 }
@@ -231,11 +240,13 @@ async function apri(id, daHash = false) {
   $("#scheda").innerHTML = `<p class="piccolo">Carico le misure di ${esc(base.nome)}…</p>`;
   if (!daHash) history.replaceState(null, "", `#${encodeURIComponent(id)}`);
   volaA(base);
+  const fm = fetch(`dati/metro/${encodeURIComponent(id)}.json`, { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
   let d;
   try {
     const r = await fetch(`dati/siti/${encodeURIComponent(id)}.json`, { cache: "no-cache" });
     if (!r.ok) throw new Error(r.status);
     d = await r.json();
+    metro = await fm;
   } catch (e) {
     $("#scheda").innerHTML = `<p class="esito-dubbio">Le misure di ${esc(base.nome)} non si caricano (${esc(e.message)}). Ricarica la pagina; se resta così, il giro di aggiornamento non le ha ancora scritte.</p>`;
     return;
@@ -254,6 +265,7 @@ async function apri(id, daHash = false) {
 
 function chiudi() {
   stato.scelto = null;
+  metro = null;
   stato.sel = { A: null, B: null };
   $("#vista-scheda").hidden = true;
   $("#vista-elenco").hidden = false;
@@ -316,10 +328,23 @@ function rendiScheda(d) {
       <table class="sensori"><thead><tr><th>Satellite</th><th class="n">usati / tutti</th><th class="n">ultimo</th><th class="n">cambiati</th></tr></thead><tbody>${righeSens}</tbody></table>
       <p class="piccolo">Un passaggio è «usato» quando almeno un quarto del riquadro è senza nuvole (ottici) o coperto (radar). Aggiornato il ${dataIt(d.aggiornato)}.</p>
     </div>
+    ${rendiMetro()}
     ${d.perche_conta ? `<div class="sezione"><h3>Perché conta</h3><p>${esc(d.perche_conta)}</p><p class="piccolo">Stato dichiarato: ${esc(d.stato || "—")}</p>${d.nota ? `<p class="piccolo">${esc(d.nota)}</p>` : ""}</div>` : ""}
     ${d.fonti?.length ? `<div class="sezione"><h3>Fonti</h3><ul class="fonti">${d.fonti.map((f) => `<li><a href="${esc(f.url)}" target="_blank" rel="noopener noreferrer">${esc(f.titolo || f.url)}</a></li>`).join("")}</ul><p class="piccolo">Coordinate: ${esc(d.verifica_coordinate)}</p></div>` : ""}
     <div class="sezione"><h3>Metodo ${esc(d.metodo)}</h3><p class="piccolo">Per ogni pixel di 10 m e ogni satellite si stima il ciclo delle stagioni del 2017-2018. Un passaggio successivo è fuori soglia quando se ne allontana oltre il 99% statistico e di almeno ~0,15-0,2 di riflettanza (ottici) o ~4,5 dB (radar). Il cambiamento è confermato quando resta fuori soglia in almeno il 90% dei passaggi dei 120 giorni seguenti; la data è quella del primo passaggio fuori soglia. Il radar ha un modello per ogni orbita e un pixel cambia quando lo confermano almeno due orbite, cioè due geometrie di vista. Dove esiste il poligono OpenStreetMap del cantiere, le cifre si contano lì dentro. L'inizio dei lavori misurato è il giorno in cui si raggiunge il 10% degli ettari confermati da ottico e radar. Soglie tarate su tre luoghi fermi (Firenze, Acropoli, vigneti di Barolo: falsi fra 0,0% e 3,2% per satellite) e due cantieri dalla data nota (Tesla a Grünheide e ad Austin: data misurata fra 2 e 36 giorni dopo quella vera).</p></div>`;
   disegnaGrafico(x.curva_mensile || []);
+}
+
+// C: quanto e' vecchia l'immagine sotto il metro, perche' un dettaglio di 0,3 m di due anni fa non dice com'e' oggi
+function rendiMetro() {
+  const r = metro?.riprese || [];
+  const nota = `<p class="piccolo">Si guardano con «Alta risoluzione»: per ogni scena compare l'ultima ripresa sotto il metro fatta entro quel giorno, con la sua data vera. Fonti gratuite: Esri World Imagery Wayback (letta la data di ripresa in ognuna delle ${num0.format(metro?.versioni_totali || 0)} versioni dal 2014) e, negli Stati Uniti, NAIP. Si rinnovano da pochi mesi a qualche anno e non entrano nelle misure.</p>`;
+  if (!metro) return `<div class="sezione"><h3>Immagini sotto il metro</h3><p class="piccolo">L'elenco delle riprese di questo sito non si carica: il giro di aggiornamento non l'ha ancora scritto.</p></div>`;
+  if (!r.length) return `<div class="sezione"><h3>Immagini sotto il metro</h3><p>Nessuna ripresa gratuita a 1 m o meglio sul centro del sito.</p>${nota}</div>`;
+  const u = r[r.length - 1];
+  return `<div class="sezione"><h3>Immagini sotto il metro</h3>
+    <p><span class="num">${num0.format(r.length)}</span> riprese dal ${r[0].data.slice(0, 4)}; l'ultima del <span class="num">${dataIt(u.data)}</span>, ${durata(giorni(oggi()) - giorni(u.data))} fa, ${num.format(u.ris)} m, ${esc(u.fonte)}.</p>
+    ${nota}</div>`;
 }
 
 /* ---------------------------------------------------------------- grafico mensile */
@@ -415,7 +440,7 @@ async function caricaWayback() {
   const r = await fetch(WAYBACK);
   if (!r.ok) throw new Error(`HTTP ${r.status}`);
   const d = await r.json();
-  versioni = Object.values(d).map((v) => ({ data: (v.itemTitle.match(/\d{4}-\d{2}-\d{2}/) || [""])[0],
+  versioni = Object.entries(d).map(([num, v]) => ({ num: Number(num), data: (v.itemTitle.match(/\d{4}-\d{2}-\d{2}/) || [""])[0],
     url: v.itemURL.replace("{level}", "{z}").replace("{row}", "{y}").replace("{col}", "{x}") }))
     .filter((v) => v.data).sort((a, b) => a.data.localeCompare(b.data));
   return versioni;
@@ -427,13 +452,35 @@ function versione(data) {
   return v;
 }
 
+// l'ultima ripresa sotto il metro fatta entro il giorno della scena; se non ce n'e', la prima che esiste
+function ripresa(data) {
+  const r = metro?.riprese || [];
+  let x = null;
+  for (const y of r) if (y.data <= data) x = y;
+  return x || r[0] || null;
+}
+
+function urlRipresa(rp) {
+  if (!rp) return null;
+  return rp.tipo === "naip" ? URL_NAIP(rp.rif) : versioni?.find((v) => v.num === rp.rif)?.url || null;
+}
+
+function durata(g) {
+  g = Math.abs(Math.round(g));
+  if (g < 60) return `${g} ${g === 1 ? "giorno" : "giorni"}`;
+  if (g < 730) return `${Math.round(g / 30.44)} mesi`;
+  return `${num.format(g / 365.25)} anni`;
+}
+
 function strScena(o, lato) {
   const [W, S, E, N] = stato.scelto.riquadro;
   const dx = (E - W) * 2.5, dy = (N - S) * 2.5;
   const rett = Cesium.Rectangle.fromDegrees(W - dx, S - dy, E + dx, N + dy);
   if (stato.altaRis && versioni) {
-    const l = viewer.imageryLayers.addImageryProvider(provider(versione(o[0]).url,
-      "Esri World Imagery Wayback (Esri, Maxar, Earthstar Geographics): solo da guardare", { min: 8, max: 19, rettangolo: rett }));
+    const rp = ripresa(o[0]), url = urlRipresa(rp);
+    const l = viewer.imageryLayers.addImageryProvider(url
+      ? provider(url, rp.tipo === "naip" ? "NAIP, USDA, Microsoft Planetary Computer" : "Esri World Imagery Wayback", { min: 8, max: rp.tipo === "naip" ? 18 : 19, rettangolo: rett })
+      : provider(versione(o[0]).url, "Esri World Imagery Wayback", { min: 8, max: 19, rettangolo: rett }));
     l.splitDirection = lato;
     return l;
   }
@@ -465,7 +512,8 @@ function aggiornaScene() {
   posizionaDivisore();
   for (const k of ["A", "B"]) {
     const o = stato.sel[k];
-    $(`#lato-${k} span`).textContent = o ? `${SENSORI[o[1]].corto} ${dataIt(o[0])}` : "—";
+    const rp = o && stato.altaRis && versioni ? ripresa(o[0]) : null;
+    $(`#lato-${k} span`).textContent = rp ? `≤1 m ${dataIt(rp.data)}` : o ? `${SENSORI[o[1]].corto} ${dataIt(o[0])}` : "—";
   }
   $("#lato-A").hidden = !stato.confronto;
   aggiornaLettura();
@@ -478,7 +526,11 @@ function aggiornaLettura() {
   const r = [];
   for (const k of stato.confronto ? ["A", "B"] : ["B"]) {
     const o = stato.sel[k];
-    if (o && stato.altaRis && versioni) r.push(`<span>${stato.confronto ? `<b>${k}</b> ` : ""}Esri Wayback · versione pubblicata il ${dataIt(versione(o[0]).data)} · la piu' vicina al ${dataIt(o[0])}</span>`);
+    const rp = o && stato.altaRis && versioni ? ripresa(o[0]) : null;
+    if (rp) {
+      const g = giorni(o[0]) - giorni(rp.data);
+      r.push(`<span>${stato.confronto ? `<b>${k}</b> ` : ""}Ripresa del ${dataIt(rp.data)} · ${num.format(rp.ris)} m · ${esc(rp.fonte)}${rp.tipo === "naip" ? "" : " via Esri"} · ${g >= 0 ? `${durata(g)} prima della scena del ${dataIt(o[0])}` : `nessuna prima della scena: questa è ${durata(g)} dopo`}</span>`);
+    } else if (o && stato.altaRis && versioni) r.push(`<span>${stato.confronto ? `<b>${k}</b> ` : ""}Esri Wayback · versione pubblicata il ${dataIt(versione(o[0]).data)} (data della ripresa non letta)</span>`);
     else if (o) r.push(`<span>${stato.confronto ? `<b>${k}</b> ` : ""}${SENSORI[o[1]].nome} · ${dataIt(o[0])} · ${o[1] === "S1" ? "radar" : `${num0.format(o[3] * 100)}% limpido`}</span>`);
   }
   if (!stato.scelto) r.push(`<span>Mosaico Sentinel-2 senza nuvole · ${stato.anno}</span>`);

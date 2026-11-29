@@ -1,5 +1,5 @@
 # Osservatorio dei cantieri – Codifica delle aree
-Versione 1.2 del 29/11/2026. Fonti: codice del repository (sito/index.html, sito/app.js, pipeline/osserva.py, pipeline/poligoni.py), richiesta di Francesco del 29/11/2026.
+Versione 1.3 del 29/11/2026. Fonti: codice del repository (sito/index.html, sito/app.js, pipeline/osserva.py, pipeline/poligoni.py, pipeline/riprese_metro.py), richieste di Francesco del 29/11/2026 (l'ultima: «immagini aggiornate costantemente e a non più di un metro dal suolo»).
 
 | Codice | Macro-sezione | Che cosa comprende (pagine di oggi) | Dettaglio in questa versione |
 |---|---|---|---|
@@ -21,6 +21,9 @@ Versione 1.2 del 29/11/2026. Fonti: codice del repository (sito/index.html, sito
 - **A.5** – Confronto diviso A/B con divisore trascinabile e da tastiera.
 - **A.6** – Lettura delle scene in alto a destra e crediti delle fonti.
 - **A.7** – Alta risoluzione d'archivio (Esri World Imagery Wayback, 199 versioni dal 2014) nel confronto A/B: solo da guardare, non entra nelle misure.
+  - **A.7.1** – Per ogni lato, l'ultima ripresa sotto il metro fatta entro il giorno della scena (E.9), con la data vera di ripresa, la risoluzione, la fonte e lo scarto dalla scena; non più la versione per data di pubblicazione.
+  - **A.7.2** – Riprese NAIP (USDA, 0,3-1 m, Stati Uniti) dal tiler del Planetary Computer.
+- **A.8** – Quota minima della telecamera: 1.200 m con i satelliti, 300 m con l'alta risoluzione (un pixel dello schermo ~0,24 m).
 
 ## B – Elenco dei cantieri (#vista-elenco)
 - **B.1** – Filtri per settore con conteggio.
@@ -37,6 +40,7 @@ Versione 1.2 del 29/11/2026. Fonti: codice del repository (sito/index.html, sito
 - **C.5** – Perché conta, fonti, verifica delle coordinate, nota dei candidati.
 - **C.6** – Nota di metodo.
 - **C.7** – Esito dei controlli del metodo (negativi e positivi).
+- **C.8** – Immagini sotto il metro: quante riprese, la data e l'età dell'ultima, risoluzione e fonte (E.9).
 
 ## D – Linea del tempo (#tempo, #linea)
 - **D.1** – Corsie S2, LS, S1: passaggi usati e nuvolosi, fascia del riferimento 2017-2018.
@@ -54,6 +58,7 @@ Versione 1.2 del 29/11/2026. Fonti: codice del repository (sito/index.html, sito
 - **E.6** – Stato incrementale in pipeline/stato.
 - **E.7** – Taratura (pipeline/calibra.py), autoprova (pipeline/prova_osserva.py) e verifica delle date (pipeline/verifica_date.py).
 - **E.8** – Poligoni OpenStreetMap dei cantieri (pipeline/poligoni.py per nome, pipeline/poligoni_contenitori.py per l'area che contiene il centro, pipeline/poligoni.json): le cifre si contano dentro il poligono.
+- **E.9** – Riprese sotto il metro di ogni sito (pipeline/riprese_metro.py): data vera di ripresa letta nei metadati di ogni versione Wayback al centro del sito, più NAIP; cache delle versioni lette in pipeline/stato/metro, uscita in sito/dati/metro.
 
 ## F – Elenco dei siti (ricerca/*.json, pipeline/controlli.json, pipeline/taratura.json)
 - **F.1** – Ricerca per settore: difesa, aerospazio, ai, immobiliare, hospitality.
