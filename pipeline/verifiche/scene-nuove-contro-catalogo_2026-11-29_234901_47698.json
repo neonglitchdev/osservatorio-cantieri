@@ -1,0 +1,1568 @@
+{
+  "quando": "2026-11-29T23:49:01",
+  "domanda": "il giro delle 23:41 dice 0 scene nuove ovunque: il catalogo e' d'accordo?",
+  "controllo_negativo": {
+    "sito": "stargate-abilene-tx",
+    "sigla": "S2",
+    "ultima_nostra": "2026-11-19",
+    "nel_catalogo": 20,
+    "giorni_del_catalogo_dopo_la_nostra": [
+      "2026-11-21",
+      "2026-11-22",
+      "2026-11-24",
+      "2026-11-27"
+    ],
+    "motivi": {
+      "nostro": 6,
+      "nuvole >= 80": 10,
+      "DA SPIEGARE": 4
+    },
+    "da_spiegare": [
+      [
+        "S2B_MSIL2A_20261127T172659_R012_T14SMB_20261127T210415",
+        "2026-11-27"
+      ],
+      [
+        "S2B_MSIL2A_20261127T172659_R012_T14SMA_20261127T210415",
+        "2026-11-27"
+      ],
+      [
+        "S2C_MSIL2A_20261122T172631_R012_T14SMB_20261122T204006",
+        "2026-11-22"
+      ],
+      [
+        "S2C_MSIL2A_20261122T172631_R012_T14SMA_20261122T204006",
+        "2026-11-22"
+      ]
+    ]
+  },
+  "esiti": [
+    {
+      "sito": "amaala-red-sea",
+      "sigla": "S2",
+      "ultima_nostra": "2026-11-27",
+      "nel_catalogo": 3,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 3
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "amaala-red-sea",
+      "sigla": "LS",
+      "ultima_nostra": "2026-11-14",
+      "nel_catalogo": 5,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 5
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "amaala-red-sea",
+      "sigla": "S1",
+      "ultima_nostra": "2026-11-23",
+      "nel_catalogo": 4,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 4
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "amazon-rainier-in",
+      "sigla": "S2",
+      "ultima_nostra": "2026-11-25",
+      "nel_catalogo": 6,
+      "giorni_del_catalogo_dopo_la_nostra": [
+        "2026-11-27"
+      ],
+      "motivi": {
+        "nuvole >= 80": 1,
+        "nostro": 5
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "amazon-rainier-in",
+      "sigla": "LS",
+      "ultima_nostra": "2026-11-12",
+      "nel_catalogo": 2,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nuvole >= 80": 1,
+        "nostro": 1
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "amazon-rainier-in",
+      "sigla": "S1",
+      "ultima_nostra": "2026-11-22",
+      "nel_catalogo": 2,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 2
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "andoya-spaceport-norvegia",
+      "sigla": "S2",
+      "ultima_nostra": "2026-10-26",
+      "nel_catalogo": 12,
+      "giorni_del_catalogo_dopo_la_nostra": [
+        "2026-10-31"
+      ],
+      "motivi": {
+        "nuvole >= 80": 6,
+        "nostro": 6
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "andoya-spaceport-norvegia",
+      "sigla": "LS",
+      "ultima_nostra": "2026-10-12",
+      "nel_catalogo": 6,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nuvole >= 80": 1,
+        "nostro": 5
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "andoya-spaceport-norvegia",
+      "sigla": "S1",
+      "ultima_nostra": "2026-11-25",
+      "nel_catalogo": 14,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 14
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "aruba-roma-tiburtino",
+      "sigla": "S2",
+      "ultima_nostra": "2026-11-20",
+      "nel_catalogo": 18,
+      "giorni_del_catalogo_dopo_la_nostra": [
+        "2026-11-22",
+        "2026-11-25"
+      ],
+      "motivi": {
+        "nuvole >= 80": 12,
+        "nostro": 6
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "aruba-roma-tiburtino",
+      "sigla": "LS",
+      "ultima_nostra": "2026-11-21",
+      "nel_catalogo": 2,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nuvole >= 80": 1,
+        "nostro": 1
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "aruba-roma-tiburtino",
+      "sigla": "S1",
+      "ultima_nostra": "2026-11-22",
+      "nel_catalogo": 6,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 6
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "baykar-milli-teknoloji-merkezi",
+      "sigla": "S2",
+      "ultima_nostra": "2026-11-27",
+      "nel_catalogo": 7,
+      "giorni_del_catalogo_dopo_la_nostra": [
+        "2026-11-29"
+      ],
+      "motivi": {
+        "nuvole >= 80": 3,
+        "nostro": 4
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "baykar-milli-teknoloji-merkezi",
+      "sigla": "LS",
+      "ultima_nostra": "2026-11-15",
+      "nel_catalogo": 4,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 4
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "baykar-milli-teknoloji-merkezi",
+      "sigla": "S1",
+      "ultima_nostra": "2026-11-24",
+      "nel_catalogo": 6,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 6
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "bowen-orbital-spaceport-australia",
+      "sigla": "S2",
+      "ultima_nostra": "2026-11-25",
+      "nel_catalogo": 8,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nuvole >= 80": 2,
+        "nostro": 6
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "bowen-orbital-spaceport-australia",
+      "sigla": "LS",
+      "ultima_nostra": "2026-11-21",
+      "nel_catalogo": 2,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 2
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "bowen-orbital-spaceport-australia",
+      "sigla": "S1",
+      "ultima_nostra": "2026-11-15",
+      "nel_catalogo": 1,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 1
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "controllo-acropoli",
+      "sigla": "S2",
+      "ultima_nostra": "2026-11-27",
+      "nel_catalogo": 8,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nuvole >= 80": 2,
+        "nostro": 6
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "controllo-acropoli",
+      "sigla": "LS",
+      "ultima_nostra": "2026-11-12",
+      "nel_catalogo": 4,
+      "giorni_del_catalogo_dopo_la_nostra": [
+        "2026-11-13",
+        "2026-11-20"
+      ],
+      "motivi": {
+        "nuvole >= 80": 2,
+        "nostro": 2
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "controllo-acropoli",
+      "sigla": "S1",
+      "ultima_nostra": "2026-11-22",
+      "nel_catalogo": 6,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 6
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "controllo-barolo-vigneti",
+      "sigla": "S2",
+      "ultima_nostra": "2026-11-28",
+      "nel_catalogo": 6,
+      "giorni_del_catalogo_dopo_la_nostra": [
+        "2026-11-29"
+      ],
+      "motivi": {
+        "nuvole >= 80": 3,
+        "nostro": 3
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "controllo-barolo-vigneti",
+      "sigla": "LS",
+      "ultima_nostra": "2026-11-08",
+      "nel_catalogo": 6,
+      "giorni_del_catalogo_dopo_la_nostra": [
+        "2026-11-09",
+        "2026-11-17",
+        "2026-11-24"
+      ],
+      "motivi": {
+        "nuvole >= 80": 3,
+        "nostro": 3
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "controllo-barolo-vigneti",
+      "sigla": "S1",
+      "ultima_nostra": "2026-11-25",
+      "nel_catalogo": 3,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 3
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "controllo-firenze-centro",
+      "sigla": "S2",
+      "ultima_nostra": "2026-11-28",
+      "nel_catalogo": 4,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nuvole >= 80": 2,
+        "nostro": 2
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "controllo-firenze-centro",
+      "sigla": "LS",
+      "ultima_nostra": "2026-11-19",
+      "nel_catalogo": 4,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nuvole >= 80": 2,
+        "nostro": 2
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "controllo-firenze-centro",
+      "sigla": "S1",
+      "ultima_nostra": "2026-11-22",
+      "nel_catalogo": 7,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 7
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "controllo-giga-berlin",
+      "sigla": "S2",
+      "ultima_nostra": "2026-11-28",
+      "nel_catalogo": 8,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nuvole >= 80": 3,
+        "nostro": 5
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "controllo-giga-berlin",
+      "sigla": "LS",
+      "ultima_nostra": "2026-11-26",
+      "nel_catalogo": 4,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nuvole >= 80": 2,
+        "nostro": 2
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "controllo-giga-berlin",
+      "sigla": "S1",
+      "ultima_nostra": "2026-11-24",
+      "nel_catalogo": 5,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 5
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "controllo-giga-texas",
+      "sigla": "S2",
+      "ultima_nostra": "2026-11-28",
+      "nel_catalogo": 6,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nuvole >= 80": 4,
+        "nostro": 2
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "controllo-giga-texas",
+      "sigla": "LS",
+      "ultima_nostra": "2026-11-15",
+      "nel_catalogo": 2,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nuvole >= 80": 1,
+        "nostro": 1
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "controllo-giga-texas",
+      "sigla": "S1",
+      "ultima_nostra": "2026-11-22",
+      "nel_catalogo": 1,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 1
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "data4-equinix-cornaredo",
+      "sigla": "S2",
+      "ultima_nostra": "2026-11-28",
+      "nel_catalogo": 6,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nuvole >= 80": 2,
+        "nostro": 4
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "data4-equinix-cornaredo",
+      "sigla": "LS",
+      "ultima_nostra": "2026-11-01",
+      "nel_catalogo": 4,
+      "giorni_del_catalogo_dopo_la_nostra": [
+        "2026-11-09",
+        "2026-11-17"
+      ],
+      "motivi": {
+        "nuvole >= 80": 2,
+        "nostro": 2
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "data4-equinix-cornaredo",
+      "sigla": "S1",
+      "ultima_nostra": "2026-11-25",
+      "nel_catalogo": 5,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 5
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "electric-boat-groton",
+      "sigla": "S2",
+      "ultima_nostra": "2026-11-27",
+      "nel_catalogo": 12,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nuvole >= 80": 2,
+        "nostro": 10
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "electric-boat-groton",
+      "sigla": "LS",
+      "ultima_nostra": "2026-10-29",
+      "nel_catalogo": 8,
+      "giorni_del_catalogo_dopo_la_nostra": [
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-13",
+        "2026-11-22"
+      ],
+      "motivi": {
+        "nuvole >= 80": 4,
+        "nostro": 4
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "electric-boat-groton",
+      "sigla": "S1",
+      "ultima_nostra": "2026-11-23",
+      "nel_catalogo": 4,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 2,
+        "bande mancanti": 2
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "google-west-memphis-ar",
+      "sigla": "S2",
+      "ultima_nostra": "2026-11-22",
+      "nel_catalogo": 16,
+      "giorni_del_catalogo_dopo_la_nostra": [
+        "2026-11-25"
+      ],
+      "motivi": {
+        "nuvole >= 80": 4,
+        "nostro": 12
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "google-west-memphis-ar",
+      "sigla": "LS",
+      "ultima_nostra": "2026-11-19",
+      "nel_catalogo": 2,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 2
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "google-west-memphis-ar",
+      "sigla": "S1",
+      "ultima_nostra": "2026-11-20",
+      "nel_catalogo": 2,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 2
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "indonesia-nusantara-kipp",
+      "sigla": "S2",
+      "ultima_nostra": "2026-11-24",
+      "nel_catalogo": 16,
+      "giorni_del_catalogo_dopo_la_nostra": [
+        "2026-11-25",
+        "2026-11-27"
+      ],
+      "motivi": {
+        "nuvole >= 80": 6,
+        "nostro": 10
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "indonesia-nusantara-kipp",
+      "sigla": "LS",
+      "ultima_nostra": "2026-11-22",
+      "nel_catalogo": 2,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 2
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "indonesia-nusantara-kipp",
+      "sigla": "S1",
+      "ultima_nostra": "2026-11-21",
+      "nel_catalogo": 2,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 2
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "istanbul-finans-merkezi",
+      "sigla": "S2",
+      "ultima_nostra": "2026-11-27",
+      "nel_catalogo": 7,
+      "giorni_del_catalogo_dopo_la_nostra": [
+        "2026-11-29"
+      ],
+      "motivi": {
+        "nuvole >= 80": 3,
+        "nostro": 4
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "istanbul-finans-merkezi",
+      "sigla": "LS",
+      "ultima_nostra": "2026-11-15",
+      "nel_catalogo": 4,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 4
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "istanbul-finans-merkezi",
+      "sigla": "S1",
+      "ultima_nostra": "2026-11-24",
+      "nel_catalogo": 6,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 6
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "meta-hyperion-la",
+      "sigla": "S2",
+      "ultima_nostra": "2026-11-28",
+      "nel_catalogo": 12,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nuvole >= 80": 2,
+        "nostro": 10
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "meta-hyperion-la",
+      "sigla": "LS",
+      "ultima_nostra": "2026-11-19",
+      "nel_catalogo": 3,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 3
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "meta-hyperion-la",
+      "sigla": "S1",
+      "ultima_nostra": "2026-11-19",
+      "nel_catalogo": 2,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 2
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "microsoft-fairwater-wi",
+      "sigla": "S2",
+      "ultima_nostra": "2026-11-20",
+      "nel_catalogo": 5,
+      "giorni_del_catalogo_dopo_la_nostra": [
+        "2026-11-22",
+        "2026-11-25"
+      ],
+      "motivi": {
+        "nuvole >= 80": 2,
+        "nostro": 3
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "microsoft-fairwater-wi",
+      "sigla": "LS",
+      "ultima_nostra": "2026-11-19",
+      "nel_catalogo": 1,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 1
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "microsoft-fairwater-wi",
+      "sigla": "S1",
+      "ultima_nostra": "2026-11-16",
+      "nel_catalogo": 2,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 2
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "milano-arena-santa-giulia",
+      "sigla": "S2",
+      "ultima_nostra": "2026-11-28",
+      "nel_catalogo": 3,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nuvole >= 80": 1,
+        "nostro": 2
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "milano-arena-santa-giulia",
+      "sigla": "LS",
+      "ultima_nostra": "2026-11-10",
+      "nel_catalogo": 9,
+      "giorni_del_catalogo_dopo_la_nostra": [
+        "2026-11-17",
+        "2026-11-26"
+      ],
+      "motivi": {
+        "nuvole >= 80": 4,
+        "nostro": 5
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "milano-arena-santa-giulia",
+      "sigla": "S1",
+      "ultima_nostra": "2026-11-25",
+      "nel_catalogo": 4,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 4
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "milano-mind-ex-expo",
+      "sigla": "S2",
+      "ultima_nostra": "2026-11-28",
+      "nel_catalogo": 6,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nuvole >= 80": 2,
+        "nostro": 4
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "milano-mind-ex-expo",
+      "sigla": "LS",
+      "ultima_nostra": "2026-11-10",
+      "nel_catalogo": 9,
+      "giorni_del_catalogo_dopo_la_nostra": [
+        "2026-11-17",
+        "2026-11-26"
+      ],
+      "motivi": {
+        "nuvole >= 80": 4,
+        "nostro": 5
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "milano-mind-ex-expo",
+      "sigla": "S1",
+      "ultima_nostra": "2026-11-25",
+      "nel_catalogo": 4,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 4
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "milano-scalo-farini",
+      "sigla": "S2",
+      "ultima_nostra": "2026-11-28",
+      "nel_catalogo": 3,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nuvole >= 80": 1,
+        "nostro": 2
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "milano-scalo-farini",
+      "sigla": "LS",
+      "ultima_nostra": "2026-11-10",
+      "nel_catalogo": 9,
+      "giorni_del_catalogo_dopo_la_nostra": [
+        "2026-11-17",
+        "2026-11-26"
+      ],
+      "motivi": {
+        "nuvole >= 80": 4,
+        "nostro": 5
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "milano-scalo-farini",
+      "sigla": "S1",
+      "ultima_nostra": "2026-11-25",
+      "nel_catalogo": 4,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 4
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "milano-villaggio-olimpico",
+      "sigla": "S2",
+      "ultima_nostra": "2026-11-28",
+      "nel_catalogo": 3,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nuvole >= 80": 1,
+        "nostro": 2
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "milano-villaggio-olimpico",
+      "sigla": "LS",
+      "ultima_nostra": "2026-11-10",
+      "nel_catalogo": 9,
+      "giorni_del_catalogo_dopo_la_nostra": [
+        "2026-11-17",
+        "2026-11-26"
+      ],
+      "motivi": {
+        "nuvole >= 80": 4,
+        "nostro": 5
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "milano-villaggio-olimpico",
+      "sigla": "S1",
+      "ultima_nostra": "2026-11-25",
+      "nel_catalogo": 4,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 4
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "nasa-lc39a-starship",
+      "sigla": "S2",
+      "ultima_nostra": "2026-11-15",
+      "nel_catalogo": 11,
+      "giorni_del_catalogo_dopo_la_nostra": [
+        "2026-11-17",
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-25",
+        "2026-11-28"
+      ],
+      "motivi": {
+        "nuvole >= 80": 5,
+        "nostro": 6
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "nasa-lc39a-starship",
+      "sigla": "LS",
+      "ultima_nostra": "2026-11-11",
+      "nel_catalogo": 5,
+      "giorni_del_catalogo_dopo_la_nostra": [
+        "2026-11-18"
+      ],
+      "motivi": {
+        "nuvole >= 80": 2,
+        "nostro": 3
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "nasa-lc39a-starship",
+      "sigla": "S1",
+      "ultima_nostra": "2026-11-17",
+      "nel_catalogo": 2,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 2
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "rheinmetall-unterluss",
+      "sigla": "S2",
+      "ultima_nostra": "2026-11-26",
+      "nel_catalogo": 8,
+      "giorni_del_catalogo_dopo_la_nostra": [
+        "2026-11-28",
+        "2026-11-29"
+      ],
+      "motivi": {
+        "nuvole >= 80": 4,
+        "nostro": 4
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "rheinmetall-unterluss",
+      "sigla": "LS",
+      "ultima_nostra": "2026-11-24",
+      "nel_catalogo": 2,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 2
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "rheinmetall-unterluss",
+      "sigla": "S1",
+      "ultima_nostra": "2026-11-25",
+      "nel_catalogo": 6,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 6
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "rheinmetall-varpalota",
+      "sigla": "S2",
+      "ultima_nostra": "2026-11-29",
+      "nel_catalogo": 9,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nuvole >= 80": 6,
+        "nostro": 3
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "rheinmetall-varpalota",
+      "sigla": "LS",
+      "ultima_nostra": "2026-11-14",
+      "nel_catalogo": 3,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 3
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "rheinmetall-varpalota",
+      "sigla": "S1",
+      "ultima_nostra": "2026-11-24",
+      "nel_catalogo": 7,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 7
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "rheinmetall-weeze-f35",
+      "sigla": "S2",
+      "ultima_nostra": "2026-11-27",
+      "nel_catalogo": 16,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nuvole >= 80": 4,
+        "nostro": 12
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "rheinmetall-weeze-f35",
+      "sigla": "LS",
+      "ultima_nostra": "2026-11-13",
+      "nel_catalogo": 3,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 3
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "rheinmetall-weeze-f35",
+      "sigla": "S1",
+      "ultima_nostra": "2026-11-24",
+      "nel_catalogo": 8,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 8
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "riyadh-diriyah-gate",
+      "sigla": "S2",
+      "ultima_nostra": "2026-11-27",
+      "nel_catalogo": 3,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 3
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "riyadh-diriyah-gate",
+      "sigla": "LS",
+      "ultima_nostra": "2026-11-13",
+      "nel_catalogo": 3,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "copre meno di meta'": 1,
+        "nostro": 2
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "riyadh-diriyah-gate",
+      "sigla": "S1",
+      "ultima_nostra": "2026-11-19",
+      "nel_catalogo": 1,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 1
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "riyadh-new-murabba-mukaab",
+      "sigla": "S2",
+      "ultima_nostra": "2026-11-27",
+      "nel_catalogo": 3,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 3
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "riyadh-new-murabba-mukaab",
+      "sigla": "LS",
+      "ultima_nostra": "2026-11-13",
+      "nel_catalogo": 2,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 2
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "riyadh-new-murabba-mukaab",
+      "sigla": "S1",
+      "ultima_nostra": "2026-11-19",
+      "nel_catalogo": 1,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 1
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "rwm-italia-domusnovas",
+      "sigla": "S2",
+      "ultima_nostra": "2026-11-28",
+      "nel_catalogo": 8,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nuvole >= 80": 2,
+        "nostro": 6
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "rwm-italia-domusnovas",
+      "sigla": "LS",
+      "ultima_nostra": "2026-11-26",
+      "nel_catalogo": 2,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 2
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "rwm-italia-domusnovas",
+      "sigla": "S1",
+      "ultima_nostra": "2026-11-20",
+      "nel_catalogo": 3,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 3
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "shura-island-red-sea",
+      "sigla": "S2",
+      "ultima_nostra": "2026-11-27",
+      "nel_catalogo": 12,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 12
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "shura-island-red-sea",
+      "sigla": "LS",
+      "ultima_nostra": "2026-11-07",
+      "nel_catalogo": 2,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 2
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "shura-island-red-sea",
+      "sigla": "S1",
+      "ultima_nostra": "2026-11-23",
+      "nel_catalogo": 3,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 3
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "sindalah-neom",
+      "sigla": "S2",
+      "ultima_nostra": "2026-11-25",
+      "nel_catalogo": 3,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 3
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "sindalah-neom",
+      "sigla": "LS",
+      "ultima_nostra": "2026-11-21",
+      "nel_catalogo": 1,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 1
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "sindalah-neom",
+      "sigla": "S1",
+      "ultima_nostra": "2026-11-22",
+      "nel_catalogo": 6,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "copre meno di meta'": 1,
+        "nostro": 5
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "spaceport-kii-giappone",
+      "sigla": "S2",
+      "ultima_nostra": "2026-11-25",
+      "nel_catalogo": 3,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nuvole >= 80": 1,
+        "nostro": 2
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "spaceport-kii-giappone",
+      "sigla": "LS",
+      "ultima_nostra": "2026-11-14",
+      "nel_catalogo": 2,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 2
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "spaceport-kii-giappone",
+      "sigla": "S1",
+      "ultima_nostra": "2026-11-21",
+      "nel_catalogo": 2,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 2
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "spacex-starbase-olm",
+      "sigla": "S2",
+      "ultima_nostra": "2026-11-01",
+      "nel_catalogo": 10,
+      "giorni_del_catalogo_dopo_la_nostra": [
+        "2026-11-06",
+        "2026-11-08",
+        "2026-11-11",
+        "2026-11-16",
+        "2026-11-21",
+        "2026-11-26",
+        "2026-11-28"
+      ],
+      "motivi": {
+        "nuvole >= 80": 9,
+        "nostro": 1
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "spacex-starbase-olm",
+      "sigla": "LS",
+      "ultima_nostra": "2026-11-08",
+      "nel_catalogo": 2,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 2
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "spacex-starbase-olm",
+      "sigla": "S1",
+      "ultima_nostra": "2026-11-22",
+      "nel_catalogo": 1,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 1
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "sslv-kulasekarapattinam-india",
+      "sigla": "S2",
+      "ultima_nostra": "2026-11-28",
+      "nel_catalogo": 4,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nuvole >= 80": 1,
+        "nostro": 3
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "sslv-kulasekarapattinam-india",
+      "sigla": "LS",
+      "ultima_nostra": "2026-11-12",
+      "nel_catalogo": 2,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 2
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "sslv-kulasekarapattinam-india",
+      "sigla": "S1",
+      "ultima_nostra": "2026-11-21",
+      "nel_catalogo": 1,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 1
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "stack-siziano",
+      "sigla": "S2",
+      "ultima_nostra": "2026-11-28",
+      "nel_catalogo": 3,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nuvole >= 80": 1,
+        "nostro": 2
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "stack-siziano",
+      "sigla": "LS",
+      "ultima_nostra": "2026-11-10",
+      "nel_catalogo": 9,
+      "giorni_del_catalogo_dopo_la_nostra": [
+        "2026-11-17",
+        "2026-11-26"
+      ],
+      "motivi": {
+        "nuvole >= 80": 5,
+        "nostro": 4
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "stack-siziano",
+      "sigla": "S1",
+      "ultima_nostra": "2026-11-25",
+      "nel_catalogo": 4,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 4
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "stargate-abilene-tx",
+      "sigla": "S2",
+      "ultima_nostra": "2026-11-27",
+      "nel_catalogo": 12,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nuvole >= 80": 4,
+        "nostro": 8
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "stargate-abilene-tx",
+      "sigla": "LS",
+      "ultima_nostra": "2026-11-22",
+      "nel_catalogo": 3,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 3
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "stargate-abilene-tx",
+      "sigla": "S1",
+      "ultima_nostra": "2026-11-22",
+      "nel_catalogo": 2,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 2
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "trojena-neom",
+      "sigla": "S2",
+      "ultima_nostra": "2026-11-27",
+      "nel_catalogo": 5,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 5
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "trojena-neom",
+      "sigla": "LS",
+      "ultima_nostra": "2026-11-21",
+      "nel_catalogo": 2,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 2
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "trojena-neom",
+      "sigla": "S1",
+      "ultima_nostra": "2026-11-22",
+      "nel_catalogo": 4,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 4
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "tusas-b420-kahramankazan",
+      "sigla": "S2",
+      "ultima_nostra": "2026-11-26",
+      "nel_catalogo": 5,
+      "giorni_del_catalogo_dopo_la_nostra": [
+        "2026-11-28"
+      ],
+      "motivi": {
+        "nuvole >= 80": 4,
+        "nostro": 1
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "tusas-b420-kahramankazan",
+      "sigla": "LS",
+      "ultima_nostra": "2026-11-26",
+      "nel_catalogo": 2,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nuvole >= 80": 1,
+        "nostro": 1
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "tusas-b420-kahramankazan",
+      "sigla": "S1",
+      "ultima_nostra": "2026-11-25",
+      "nel_catalogo": 6,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 6
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "wenchang-hainan-cina",
+      "sigla": "S2",
+      "ultima_nostra": "2026-11-17",
+      "nel_catalogo": 7,
+      "giorni_del_catalogo_dopo_la_nostra": [
+        "2026-11-22",
+        "2026-11-27",
+        "2026-11-29"
+      ],
+      "motivi": {
+        "nuvole >= 80": 5,
+        "nostro": 2
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "wenchang-hainan-cina",
+      "sigla": "LS",
+      "ultima_nostra": "2026-11-16",
+      "nel_catalogo": 4,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 4
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "wenchang-hainan-cina",
+      "sigla": "S1",
+      "ultima_nostra": "2026-11-20",
+      "nel_catalogo": 3,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 3
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "wynn-al-marjan-island-rak",
+      "sigla": "S2",
+      "ultima_nostra": "2026-11-28",
+      "nel_catalogo": 3,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 3
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "wynn-al-marjan-island-rak",
+      "sigla": "LS",
+      "ultima_nostra": "2026-11-19",
+      "nel_catalogo": 1,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 1
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "wynn-al-marjan-island-rak",
+      "sigla": "S1",
+      "ultima_nostra": "2026-11-23",
+      "nel_catalogo": 3,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 3
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "xai-colossus-1-memphis",
+      "sigla": "S2",
+      "ultima_nostra": "2026-11-22",
+      "nel_catalogo": 8,
+      "giorni_del_catalogo_dopo_la_nostra": [
+        "2026-11-25"
+      ],
+      "motivi": {
+        "nuvole >= 80": 2,
+        "nostro": 6
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "xai-colossus-1-memphis",
+      "sigla": "LS",
+      "ultima_nostra": "2026-11-19",
+      "nel_catalogo": 2,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 2
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "xai-colossus-1-memphis",
+      "sigla": "S1",
+      "ultima_nostra": "2026-11-20",
+      "nel_catalogo": 2,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 2
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "xai-colossus-2-ms",
+      "sigla": "S2",
+      "ultima_nostra": "2026-11-22",
+      "nel_catalogo": 8,
+      "giorni_del_catalogo_dopo_la_nostra": [
+        "2026-11-25"
+      ],
+      "motivi": {
+        "nuvole >= 80": 2,
+        "nostro": 6
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "xai-colossus-2-ms",
+      "sigla": "LS",
+      "ultima_nostra": "2026-11-19",
+      "nel_catalogo": 2,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 2
+      },
+      "da_spiegare": []
+    },
+    {
+      "sito": "xai-colossus-2-ms",
+      "sigla": "S1",
+      "ultima_nostra": "2026-11-20",
+      "nel_catalogo": 2,
+      "giorni_del_catalogo_dopo_la_nostra": [],
+      "motivi": {
+        "nostro": 2
+      },
+      "da_spiegare": []
+    }
+  ],
+  "motivi": {
+    "nostro": 471,
+    "nuvole >= 80": 157,
+    "bande mancanti": 2,
+    "copre meno di meta'": 2
+  }
+}
